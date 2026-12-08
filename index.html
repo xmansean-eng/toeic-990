@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEIC 990 每日一頁</title>
+<meta name="description" content="A daily TOEIC study app shaped like a tear-off desk calendar: each day brings ten advanced vocabulary words, six phrases and a full speaking test set with Chinese explanations. Learners mark words as known, hear each word at normal or slow speed, practise speaking with prep and response timers, and get written feedback on typed or dictated answers. A red calendar header shows the big date and today's theme.">
+<meta name="theme-color" content="#d93a26">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TOEIC 990">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: focused, encouraging study companion; quiet pages, one loud date.
+IDEA: a Taiwanese tear-off desk calendar (撕日曆) — one page per day, the date huge in red.
+PICTURE: the red calendar sheet with giant day numeral, weekday, theme and today's progress rings.
+COLOUR and TYPE: calendar red #d93a26 field, paper white, ink #1c1917, accent blue #1d5fd6 for actions; Outfit numerals + Noto Sans TC.
+LAYOUT: red sheet band on top, sticky tab row, one calm column of cards (max 860px).
+*/
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#141110);--card:light-dark(#fff,#1f1b19);--ink:light-dark(#1c1917,#f3eeea);--mut:light-dark(#6b625c,#a89f98);--line:light-dark(#e7e1dc,#332c28);--red:#d93a26;--redd:light-dark(#b52c1b,#ff6b55);--blue:light-dark(#1d5fd6,#7fa8ff);--soft:light-dark(#f4f0ec,#26211e);--ok:light-dark(#127a4a,#4fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+button,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sheet{background:var(--red);color:#fff;padding:clamp(20px,4vw,44px) max(5vw,16px) 0;position:relative}
+.sheet::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 18px,rgba(0,0,0,.18) 18px 26px)}
+.top{max-width:860px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,4vw,40px);align-items:end}
+.day{font:700 clamp(96px,20vw,180px)/.82 Outfit,sans-serif;letter-spacing:-.04em}
+.meta{padding-bottom:6px}
+.ym{font:600 18px/1.2 Outfit,sans-serif;opacity:.9}
+.theme{font-size:clamp(24px,3.6vw,34px);font-weight:700;line-height:1.15;margin:6px 0 10px;text-wrap:balance}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav button,.nav select{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-size:16px}
+.nav select option{color:#000}
+.nav button:disabled{opacity:.4;cursor:default}
+.stats{max-width:860px;margin:22px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px dashed rgba(255,255,255,.5)}
+.stat{padding:12px 0 16px}.stat b{font:600 26px/1 Outfit,sans-serif;display:block}.stat span{font-size:13px;opacity:.9}
+.bar{height:5px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:#fff;transition:width .4s}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs div{max-width:860px;margin:0 auto;display:flex;gap:4px;padding:0 max(5vw,16px) 0 max(calc(5vw - 0px),16px);overflow-x:auto}
+.tab{flex:none;border:0;background:none;padding:14px 14px 12px;min-height:48px;font-weight:500;color:var(--mut);border-bottom:3px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--red)}
+main{max-width:860px;margin:0 auto;padding:22px max(5vw,16px) 80px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px;color:var(--mut);font-size:14px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.head{display:flex;gap:12px;align-items:flex-start}
+.head .w{flex:1}
+.word{font:600 26px/1.15 Outfit,"Noto Sans TC",sans-serif}
+.pos{color:var(--mut);font-size:14px;margin-left:6px;font-family:Outfit,sans-serif}
+.ipa{color:var(--mut);font-size:14px}
+.zh{font-size:17px;font-weight:500;margin-top:4px}
+.hidezh .zh,.hidezh .exzh{filter:blur(7px);cursor:pointer;transition:filter .2s}
+.hidezh .zh.show,.hidezh .exzh.show{filter:none}
+.ib{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--soft);display:grid;place-items:center}
+.ib svg{width:20px;height:20px}
+.ib.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.pron{display:flex;gap:8px;margin:8px 0 2px;flex-wrap:wrap}
+.pb{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px 0 10px;border-radius:999px;border:1.5px solid var(--blue);background:transparent;color:var(--blue);font-size:15px;font-weight:500}
+.pb svg{width:18px;height:18px}.pb.speaking{background:var(--blue);color:#fff}
+.ib.speaking{background:var(--blue);color:#fff;border-color:var(--blue)}
+.ex{margin:12px 0 0;padding:10px 14px;background:var(--soft);border-radius:10px}
+.ex p{margin:0}.exzh{color:var(--mut);font-size:15px;margin-top:4px!important}
+.ex .say{float:right;margin:-2px -6px 0 8px;width:36px;height:36px}
+dl{margin:12px 0 0;display:grid;grid-template-columns:6.5em 1fr;gap:6px 12px;font-size:15px}
+dt{color:var(--mut)}dd{margin:0}
+.trap{margin-top:12px;font-size:15px;border-left:3px solid var(--red);padding:2px 0 2px 12px}
+details>summary{cursor:pointer;color:var(--blue);font-size:15px;margin-top:10px;min-height:32px;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸ "}details[open]>summary::before{content:"▾ "}
+.tag{display:inline-block;font:600 13px/1 Outfit,"Noto Sans TC",sans-serif;background:var(--red);color:#fff;border-radius:6px;padding:5px 8px;margin-right:8px;vertical-align:2px}
+.stitle{font-size:20px;font-weight:700;margin:0}
+.dir{color:var(--mut);font-size:15px;margin:6px 0 0}
+.ctx{white-space:pre-wrap;background:var(--soft);border-radius:10px;padding:14px 16px;margin:12px 0 0;font-size:16px;line-height:1.7}
+.ctx.en{font-family:Outfit,"Noto Sans TC",sans-serif;font-size:17px}
+.q{border-top:1px dashed var(--line);margin-top:16px;padding-top:14px}
+.qn{font:600 14px Outfit,sans-serif;color:var(--redd)}
+.qt{font-size:17px;font-weight:500;margin:2px 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:15px}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+.timer{display:none;margin:10px 0;align-items:center;gap:12px}
+.timer.on{display:flex}
+.timer .ph{font-size:14px;font-weight:700;width:4.5em}
+.timer .tb{flex:1;height:10px;background:var(--soft);border-radius:5px;overflow:hidden}
+.timer .tb i{display:block;height:100%;width:100%;background:var(--blue)}
+.timer.resp .tb i{background:var(--red)}
+.timer .tn{font:600 20px Outfit,sans-serif;width:3em;text-align:right;white-space:nowrap}
+textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font-size:16px;margin-top:10px;resize:vertical}
+.fb{white-space:pre-wrap;font-size:15px;background:light-dark(#eef4ff,#1a2233);border-radius:10px;padding:12px 14px;margin-top:10px;display:none}
+.fb.on{display:block}
+.model{white-space:pre-wrap;font-family:Outfit,"Noto Sans TC",sans-serif}
+.empty{text-align:center;padding:48px 16px;color:var(--mut)}
+.empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+.flash{text-align:center;padding:36px 20px;min-height:260px;display:grid;place-content:center;gap:10px}
+.flash .big{font:600 clamp(30px,6vw,44px)/1.1 Outfit,"Noto Sans TC",sans-serif}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:600px){.top{grid-template-columns:1fr}.day{font-size:110px}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="sheet">
+  <div class="top">
+    <div class="day" id="dDay">--</div>
+    <div class="meta">
+      <div class="ym" id="dYm">TOEIC 990 每日一頁</div>
+      <h1 class="theme" id="dTheme">載入今日內容中…</h1>
+      <div class="nav">
+        <button id="prev" aria-label="前一天">‹ 前一天</button>
+        <select id="pick" aria-label="選擇日期"></select>
+        <button id="next" aria-label="後一天">後一天 ›</button>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="sW">0/0</b><span>單字已會</span><div class="bar"><i id="bW" style="width:0"></i></div></div>
+    <div class="stat"><b id="sP">0/0</b><span>片語已會</span><div class="bar"><i id="bP" style="width:0"></i></div></div>
+    <div class="stat"><b id="sS">0/0</b><span>口說題已練</span><div class="bar"><i id="bS" style="width:0"></i></div></div>
+  </div>
+</header>
+<nav class="tabs"><div role="tablist">
+  <button class="tab" role="tab" data-t="words" aria-selected="true">單字</button>
+  <button class="tab" role="tab" data-t="phrases" aria-selected="false">片語</button>
+  <button class="tab" role="tab" data-t="speaking" aria-selected="false">口說模擬</button>
+  <button class="tab" role="tab" data-t="review" aria-selected="false">複習</button>
+</div></nav>
+<main id="main"><div class="empty"><b>載入中…</b>正在取得每日內容</div></main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const CHK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>';
+const WK=['日','一','二','三','四','五','六'];
+const KIND={read:'Q1–2 朗讀短文',picture:'Q3–4 描述照片',respond:'Q5–7 回答問題',info:'Q8–10 依資訊回答',opinion:'Q11 表達意見'};
+const tts=null,sample=true;const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const dict=SR?true:null;
+let days=[],cur=null,tab='words',hideZh=false;
+let prog={known:{},done:{}};
+const todayStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+try{const s=JSON.parse(localStorage.getItem('toeic-prog')||'null');if(s&&s.known)prog=s}catch(e){}
+try{tab=localStorage.getItem('toeic-tab')||'words';hideZh=localStorage.getItem('toeic-hide')==='1'}catch(e){}
+
+function header(){
+  if(!cur){$('#dDay').textContent='--';return}
+  const [y,m,d]=cur.date.split('-').map(Number);const dt=new Date(y,m-1,d);
+  $('#dDay').textContent=String(d).padStart(2,'0');
+  $('#dYm').textContent=y+' 年 '+m+' 月 · 星期'+WK[dt.getDay()]+(cur.date===todayStr()?' · 今天':'');
+  $('#dTheme').textContent=cur.theme||'今日主題';
+  const i=days.indexOf(cur);$('#prev').disabled=i>=days.length-1;$('#next').disabled=i<=0;
+  $('#pick').innerHTML=days.map(x=>`<option value="${esc(x.date)}"${x===cur?' selected':''}>${esc(x.date)}</option>`).join('');
+  stats();
+}
+function stats(){
+  if(!cur)return;
+  const w=cur.words||[],p=cur.phrases||[],sp=(cur.speaking||[]).flatMap((s,i)=>(s.questions||[]).map((q,j)=>cur.date+':'+i+':'+j));
+  const kw=w.filter(x=>prog.known['w:'+x.word]).length,kp=p.filter(x=>prog.known['p:'+x.phrase]).length,ks=sp.filter(k=>prog.done[k]).length;
+  const set=(id,b,a,n)=>{$(id).textContent=a+'/'+n;$(b).style.width=(n?a/n*100:0)+'%'};
+  set('#sW','#bW',kw,w.length);set('#sP','#bP',kp,p.length);set('#sS','#bS',ks,sp.length);
+}
+function render(){
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+  const m=$('#main');
+  if(!cur){m.innerHTML='<div class="empty"><b>還沒有內容</b>每日內容會在台北時間早上 7 點左右自動更新，請稍後再回來。</div>';return}
+  if(tab==='words')m.innerHTML=tools()+(cur.words||[]).map(wordCard).join('');
+  else if(tab==='phrases')m.innerHTML=tools()+(cur.phrases||[]).map(phraseCard).join('');
+  else if(tab==='speaking')m.innerHTML=speakIntro()+(cur.speaking||[]).map(speakCard).join('');
+  else review();
+  m.classList.toggle('hidezh',hideZh&&(tab==='words'||tab==='phrases'));
+}
+function tools(){return `<div class="tools"><button class="chip" id="tgZh" aria-pressed="${hideZh}">遮住中文自我測驗</button><span>點擊模糊處可顯示答案</span></div>`}
+function sayBtn(text,cls='ib'){return canSpeak()?`<button class="${cls} say" data-say="${esc(text)}" aria-label="播放發音" title="播放發音">${SPK}</button>`:''}
+function pron(text){return canSpeak()?`<div class="pron"><button class="pb" data-say="${esc(text)}">${SPK}<span>發音</span></button><button class="pb" data-say="${esc(text)}" data-slow="1">${SPK}<span>慢速</span></button></div>`:''}
+function canSpeak(){return !!tts||('speechSynthesis' in window)}
+function knowBtn(key){const on=!!prog.known[key];return `<button class="ib${on?' on':''}" data-know="${esc(key)}" aria-pressed="${on}" aria-label="${on?'已會':'標記為已會'}" title="${on?'已會':'標記為已會'}">${CHK}</button>`}
+function exBlock(e){return e?`<div class="ex">${sayBtn(e.en,'ib')}<p>${esc(e.en)}</p><p class="exzh">${esc(e.zh)}</p></div>`:''}
+function wordCard(w){
+  return `<article class="card"><div class="head"><div class="w"><div class="word">${esc(w.word)}<span class="pos">${esc(w.pos)}</span></div><div class="ipa">${esc(w.ipa)}</div>${pron(w.word)}<div class="zh">${esc(w.zh)}</div></div>${knowBtn('w:'+w.word)}</div>
+  ${(w.examples||[]).map(exBlock).join('')}
+  <details><summary>英英解釋、搭配詞、同反義字</summary><dl>
+  ${w.def?`<dt>英英解釋</dt><dd>${esc(w.def)}</dd>`:''}
+  ${w.collocations?.length?`<dt>常見搭配</dt><dd>${w.collocations.map(esc).join('；')}</dd>`:''}
+  ${w.family?`<dt>詞性變化</dt><dd>${esc(w.family)}</dd>`:''}
+  ${w.synonyms?.length?`<dt>同義字</dt><dd>${w.synonyms.map(esc).join(', ')}</dd>`:''}
+  ${w.antonyms?.length?`<dt>反義字</dt><dd>${w.antonyms.map(esc).join(', ')}</dd>`:''}
+  </dl></details>
+  ${w.trap?`<div class="trap"><b>990 陷阱：</b>${esc(w.trap)}</div>`:''}</article>`;
+}
+function phraseCard(p){
+  return `<article class="card"><div class="head"><div class="w"><div class="word">${esc(p.phrase)}</div>${pron(p.phrase)}<div class="zh">${esc(p.zh)}</div></div>${knowBtn('p:'+p.phrase)}</div>
+  ${p.usage?`<p class="dir">${esc(p.usage)}</p>`:''}${(p.examples||[]).map(exBlock).join('')}
+  ${p.similar?.length?`<p class="dir">相近說法：${p.similar.map(esc).join('；')}</p>`:''}
+  ${p.trap?`<div class="trap"><b>990 陷阱：</b>${esc(p.trap)}</div>`:''}</article>`;
+}
+function speakIntro(){
+  return `<div class="tools"><span>按「開始作答」會先倒數準備時間，再倒數作答時間，就像正式考試。${dict?'可用麥克風口述，系統會轉成文字；':'可在框內打出你的答案；'}${sample?'按「複製給 AI 批改」，再貼到 Gemini 或 ChatGPT 就能得到 990 等級的建議。':''}</span></div>`;
+}
+function speakCard(s,i){
+  const en=s.kind==='read';
+  return `<article class="card"><span class="tag">${esc(KIND[s.kind]||s.kind)}</span><h2 class="stitle" style="display:inline">${esc(s.title)}</h2>
+  ${s.directions?`<p class="dir">${esc(s.directions)}</p>`:''}
+  ${s.context?`<div class="ctx${en?' en':''}">${esc(s.context)}</div>`:''}
+  ${en&&canSpeak()?`<div class="row" style="margin-top:8px"><button class="btn" data-say="${esc(s.context)}">聽示範朗讀</button></div>`:''}
+  ${(s.questions||[]).map((q,j)=>qBlock(s,q,i,j)).join('')}
+  ${s.tips?`<div class="trap"><b>高分策略：</b>${esc(s.tips)}</div>`:''}</article>`;
+}
+function qBlock(s,q,i,j){
+  const k=cur.date+':'+i+':'+j,done=!!prog.done[k];
+  return `<div class="q" data-k="${esc(k)}" data-prep="${+q.prep||0}" data-resp="${+q.resp||30}">
+  <div class="qn">Question ${esc(q.n)} · 準備 ${+q.prep||0} 秒 · 作答 ${+q.resp||30} 秒</div>
+  ${q.text?`<div class="qt">${esc(q.text)}</div>`:''}
+  <div class="row"><button class="btn pri" data-go>開始作答</button>${dict?'<button class="btn" data-mic>🎙 口述</button>':''}${sample?'<button class="btn" data-ai>複製給 AI 批改</button>':''}<button class="btn" data-done aria-pressed="${done}">${done?'✓ 已練習':'標記已練習'}</button></div>
+  <div class="timer"><span class="ph"></span><span class="tb"><i></i></span><span class="tn"></span></div>
+  <textarea placeholder="在這裡打出或口述你的回答（英文）" aria-label="你的回答"></textarea>
+  <div class="fb" aria-live="polite"></div>
+  <details><summary>看 990 範例答案</summary><div class="ex">${sayBtn(q.model||'')}<p class="model">${esc(q.model)}</p>${q.modelZh?`<p class="exzh">${esc(q.modelZh)}</p>`:''}</div></details></div>`;
+}
+let flash=null;
+function review(){
+  const pool=[];
+  days.slice(0,30).forEach(d=>{(d.words||[]).forEach(w=>{if(!prog.known['w:'+w.word])pool.push({k:'w:'+w.word,front:w.zh,back:w.word,sub:(w.examples?.[0]?.en)||'',date:d.date})});(d.phrases||[]).forEach(p=>{if(!prog.known['p:'+p.phrase])pool.push({k:'p:'+p.phrase,front:p.zh,back:p.phrase,sub:(p.examples?.[0]?.en)||'',date:d.date})})});
+  const m=$('#main');
+  if(!pool.length){m.innerHTML='<div class="empty"><b>全部都會了</b>近 30 天的單字與片語都已標記為已會。</div>';return}
+  if(!flash||!pool.find(x=>x.k===flash.k)){flash=pool[Math.floor(Math.random()*pool.length)];flash.open=false}
+  m.innerHTML=`<div class="tools"><span>近 30 天尚未標記「已會」的單字與片語：共 ${pool.length} 個。看中文，想出英文。</span></div>
+  <div class="card flash"><div class="note">${esc(flash.date)}</div><div class="big">${esc(flash.front)}</div>
+  ${flash.open?`<div class="big" style="color:var(--redd)">${esc(flash.back)}</div><p class="dir">${esc(flash.sub)}</p>`:''}
+  <div class="row" style="justify-content:center">${flash.open?`<button class="btn" data-rv="again">還不熟，下一個</button><button class="btn pri" data-rv="know">我會了</button>${sayBtn(flash.back,'btn')}`:'<button class="btn pri" data-rv="show">顯示答案</button>'}</div></div>`;
+}
+
+/* persistence */
+let saveT=null;
+function saveProg(){
+  try{localStorage.setItem('toeic-prog',JSON.stringify(prog))}catch(e){}
+}
+
+/* events */
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('button,.zh,.exzh');if(!t)return;
+  if(t.classList.contains('zh')||t.classList.contains('exzh')){t.classList.toggle('show');return}
+  if(t.classList.contains('tab')){tab=t.dataset.t;try{localStorage.setItem('toeic-tab',tab)}catch(_){}render();return}
+  if(t.id==='tgZh'){hideZh=!hideZh;try{localStorage.setItem('toeic-hide',hideZh?'1':'0')}catch(_){}render();return}
+  if(t.id==='prev'||t.id==='next'){const i=days.indexOf(cur)+(t.id==='prev'?1:-1);if(days[i]){cur=days[i];header();render()}return}
+  if(t.dataset.say!==undefined){speak(t.dataset.say,t,!!t.dataset.slow);return}
+  if(t.dataset.know){const k=t.dataset.know;if(prog.known[k])delete prog.known[k];else prog.known[k]=todayStr();saveProg();const on=!!prog.known[k];t.classList.toggle('on',on);t.setAttribute('aria-pressed',on);stats();return}
+  if(t.dataset.rv){if(t.dataset.rv==='show')flash.open=true;else{if(t.dataset.rv==='know'){prog.known[flash.k]=todayStr();saveProg()}flash=null}review();return}
+  const q=t.closest('.q');if(!q)return;
+  if(t.dataset.go!==undefined)runTimer(q,t);
+  else if(t.dataset.mic!==undefined)mic(q,t);
+  else if(t.dataset.ai!==undefined)grade(q,t);
+  else if(t.dataset.done!==undefined){const k=q.dataset.k;if(prog.done[k])delete prog.done[k];else prog.done[k]=todayStr();saveProg();t.textContent=prog.done[k]?'✓ 已練習':'標記已練習';stats()}
+});
+$('#pick').addEventListener('change',e=>{const d=days.find(x=>x.date===e.target.value);if(d){cur=d;header();render()}});
+
+let speakingBtn=null;
+let ttsOk=true;
+function pickVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));return v.find(x=>/Google US English|Samantha|Aria|Jenny|Natural/i.test(x.name))||v[0]||null}catch(_){return null}}
+function webSpeak(text,rate){return new Promise(res=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';const v=pickVoice();if(v)u.voice=v;u.rate=rate;u.onend=u.onerror=()=>res();speechSynthesis.speak(u)}catch(_){res()}})}
+function stopAll(){try{tts&&tts.stop()}catch(_){}try{speechSynthesis.cancel()}catch(_){}}
+async function speak(text,btn,slow){
+  if(!text)return;
+  if(speakingBtn===btn){stopAll();btn.classList.remove('speaking');speakingBtn=null;return}
+  stopAll();speakingBtn?.classList.remove('speaking');speakingBtn=btn;btn.classList.add('speaking');
+  const rate=slow?0.7:(text.length<40?0.9:1);
+  let done=false;
+  if(tts&&ttsOk){try{await tts.speak(text,{language:'en',rate});done=true}catch(e){if(e&&(e.code==='not_granted'||e.code==='unavailable'))ttsOk=false;done=!!(e&&e.code==='viewer_stopped')}}
+  if(!done&&('speechSynthesis' in window))await webSpeak(text,slow?0.7:0.95);
+  if(speakingBtn===btn){btn.classList.remove('speaking');speakingBtn=null}
+}
+try{speechSynthesis.onvoiceschanged=()=>{}}catch(_){}
+const timers=new Map();
+function runTimer(q,btn){
+  const old=timers.get(q);if(old){clearInterval(old);timers.delete(q);q.querySelector('.timer').className='timer';btn.textContent='開始作答';return}
+  const el=q.querySelector('.timer'),ph=el.querySelector('.ph'),bar=el.querySelector('i'),tn=el.querySelector('.tn');
+  const prep=+q.dataset.prep,resp=+q.dataset.resp;let phase=prep>0?'prep':'resp',left=phase==='prep'?prep:resp,total=left;
+  const paint=()=>{el.className='timer on'+(phase==='resp'?' resp':'');ph.textContent=phase==='prep'?'準備':'作答中';tn.textContent=left+'s';bar.style.width=(left/total*100)+'%'};
+  btn.textContent='停止';paint();
+  const id=setInterval(()=>{left--;if(left<0){if(phase==='prep'){phase='resp';left=total=resp;paint();return}clearInterval(id);timers.delete(q);ph.textContent='時間到';tn.textContent='';bar.style.width='0';btn.textContent='再練一次';return}paint()},1000);
+  timers.set(q,id);
+}
+let micQ=null,rec=null;
+function mic(q,btn){
+  if(!SR)return;
+  if(rec){const same=micQ===q;try{rec.stop()}catch(_){}if(same)return}
+  micQ=q;const ta=q.querySelector('textarea');const base=ta.value?ta.value.trim()+' ':'';let finals='';
+  const r=new SR();rec=r;r.lang='en-US';r.continuous=true;r.interimResults=true;
+  r.onresult=e=>{let interim='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)finals+=t+' ';else interim+=t}ta.value=base+finals+interim};
+  r.onstart=()=>{btn.textContent='■ 停止口述'};
+  r.onend=()=>{btn.textContent='🎙 口述';if(rec===r){rec=null;micQ=null}};
+  r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){const fb=q.querySelector('.fb');fb.classList.add('on');fb.textContent='無法使用麥克風，請在瀏覽器設定允許麥克風，或直接打字作答。'}};
+  try{r.start()}catch(_){btn.textContent='🎙 口述';rec=null;micQ=null}
+}
+async function grade(q,btn){
+  const ta=q.querySelector('textarea'),fb=q.querySelector('.fb');
+  if(!ta.value.trim()){fb.classList.add('on');fb.textContent='請先打出或口述你的回答，再按「複製給 AI 批改」。';return}
+  const ks=q.dataset.k.split(':');const si=+ks[1],qi=+ks[2];const s=cur.speaking[si],qq=s.questions[qi];
+  const prompt=`You are a TOEIC Speaking examiner and coach for a learner aiming at the top score (200/200, level 8). Task type: ${KIND[s.kind]}. Directions: ${s.directions||''}\nContext:\n${s.context||''}\nQuestion: ${qq.text||'(read the passage aloud)'}\nResponse time: ${qq.resp}s.\nLearner's answer (transcribed, so ignore punctuation and casing):\n"""${ta.value.slice(0,3000)}"""\n\nReply in Traditional Chinese (Taiwan) with English examples. Format:\n1) 預估等級：(ETS rubric score for this task type, and why, one line)\n2) 優點：(2 bullets)\n3) 待加強：(grammar, vocabulary, relevance, completeness, organization; quote the learner's exact words and give a corrected version)\n4) 990 升級版：(a rewritten answer of a length speakable in ${qq.resp}s, using the learner's ideas)\nKeep it under 300 words. For read-aloud tasks, compare against the passage and note skipped or changed words, plus pronunciation and stress tips for hard words.`;
+  fb.classList.add('on');
+  let ok=false;try{await navigator.clipboard.writeText(prompt);ok=true}catch(_){}
+  if(!ok){fb.innerHTML='自動複製失敗，請長按下方文字全選複製：<textarea readonly style="min-height:120px"></textarea>';fb.querySelector('textarea').value=prompt;return}
+  fb.innerHTML='已複製批改指令。打開 <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a> 或 <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>，貼上送出就會看到評分與 990 升級版。';
+}
+
+/* boot */
+function pickDefault(){const t=todayStr();cur=days.find(d=>d.date<=t)||days[days.length-1]||null}
+header();render();
+(async()=>{
+  const to=setTimeout(()=>{if(!days.length)$('#main').innerHTML='<div class="empty"><b>仍在載入</b>連線較慢，請稍候…</div>'},10000);
+  try{
+    const idx=await (await fetch('data/index.json',{cache:'no-cache'})).json();
+    const dates=(idx.dates||[]).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse().slice(0,60);
+    const got=await Promise.all(dates.map(d=>fetch('data/days/'+d+'.json',{cache:d===dates[0]?'no-cache':'default'}).then(r=>r.ok?r.json():null).catch(()=>null)));
+    days=got.filter(d=>d&&d.date);clearTimeout(to);pickDefault();header();render();
+  }catch(_){clearTimeout(to);$('#main').innerHTML='<div class="empty"><b>載入失敗</b>請檢查網路後重新整理頁面。</div>'}
+})();
+}
+</script>
+</body>
+</html>
