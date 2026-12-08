@@ -62,7 +62,7 @@ main{max-width:860px;margin:0 auto;padding:22px max(5vw,16px) 80px}
 .ib{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--soft);display:grid;place-items:center}
 .ib svg{width:20px;height:20px}
 .ib.on{background:var(--ok);border-color:var(--ok);color:#fff}
-.pron{display:flex;gap:8px;margin:8px 0 2px;flex-wrap:wrap}
+.pron{display:flex;gap:8px;margin:8px 0 2px;flex-wrap:wrap}.ex .pron{margin-top:10px}.ex .pb{min-height:36px;font-size:14px;background:var(--card)}
 .pb{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px 0 10px;border-radius:999px;border:1.5px solid var(--blue);background:transparent;color:var(--blue);font-size:15px;font-weight:500}
 .pb svg{width:18px;height:18px}.pb.speaking{background:var(--blue);color:#fff}
 .ib.speaking{background:var(--blue);color:#fff;border-color:var(--blue)}
@@ -182,7 +182,7 @@ function sayBtn(text,cls='ib'){return canSpeak()?`<button class="${cls} say" dat
 function pron(text){return canSpeak()?`<div class="pron"><button class="pb" data-say="${esc(text)}">${SPK}<span>發音</span></button><button class="pb" data-say="${esc(text)}" data-slow="1">${SPK}<span>慢速</span></button></div>`:''}
 function canSpeak(){return !!tts||('speechSynthesis' in window)}
 function knowBtn(key){const on=!!prog.known[key];return `<button class="ib${on?' on':''}" data-know="${esc(key)}" aria-pressed="${on}" aria-label="${on?'已會':'標記為已會'}" title="${on?'已會':'標記為已會'}">${CHK}</button>`}
-function exBlock(e){return e?`<div class="ex">${sayBtn(e.en,'ib')}<p>${esc(e.en)}</p><p class="exzh">${esc(e.zh)}</p></div>`:''}
+function exBlock(e){return e?`<div class="ex"><p>${esc(e.en)}</p><p class="exzh">${esc(e.zh)}</p>${pron(e.en)}</div>`:''}
 function wordCard(w){
   return `<article class="card"><div class="head"><div class="w"><div class="word">${esc(w.word)}<span class="pos">${esc(w.pos)}</span></div><div class="ipa">${esc(w.ipa)}</div>${pron(w.word)}<div class="zh">${esc(w.zh)}</div></div>${knowBtn('w:'+w.word)}</div>
   ${(w.examples||[]).map(exBlock).join('')}
@@ -209,7 +209,7 @@ function speakCard(s,i){
   return `<article class="card"><span class="tag">${esc(KIND[s.kind]||s.kind)}</span><h2 class="stitle" style="display:inline">${esc(s.title)}</h2>
   ${s.directions?`<p class="dir">${esc(s.directions)}</p>`:''}
   ${s.context?`<div class="ctx${en?' en':''}">${esc(s.context)}</div>`:''}
-  ${en&&canSpeak()?`<div class="row" style="margin-top:8px"><button class="btn" data-say="${esc(s.context)}">聽示範朗讀</button></div>`:''}
+  ${en&&canSpeak()?`<div class="row" style="margin-top:8px"><button class="btn" data-say="${esc(s.context)}">聽示範朗讀</button><button class="btn" data-say="${esc(s.context)}" data-slow="1">慢速朗讀</button></div>`:''}
   ${(s.questions||[]).map((q,j)=>qBlock(s,q,i,j)).join('')}
   ${s.tips?`<div class="trap"><b>高分策略：</b>${esc(s.tips)}</div>`:''}</article>`;
 }
@@ -222,7 +222,7 @@ function qBlock(s,q,i,j){
   <div class="timer"><span class="ph"></span><span class="tb"><i></i></span><span class="tn"></span></div>
   <textarea placeholder="在這裡打出或口述你的回答（英文）" aria-label="你的回答"></textarea>
   <div class="fb" aria-live="polite"></div>
-  <details><summary>看 990 範例答案</summary><div class="ex">${sayBtn(q.model||'')}<p class="model">${esc(q.model)}</p>${q.modelZh?`<p class="exzh">${esc(q.modelZh)}</p>`:''}</div></details></div>`;
+  <details><summary>看 990 範例答案</summary><div class="ex"><p class="model">${esc(q.model)}</p>${q.modelZh?`<p class="exzh">${esc(q.modelZh)}</p>`:''}${pron((q.model||'').replace(/[↗↘\/]/g,' ').replace(/（[^）]*）/g,''))}</div></details></div>`;
 }
 let flash=null;
 function review(){
