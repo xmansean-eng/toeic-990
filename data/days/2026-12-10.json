@@ -1,0 +1,572 @@
+{
+ "date": "2026-12-10",
+ "theme": "物流運輸與供應鏈",
+ "words": [
+  {
+   "word": "expedite",
+   "pos": "v.",
+   "ipa": "/ˈekspədaɪt/",
+   "zh": "加速處理、加快（流程或出貨）",
+   "def": "to make a process or action happen more quickly",
+   "examples": [
+    {
+     "en": "We paid an additional fee to expedite the shipment of replacement parts.",
+     "zh": "我們多付了一筆費用，以加快替換零件的出貨。"
+    },
+    {
+     "en": "To expedite your refund, please include your order number in all correspondence.",
+     "zh": "為了加快退款處理，請在所有往來信件中附上您的訂單編號。"
+    }
+   ],
+   "collocations": [
+    "expedite the process/delivery/shipment",
+    "expedited shipping 快速配送",
+    "expedite an order"
+   ],
+   "family": "expedition (n. 遠征；迅速)、expeditious (adj. 迅速的)、expeditiously (adv.)、expedited (adj. 加急的)",
+   "synonyms": [
+    "accelerate",
+    "speed up",
+    "hasten",
+    "fast-track"
+   ],
+   "antonyms": [
+    "delay",
+    "hinder",
+    "impede"
+   ],
+   "trap": "Part 5 常考 expedite 後面直接接受詞（expedite the order），不加 up；expedited shipping 是固定說法。注意 expeditious（迅速的）與 expedition（遠征隊）意思差很多，Part 7 同義題會把 expedite 換成 speed up。"
+  },
+  {
+   "word": "consignment",
+   "pos": "n.",
+   "ipa": "/kənˈsaɪnmənt/",
+   "zh": "一批貨物；寄售",
+   "def": "a quantity of goods sent or delivered to someone at one time; also, an arrangement to sell goods and pay the owner only after they are sold",
+   "examples": [
+    {
+     "en": "The latest consignment of office furniture arrived damaged and was returned to the supplier.",
+     "zh": "最新一批辦公家具送達時已損壞，已退回給供應商。"
+    },
+    {
+     "en": "The boutique sells handmade jewelry on consignment, paying the artists only when items are sold.",
+     "zh": "這家精品店以寄售方式販售手工飾品，商品賣出後才付款給創作者。"
+    }
+   ],
+   "collocations": [
+    "a consignment of goods",
+    "on consignment 寄售",
+    "consignment note 託運單"
+   ],
+   "family": "consign (v. 託運；交付)、consignor (n. 託運人)、consignee (n. 收貨人)",
+   "synonyms": [
+    "shipment",
+    "delivery",
+    "batch",
+    "load"
+   ],
+   "antonyms": [],
+   "trap": "consignor（寄貨人）和 consignee（收貨人）是 Part 7 細節題陷阱，-or 是動作者、-ee 是接受者。on consignment 是「寄售」，不是「託運中」（in transit）。"
+  },
+  {
+   "word": "discrepancy",
+   "pos": "n.",
+   "ipa": "/dɪˈskrepənsi/",
+   "zh": "不一致、差異（尤指數字或紀錄）",
+   "def": "a difference between two things that should be the same, such as two sets of figures or reports",
+   "examples": [
+    {
+     "en": "The auditor noticed a discrepancy between the invoice and the packing list.",
+     "zh": "稽核人員發現發票與裝箱單之間有不一致之處。"
+    },
+    {
+     "en": "Please report any discrepancies in your order within three business days of delivery.",
+     "zh": "若訂單有任何不符之處，請於到貨後三個工作天內回報。"
+    }
+   ],
+   "collocations": [
+    "a discrepancy between A and B",
+    "a discrepancy in the figures/records",
+    "resolve/reconcile a discrepancy"
+   ],
+   "family": "discrepant (adj. 不一致的)",
+   "synonyms": [
+    "inconsistency",
+    "mismatch",
+    "disparity",
+    "variance"
+   ],
+   "antonyms": [
+    "agreement",
+    "consistency",
+    "correspondence"
+   ],
+   "trap": "固定介系詞：discrepancy between A and B / discrepancy in + 名詞，Part 5 常以介系詞挖空。不要和 discretion（裁量權，昨天的 at the discretion of）混淆。Part 7 常把「數量不符」改寫成 the figures do not match。"
+  },
+  {
+   "word": "perishable",
+   "pos": "adj.",
+   "ipa": "/ˈperɪʃəbl/",
+   "zh": "易腐壞的",
+   "def": "(of food or goods) likely to decay or go bad quickly",
+   "examples": [
+    {
+     "en": "Perishable items such as dairy and seafood must be stored in refrigerated containers.",
+     "zh": "乳製品和海鮮等易腐食品必須存放在冷藏貨櫃中。"
+    },
+    {
+     "en": "Because the goods are perishable, the carrier guarantees delivery within 24 hours.",
+     "zh": "由於貨物容易腐壞，承運商保證 24 小時內送達。"
+    }
+   ],
+   "collocations": [
+    "perishable goods/items/food",
+    "highly perishable",
+    "perishables (n. 易腐品，複數名詞)"
+   ],
+   "family": "perish (v. 腐爛；死亡)、perishables (n. 易腐品)、imperishable / nonperishable (adj. 不易腐壞的)",
+   "synonyms": [
+    "spoilable",
+    "short-lived",
+    "decomposable"
+   ],
+   "antonyms": [
+    "nonperishable",
+    "durable",
+    "long-lasting"
+   ],
+   "trap": "perishables 可直接當複數名詞用（Store perishables in the cooler.），Part 5 詞性題會考。反義常見 nonperishable，Part 7 會說 canned and nonperishable items（罐頭與不易腐壞食品）。"
+  },
+  {
+   "word": "backlog",
+   "pos": "n.",
+   "ipa": "/ˈbæklɔːɡ/",
+   "zh": "積壓（未處理的工作或訂單）",
+   "def": "an amount of work, orders, etc. that should have been dealt with earlier but has not been done yet",
+   "examples": [
+    {
+     "en": "The new sorting machines helped the warehouse clear its backlog of orders within a week.",
+     "zh": "新的分揀機幫助倉庫在一週內清完積壓的訂單。"
+    },
+    {
+     "en": "Due to a backlog of applications, processing may take up to six weeks.",
+     "zh": "由於申請案件積壓，處理時間可能長達六週。"
+    }
+   ],
+   "collocations": [
+    "a backlog of orders/work",
+    "clear/reduce/tackle a backlog",
+    "a growing backlog"
+   ],
+   "family": "backlogged (adj. 積壓的、堆積待處理的)",
+   "synonyms": [
+    "accumulation",
+    "pileup",
+    "arrears (欠款)"
+   ],
+   "antonyms": [],
+   "trap": "固定搭配 a backlog of + 名詞，動詞常用 clear / reduce / work through，不用 solve。Part 7 常以 behind schedule、unprocessed orders 同義改寫。"
+  },
+  {
+   "word": "surcharge",
+   "pos": "n.",
+   "ipa": "/ˈsɜːrtʃɑːrdʒ/",
+   "zh": "附加費、額外費用",
+   "def": "an extra amount of money that you have to pay in addition to the usual price",
+   "examples": [
+    {
+     "en": "A fuel surcharge of five percent will be added to all international shipments.",
+     "zh": "所有國際貨運將加收百分之五的燃油附加費。"
+    },
+    {
+     "en": "Orders delivered on Sundays are subject to a $15 surcharge.",
+     "zh": "週日配送的訂單需加收 15 美元附加費。"
+    }
+   ],
+   "collocations": [
+    "a fuel/peak-season surcharge",
+    "impose/add/waive a surcharge",
+    "a surcharge on/for + 項目"
+   ],
+   "family": "surcharge (v. 加收費用，常用被動 be surcharged)",
+   "synonyms": [
+    "additional charge",
+    "extra fee",
+    "levy"
+   ],
+   "antonyms": [
+    "discount",
+    "rebate"
+   ],
+   "trap": "Part 7 常考「哪種情況會被收額外費用」，答案把 surcharge 改寫為 additional fee。介系詞 a surcharge on/for something；waive a surcharge 是「免收附加費」。"
+  },
+  {
+   "word": "replenish",
+   "pos": "v.",
+   "ipa": "/rɪˈplenɪʃ/",
+   "zh": "補充（庫存、存貨）",
+   "def": "to fill something up again or bring it back to its former level by adding more",
+   "examples": [
+    {
+     "en": "Store managers are responsible for replenishing stock before the weekend rush.",
+     "zh": "店經理負責在週末人潮前補足庫存。"
+    },
+    {
+     "en": "The system automatically reorders supplies when inventory needs to be replenished.",
+     "zh": "當存貨需要補充時，系統會自動重新訂購物資。"
+    }
+   ],
+   "collocations": [
+    "replenish stock/inventory/supplies",
+    "replenish the shelves",
+    "be replenished regularly"
+   ],
+   "family": "replenishment (n. 補貨)、replete (adj. 充滿的，相關字根)",
+   "synonyms": [
+    "restock",
+    "refill",
+    "top up",
+    "resupply"
+   ],
+   "antonyms": [
+    "deplete",
+    "exhaust",
+    "drain"
+   ],
+   "trap": "replenish 是及物動詞，直接接受詞（replenish inventory），不用 replenish for。反義 deplete（耗盡）常在同一篇 Part 6 出現，形成語意對比題；名詞 replenishment 常和 inventory 一起出現（inventory replenishment）。"
+  },
+  {
+   "word": "streamline",
+   "pos": "v.",
+   "ipa": "/ˈstriːmlaɪn/",
+   "zh": "精簡、使（流程）更有效率",
+   "def": "to make a system, organization or process more efficient by simplifying it or removing unnecessary steps",
+   "examples": [
+    {
+     "en": "The company streamlined its distribution network by closing two regional warehouses.",
+     "zh": "公司關閉兩座區域倉庫，精簡了配銷網路。"
+    },
+    {
+     "en": "The new software is designed to streamline the customs clearance process.",
+     "zh": "新軟體的設計目的是簡化通關流程。"
+    }
+   ],
+   "collocations": [
+    "streamline operations/procedures/the process",
+    "a streamlined workflow",
+    "efforts to streamline"
+   ],
+   "family": "streamlined (adj. 精簡的；流線型的)、streamlining (n.)",
+   "synonyms": [
+    "simplify",
+    "rationalize",
+    "optimize",
+    "make more efficient"
+   ],
+   "antonyms": [
+    "complicate",
+    "overcomplicate"
+   ],
+   "trap": "Part 7 文章常寫 to streamline operations，題目選項會改寫成 to improve efficiency 或 to simplify a process；看到「裁減部門、合併流程」就是在 streamline。不要把它理解成字面的「水流」。"
+  },
+  {
+   "word": "tariff",
+   "pos": "n.",
+   "ipa": "/ˈtærɪf/",
+   "zh": "關稅；（服務的）收費表",
+   "def": "a tax charged by a government on goods coming into or going out of a country; also, a list of fixed prices",
+   "examples": [
+    {
+     "en": "The new tariffs on imported steel have increased production costs for local manufacturers.",
+     "zh": "對進口鋼鐵課徵的新關稅提高了本地製造商的生產成本。"
+    },
+    {
+     "en": "Please refer to our current tariff for freight rates to each destination.",
+     "zh": "各目的地的運費請參考我們最新的收費表。"
+    }
+   ],
+   "collocations": [
+    "impose/raise/lift tariffs on + 商品",
+    "import/export tariffs",
+    "tariff barriers 關稅壁壘"
+   ],
+   "family": "tariff (v. 課徵關稅，少用)",
+   "synonyms": [
+    "duty",
+    "customs duty",
+    "levy"
+   ],
+   "antonyms": [
+    "exemption",
+    "subsidy"
+   ],
+   "trap": "介系詞固定 tariffs on + 商品（not tariffs of）。tariff 和 duty 在 Part 7 常互換；但 tariff 在旅館、電信語境可指「價目表」，Part 7 要依上下文判斷，不能一律翻成關稅。"
+  },
+  {
+   "word": "intact",
+   "pos": "adj.",
+   "ipa": "/ɪnˈtækt/",
+   "zh": "完好無缺的",
+   "def": "complete and not damaged or changed",
+   "examples": [
+    {
+     "en": "Despite the long journey, all the glassware arrived intact.",
+     "zh": "儘管運送路途遙遠，所有玻璃器皿都完好無損地送達。"
+    },
+    {
+     "en": "Please make sure the security seal is intact before signing for the package.",
+     "zh": "簽收包裹前，請先確認防拆封條完好。"
+    }
+   ],
+   "collocations": [
+    "remain/stay intact",
+    "arrive intact",
+    "keep something intact"
+   ],
+   "family": "intactness (n. 罕用)；同字根 tact/tang（觸碰）：intangible、contact",
+   "synonyms": [
+    "undamaged",
+    "unbroken",
+    "whole",
+    "in one piece"
+   ],
+   "antonyms": [
+    "damaged",
+    "broken",
+    "impaired"
+   ],
+   "trap": "intact 是形容詞，常放在 arrive / remain 後當補語（arrive intact），Part 5 常和副詞 intactly（幾乎不用）做詞性陷阱。Part 7 會把 arrived intact 改寫成 was not damaged during shipping。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "in transit",
+   "zh": "運送途中",
+   "usage": "形容貨物、人正在運輸過程中，常放在 be 動詞後或名詞後；goods in transit 是會計與物流常用說法。",
+   "examples": [
+    {
+     "en": "Your package is currently in transit and is expected to arrive on Thursday.",
+     "zh": "您的包裹目前正在運送途中，預計週四送達。"
+    },
+    {
+     "en": "The carrier is liable for any goods damaged in transit.",
+     "zh": "運送途中受損的貨物由承運商負責賠償。"
+    }
+   ],
+   "similar": [
+    "en route",
+    "on the way",
+    "being shipped"
+   ],
+   "trap": "in transit 不加冠詞（不是 in the transit）。Part 7 物流追蹤通知常問 What is the status of the order? 答案就是 It has been shipped / It is on its way。"
+  },
+  {
+   "phrase": "on back order",
+   "zh": "缺貨待補、延後出貨",
+   "usage": "指商品目前缺貨，已接受訂單但要等補貨後才出貨；也可說 be back-ordered。",
+   "examples": [
+    {
+     "en": "The printer cartridges you requested are on back order until the end of the month.",
+     "zh": "您訂購的印表機墨水匣目前缺貨，月底前才會補貨出貨。"
+    }
+   ],
+   "similar": [
+    "out of stock",
+    "temporarily unavailable",
+    "back-ordered"
+   ],
+   "trap": "on back order ≠ 取消訂單：訂單仍有效，只是延後出貨。Part 7 常考「為什麼延遲出貨」，答案改寫為 An item is temporarily out of stock。"
+  },
+  {
+   "phrase": "ahead of schedule",
+   "zh": "比預定提早",
+   "usage": "形容工作、計畫或運送比原定時間更早完成；反義是 behind schedule，準時是 on schedule。",
+   "examples": [
+    {
+     "en": "Thanks to favorable weather, the vessel docked two days ahead of schedule.",
+     "zh": "由於天候良好，船隻比預定提早兩天靠港。"
+    }
+   ],
+   "similar": [
+    "earlier than planned",
+    "ahead of time",
+    "early"
+   ],
+   "trap": "三個介系詞片語要分清楚：ahead of / behind / on schedule；Part 5 會只挖空 ahead 或 behind 讓你依語意選擇。注意 schedule 前不加 the。"
+  },
+  {
+   "phrase": "be subject to",
+   "zh": "受…約束；可能會…（遭受）",
+   "usage": "後接名詞，表示「必須遵守」或「可能受到（變動、費用）」，合約、公告、價目表必備句型。",
+   "examples": [
+    {
+     "en": "All prices are subject to change without notice.",
+     "zh": "所有價格如有變動，恕不另行通知。"
+    },
+    {
+     "en": "Imported goods are subject to inspection by customs officials.",
+     "zh": "進口貨物須接受海關人員檢查。"
+    }
+   ],
+   "similar": [
+    "be liable to",
+    "be dependent on",
+    "be governed by"
+   ],
+   "trap": "to 是介系詞，後接名詞或動名詞（subject to approval / subject to change），不接原形動詞。Part 5 常考 subject to 和 subjected to（被迫遭受）的差別。"
+  },
+  {
+   "phrase": "run short of",
+   "zh": "（物資）快用完、不足",
+   "usage": "表示某物逐漸不夠用；主詞是人或單位，後接不足的東西。也可說 something is running short。",
+   "examples": [
+    {
+     "en": "The warehouse is running short of packing materials, so please place an order today.",
+     "zh": "倉庫的包裝材料快不夠用了，請今天下單。"
+    }
+   ],
+   "similar": [
+    "run low on",
+    "run out of (用完)",
+    "be short of"
+   ],
+   "trap": "run short of（快不夠）與 run out of（已用完）程度不同，Part 7 推論題會用這個差異設陷阱。主詞是人／單位，物品當主詞時用 Supplies are running short。"
+  },
+  {
+   "phrase": "in bulk",
+   "zh": "大量、批量（購買或運送）",
+   "usage": "商業語境指大量採購或整批運送，通常能享折扣；bulk 也可當形容詞：bulk orders / bulk discounts。",
+   "examples": [
+    {
+     "en": "Buying paper in bulk allows us to save nearly 20 percent each quarter.",
+     "zh": "大量採購紙張讓我們每季節省將近兩成費用。"
+    }
+   ],
+   "similar": [
+    "in large quantities",
+    "wholesale",
+    "in volume"
+   ],
+   "trap": "in bulk 不加冠詞（不是 in a bulk）。Part 7 常見 bulk discount 被改寫為 a reduced price for large orders；the bulk of 則是「大部分」，意思完全不同。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "物流中心內部廣播",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Attention, all Brightwater Logistics staff. Due to severe weather along the Pacific coast, incoming consignments from Vladivostok and Yokohama will be delayed by approximately forty-eight hours. To reduce the backlog, the Thornbury warehouse will extend its operating hours this weekend. In the meantime, supervisors should reassign forklift operators, prioritize perishable goods, and notify affected clients by Friday afternoon. Thank you for your cooperation and flexibility.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nATTENTION, ↘ / all BRIGHTWATER Logistics staff. ↘ / Due to SEVERE weather / along the Pacific COAST, / incoming CONSIGNMENTS / from VLADIVOSTOK ↗ and YOKOHAMA ↘ / will be DELAYED / by approximately FORTY-EIGHT hours. ↘",
+     "modelZh": "開頭 Attention 後短暫停頓再說對象。地名 Vladivostok、Yokohama 兩項並列：前升後降。後段三項列舉 reassign forklift operators ↗, prioritize perishable goods ↗, and notify affected clients ↘ 要前升後降，每項之間清楚停頓。"
+    }
+   ],
+   "tips": "難字發音：Vladivostok /ˌvlædɪˈvɑːstɑːk/、consignments /kənˈsaɪnmənts/、approximately /əˈprɑːksɪmətli/、perishable /ˈperɪʃəbl/。forty-eight 重音在 EIGHT。複數 consignments、operators、goods 的尾音 -s/-z 要發出來，這是發音分數的細節。"
+  },
+  {
+   "kind": "picture",
+   "title": "倉庫裝卸區",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】一座大型倉庫的裝卸碼頭。前景有一位戴黃色安全帽、穿螢光背心的男性正在操作堆高機，把一個裝滿紙箱的棧板抬起來。旁邊一位女性員工拿著平板電腦，正在核對箱子上的標籤。右側有一輛貨車後車門打開，停靠在碼頭邊。背景是一排排高聳的金屬貨架，上面堆滿了紙箱，天花板有明亮的燈光。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken at the loading dock of a large warehouse. In the foreground, a man wearing a yellow hard hat and a safety vest is operating a forklift. He's lifting a pallet stacked with cardboard boxes. Next to him, a female worker is holding a tablet, and it looks like she's checking the labels on the boxes. On the right, a truck is parked at the dock with its rear doors open. In the background, there are rows of tall metal shelves filled with boxes.",
+     "modelZh": "結構：地點（warehouse loading dock）→ 前景主角（穿著＋動作 operating a forklift）→ 旁邊人物＋推測（it looks like…）→ 右側貨車 → 背景貨架。"
+    }
+   ],
+   "tips": "先講地點、再依「前景→旁邊→右側→背景」移動視線，評分者會覺得組織清楚。記住倉庫常用字：forklift（堆高機）、pallet（棧板）、hard hat（安全帽）、loading dock（裝卸碼頭）、shelves/racks（貨架）。不確定時用 it looks like / appears to 推測，比猜錯具體名詞安全。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：網購與配送",
+   "directions": "想像一家物流公司正在你所在的地區做市場調查，你同意接受關於「網購配送」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How often do you shop online, and what do you usually buy?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I shop online about two or three times a month. I usually buy household items like detergent and paper towels, and sometimes books or electronics.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "What is the longest you would be willing to wait for an online order to arrive? Why?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I'd say about five days at most. If it takes longer than that, I'd rather just go to a local store and get the item right away.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "Would you be willing to pay an extra fee for faster delivery? Why or why not?",
+     "prep": 3,
+     "resp": 30,
+     "model": "It depends on what I'm ordering, but generally, yes. For urgent items, I'm happy to pay a small surcharge. For example, last month my laptop charger broke right before a business trip, so I paid extra to expedite the delivery, and it arrived the next morning. For everyday items, though, I usually choose free standard shipping and buy in bulk so I don't run short of anything.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5 兩個問題（how often + what）都要回答，頻率給具體數字。Q6 先給明確天數再說理由。Q7 用 It depends…, but generally… 開頭先表態，再用 For example 給一個真實情境；今天的 surcharge、expedite、in bulk、run short of 都可以自然放進去。"
+  },
+  {
+   "kind": "info",
+   "title": "配送路線表",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Harlow Fresh Distribution — Daily Delivery Schedule\nDate: Thursday, March 12 · Route 7\nDriver: Tom Becker · Vehicle: Refrigerated truck R-214\n\n7:00 a.m.   Depart Harlow warehouse (Dock 3)\n8:15 a.m.   Greenleaf Market — 40 cases of fresh produce\n9:30 a.m.   Bellavista Restaurant — 12 cases of seafood*\n11:00 a.m.  Oakridge Hospital cafeteria — 25 cases of dairy\n12:00 – 12:45 p.m.  Lunch break\n1:30 p.m.   Sunrise Bakery — 30 bags of flour; collect empty crates\n3:00 p.m.   Return to warehouse; unload crates\n\nSame-day add-on orders: $35 surcharge per stop\n* Seafood must be kept below 2°C. Customer signature required.",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, this is Tom Becker. I'm driving Route 7 on Thursday. What time do I leave the warehouse, and which truck will I be using?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Hi, Tom. You'll depart from Dock 3 at the Harlow warehouse at 7 a.m., and you'll be driving refrigerated truck R-214.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I believe my first stop is Bellavista Restaurant, right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not quite right. Your first stop is Greenleaf Market at 8:15, where you'll drop off 40 cases of fresh produce. Bellavista Restaurant is your second stop, at 9:30.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "Could you give me the details of all my deliveries before lunch?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. You have three morning deliveries. First, at 8:15, you'll deliver 40 cases of fresh produce to Greenleaf Market. Then, at 9:30, you'll take 12 cases of seafood to Bellavista Restaurant. Please note that the seafood must be kept below two degrees Celsius, and you'll need a customer signature. Finally, at 11, you'll drop off 25 cases of dairy at the Oakridge Hospital cafeteria. After that, you'll have a lunch break from 12 to 12:45.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q9 的錯誤是「順序」：閱讀時要先看清楚第一站是誰。更正三步驟：Actually, that's not quite right → 正確資訊（時間＋地點）→ 順便說明對方提到的那站實際在第幾站。Q10 用 First / Then / Finally 依時間報告，並主動補上星號備註（2°C、需簽收），這是 Q10 拿高分的關鍵。"
+  },
+  {
+   "kind": "opinion",
+   "title": "大量庫存還是即時補貨",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some companies keep large amounts of inventory in their warehouses, while others keep only a small amount and order supplies just when they are needed. Which approach do you think is better for a business, and why? Give specific reasons and examples.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, keeping a moderately large inventory is the safer approach for most businesses.\nFirst, it protects a company from unexpected supply problems. Shipping delays, sudden tariffs, or bad weather can disrupt deliveries, and a business with almost no stock can't serve its customers.\nSecond, it helps maintain customer trust. For example, at a distribution company I worked for, we used to replenish stock only when items ran out. When a major supplier had a backlog, several popular products were on back order for weeks, and we lost a few important clients. After that, we started keeping a safety stock and buying key items in bulk, and complaints dropped noticeably.\nOf course, storage costs money, and perishable goods are an exception.\nBut overall, I believe having enough inventory is worth the extra cost.",
+     "modelZh": "結構：立場 → 理由一（防範供應中斷）→ 理由二（維持客戶信任）＋個人例子（問題→結果→改善）→ 讓步（倉儲成本、易腐品例外）→ 結論。使用了今天的 tariff、replenish、backlog、on back order、in bulk、perishable。"
+    }
+   ],
+   "tips": "第一句就明確選邊；用 moderately 之類的修飾語讓立場更合理而不偏激。例子要有「起因→後果→改善」的完整故事線，比空泛理由更有說服力。讓步句 Of course… But overall… 展現思考深度，60 秒內控制在 130–150 字最穩。"
+  }
+ ]
+}
