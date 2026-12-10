@@ -1,0 +1,592 @@
+{
+ "date": "2026-12-11",
+ "theme": "市場行銷與廣告",
+ "words": [
+  {
+   "word": "endorsement",
+   "pos": "n.",
+   "ipa": "/ɪnˈdɔːrsmənt/",
+   "zh": "（名人）代言；背書、認可",
+   "def": "public approval or support of a person, product or plan, especially by a well-known person in advertising",
+   "examples": [
+    {
+     "en": "The sportswear brand signed a two-year endorsement deal with an Olympic swimmer.",
+     "zh": "這家運動服飾品牌與一位奧運游泳選手簽下為期兩年的代言合約。"
+    },
+    {
+     "en": "The proposal received the board's full endorsement at Tuesday's meeting.",
+     "zh": "這項提案在週二的會議上獲得董事會全力支持。"
+    }
+   ],
+   "collocations": [
+    "an endorsement deal/contract 代言合約",
+    "celebrity endorsement 名人代言",
+    "give/receive full endorsement"
+   ],
+   "family": "endorse (v. 代言；背書；支持)、endorser (n. 代言人)",
+   "synonyms": [
+    "approval",
+    "backing",
+    "sponsorship",
+    "support"
+   ],
+   "antonyms": [
+    "disapproval",
+    "rejection",
+    "opposition"
+   ],
+   "trap": "endorse 也有「在支票背面簽名」的意思（endorse a check），Part 7 銀行題會考。Part 5 詞性題：the board endorsed the plan（動詞）vs. the plan received the board's endorsement（名詞），看空格前有沒有所有格或冠詞。"
+  },
+  {
+   "word": "demographic",
+   "pos": "n.",
+   "ipa": "/ˌdeməˈɡræfɪk/",
+   "zh": "（特定）客群、人口族群；（複數）人口統計資料",
+   "def": "a particular group of people in a population, especially as a target market; (demographics) statistical data about a population",
+   "examples": [
+    {
+     "en": "The new energy drink is aimed at the 18-to-24 demographic.",
+     "zh": "這款新能量飲料鎖定 18 到 24 歲的族群。"
+    },
+    {
+     "en": "Before opening the store, we analyzed the demographics of the neighborhood.",
+     "zh": "開店前，我們分析了這個社區的人口組成資料。"
+    }
+   ],
+   "collocations": [
+    "target demographic 目標客群",
+    "demographic data/trends",
+    "a younger/older demographic"
+   ],
+   "family": "demographics (n. 人口統計資料)、demography (n. 人口學)、demographic (adj. 人口統計的)、demographically (adv.)",
+   "synonyms": [
+    "target group",
+    "segment",
+    "market segment"
+   ],
+   "antonyms": [],
+   "trap": "demographic 單數指「某一族群」，demographics 複數指「人口統計資料」，Part 5 會考單複數與動詞一致（The demographics of the area have changed）。Part 7 同義題常把 target demographic 改寫成 intended customers / target audience。"
+  },
+  {
+   "word": "saturate",
+   "pos": "v.",
+   "ipa": "/ˈsætʃəreɪt/",
+   "zh": "使（市場）飽和；使充滿",
+   "def": "to supply so much of a product that no more can be sold; to fill something completely",
+   "examples": [
+    {
+     "en": "Low-cost smartphones have saturated the domestic market, so the company is expanding overseas.",
+     "zh": "低價智慧型手機已使國內市場飽和，因此公司正向海外擴張。"
+    },
+    {
+     "en": "The campaign saturated local radio stations with thirty-second ads.",
+     "zh": "這波宣傳活動讓地方電台充斥著 30 秒的廣告。"
+    }
+   ],
+   "collocations": [
+    "saturate the market",
+    "a saturated market 飽和市場",
+    "market saturation"
+   ],
+   "family": "saturation (n. 飽和)、saturated (adj. 飽和的)、unsaturated (adj. 未飽和的)",
+   "synonyms": [
+    "flood",
+    "glut",
+    "overload",
+    "fill"
+   ],
+   "antonyms": [
+    "drain",
+    "deplete"
+   ],
+   "trap": "常以被動或形容詞出現：The market is saturated / a saturated market，Part 5 會在 saturated / saturating / saturation 之間考詞性。Part 7 推論題：「市場已飽和」通常是公司「拓展新市場或推出新產品」的理由。"
+  },
+  {
+   "word": "disseminate",
+   "pos": "v.",
+   "ipa": "/dɪˈsemɪneɪt/",
+   "zh": "散播、傳播（資訊）",
+   "def": "to spread information, knowledge or ideas so that they reach many people",
+   "examples": [
+    {
+     "en": "The press office will disseminate the product announcement to all major media outlets.",
+     "zh": "公關室會把產品發表訊息發送給所有主要媒體。"
+    },
+    {
+     "en": "Survey results were disseminated to department heads via the company intranet.",
+     "zh": "調查結果已透過公司內部網路分送給各部門主管。"
+    }
+   ],
+   "collocations": [
+    "disseminate information/findings",
+    "widely disseminated",
+    "disseminate ... to + 對象"
+   ],
+   "family": "dissemination (n. 散播、傳播)",
+   "synonyms": [
+    "distribute",
+    "circulate",
+    "spread",
+    "publicize"
+   ],
+   "antonyms": [
+    "withhold",
+    "suppress",
+    "conceal"
+   ],
+   "trap": "disseminate 是及物動詞，接資訊類受詞，對象用 to（disseminate the report to staff），不能說 disseminate staff。拼字有兩個 s（dis-sem-）。Part 7 會用 distribute / share 作同義改寫。"
+  },
+  {
+   "word": "patronage",
+   "pos": "n.",
+   "ipa": "/ˈpeɪtrənɪdʒ/",
+   "zh": "（顧客的）惠顧、光顧；贊助",
+   "def": "the regular support given to a shop, restaurant or business by its customers; also, financial support from a sponsor",
+   "examples": [
+    {
+     "en": "We thank you for your continued patronage and look forward to serving you again.",
+     "zh": "感謝您長期以來的惠顧，期待再次為您服務。"
+    },
+    {
+     "en": "The museum's new wing was built under the patronage of a local foundation.",
+     "zh": "博物館的新館是在一家地方基金會的贊助下興建的。"
+    }
+   ],
+   "collocations": [
+    "thank you for your patronage",
+    "continued/loyal patronage",
+    "under the patronage of"
+   ],
+   "family": "patron (n. 顧客；贊助人)、patronize (v. 光顧；以高姿態對待)、patronizing (adj. 高高在上的)",
+   "synonyms": [
+    "custom",
+    "business",
+    "support",
+    "sponsorship"
+   ],
+   "antonyms": [],
+   "trap": "Part 6/7 商家信件結尾常見 We appreciate your patronage（= 謝謝您的光顧），不是「贊助」。patron 在 TOEIC 常指「顧客、讀者、觀眾」（library patrons = 圖書館使用者）。patronizing 是貶義「高姿態的」，同義題別選錯。"
+  },
+  {
+   "word": "complimentary",
+   "pos": "adj.",
+   "ipa": "/ˌkɑːmpləˈmentri/",
+   "zh": "免費贈送的；讚美的",
+   "def": "given free of charge, especially as a courtesy; also, expressing praise",
+   "examples": [
+    {
+     "en": "All attendees will receive a complimentary tote bag and product samples.",
+     "zh": "所有參加者都會獲得免費的帆布袋和產品試用品。"
+    },
+    {
+     "en": "The hotel offers complimentary breakfast and Wi-Fi to all guests.",
+     "zh": "飯店提供所有房客免費早餐和無線網路。"
+    }
+   ],
+   "collocations": [
+    "complimentary breakfast/parking/shuttle",
+    "complimentary tickets/samples",
+    "complimentary remarks 讚美的話"
+   ],
+   "family": "compliment (n./v. 讚美)、complimentarily (adv.)",
+   "synonyms": [
+    "free",
+    "free of charge",
+    "at no cost",
+    "courtesy"
+   ],
+   "antonyms": [
+    "paid",
+    "chargeable"
+   ],
+   "trap": "990 必考：complimentary（免費的／讚美的）vs. complementary（互補的，-e-）。Part 7 同義題 complimentary = free / at no extra charge；complementary colors / products 則是「互相搭配」。看到贈品、早餐、停車一定是 -i-。"
+  },
+  {
+   "word": "compelling",
+   "pos": "adj.",
+   "ipa": "/kəmˈpelɪŋ/",
+   "zh": "有說服力的；引人入勝的",
+   "def": "so interesting, convincing or forceful that it makes people pay attention or agree",
+   "examples": [
+    {
+     "en": "The agency presented a compelling case for shifting the budget to online video.",
+     "zh": "廣告公司提出了很有說服力的理由，主張把預算轉向網路影片。"
+    },
+    {
+     "en": "A compelling headline can double the open rate of a marketing e-mail.",
+     "zh": "一個吸引人的標題能讓行銷電子郵件的開信率翻倍。"
+    }
+   ],
+   "collocations": [
+    "a compelling reason/argument/case",
+    "compelling evidence",
+    "a compelling story"
+   ],
+   "family": "compel (v. 迫使)、compelled (adj. 被迫的)、compellingly (adv.)、compulsion (n.)、compulsory (adj. 強制的)",
+   "synonyms": [
+    "convincing",
+    "persuasive",
+    "powerful",
+    "captivating"
+   ],
+   "antonyms": [
+    "unconvincing",
+    "weak",
+    "dull"
+   ],
+   "trap": "Part 5 分詞形容詞：a compelling argument（主動、令人信服的）vs. feel compelled to（被迫的）。compel 的句型是 compel + 人 + to V。不要和 compulsory（強制的、必修的）混淆。"
+  },
+  {
+   "word": "testimonial",
+   "pos": "n.",
+   "ipa": "/ˌtestɪˈmoʊniəl/",
+   "zh": "（顧客）推薦見證、使用心得；推薦信",
+   "def": "a statement from a customer praising a product or service, used in advertising; also, a formal reference letter",
+   "examples": [
+    {
+     "en": "Our website features video testimonials from satisfied clients.",
+     "zh": "我們的網站有滿意客戶的影片見證。"
+    },
+    {
+     "en": "Customers who submit a testimonial will receive a 10 percent discount on their next order.",
+     "zh": "提交使用心得的顧客，下次訂購可享九折優惠。"
+    }
+   ],
+   "collocations": [
+    "customer/client testimonials",
+    "a video testimonial",
+    "provide/submit a testimonial"
+   ],
+   "family": "testimony (n. 證詞；證明)、testify (v. 作證、證明)",
+   "synonyms": [
+    "endorsement",
+    "recommendation",
+    "review",
+    "reference"
+   ],
+   "antonyms": [
+    "complaint",
+    "criticism"
+   ],
+   "trap": "testimonial 是行銷用語（顧客見證），testimony 偏法律（法庭證詞）或抽象「證明」（a testimony to her skill），Part 5 詞彙題會二選一。Part 7 廣告題常問 What is included on the Web site? 答案是 comments from previous customers。"
+  },
+  {
+   "word": "proliferation",
+   "pos": "n.",
+   "ipa": "/prəˌlɪfəˈreɪʃn/",
+   "zh": "激增、迅速擴散",
+   "def": "a rapid increase in the number or amount of something",
+   "examples": [
+    {
+     "en": "The proliferation of streaming platforms has made it harder for advertisers to reach a mass audience.",
+     "zh": "串流平台激增，讓廣告主更難觸及大眾。"
+    },
+    {
+     "en": "Analysts attribute the proliferation of discount stores to rising living costs.",
+     "zh": "分析師把折扣商店的激增歸因於生活成本上漲。"
+    }
+   ],
+   "collocations": [
+    "the proliferation of + 複數名詞",
+    "rapid proliferation"
+   ],
+   "family": "proliferate (v. 激增、擴散)",
+   "synonyms": [
+    "increase",
+    "spread",
+    "expansion",
+    "surge",
+    "boom"
+   ],
+   "antonyms": [
+    "decline",
+    "decrease",
+    "reduction"
+   ],
+   "trap": "固定搭配 the proliferation of + 複數名詞（the proliferation of mobile apps），Part 5 會考介系詞 of。動詞 proliferate 是不及物（Coffee shops have proliferated），不能接受詞。Part 7 會改寫成 a rapid increase in the number of…。"
+  },
+  {
+   "word": "prominently",
+   "pos": "adv.",
+   "ipa": "/ˈprɑːmɪnəntli/",
+   "zh": "顯眼地、突出地",
+   "def": "in a way that is easily seen or noticed; in an important position",
+   "examples": [
+    {
+     "en": "The new logo will be displayed prominently on all packaging.",
+     "zh": "新標誌將醒目地印在所有包裝上。"
+    },
+    {
+     "en": "Our sponsors' names will feature prominently in the conference program.",
+     "zh": "贊助商名稱會在會議手冊中顯著呈現。"
+    }
+   ],
+   "collocations": [
+    "be prominently displayed/featured",
+    "feature prominently in",
+    "figure prominently"
+   ],
+   "family": "prominent (adj. 顯眼的；著名的)、prominence (n. 顯著；聲望)",
+   "synonyms": [
+    "conspicuously",
+    "noticeably",
+    "visibly"
+   ],
+   "antonyms": [
+    "inconspicuously",
+    "discreetly",
+    "subtly"
+   ],
+   "trap": "Part 5 副詞位置題：be ___ displayed / feature ___ in，空格修飾動詞要選 -ly 副詞 prominently，不是 prominent 或 prominence。prominent 也有「知名的」意思（a prominent economist），Part 7 同義題常換成 well-known。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "capitalize on",
+   "zh": "利用（機會、優勢）獲利",
+   "usage": "後面接機會、趨勢、優勢或名氣，表示「趁勢利用」以獲得好處；是行銷與財經文章的高頻動詞片語。",
+   "examples": [
+    {
+     "en": "The brand capitalized on the World Cup by launching a limited-edition jersey.",
+     "zh": "這個品牌趁世界盃推出限量版球衣來搶商機。"
+    },
+    {
+     "en": "We should capitalize on the positive reviews before the holiday season.",
+     "zh": "我們應該在假期旺季前好好利用這些正面評價。"
+    }
+   ],
+   "similar": [
+    "take advantage of",
+    "make the most of",
+    "cash in on"
+   ],
+   "trap": "介系詞固定用 on，不是 capitalize of / in。capitalize 單用還有「把字母大寫」和「提供資本」的意思（a well-capitalized firm = 資本雄厚的公司），Part 7 要看上下文判斷。"
+  },
+  {
+   "phrase": "cater to",
+   "zh": "迎合、滿足（某客群的需求）",
+   "usage": "cater to + 客群／需求，表示產品或服務專門為某群人設計；cater 單用則是「承辦餐飲」。",
+   "examples": [
+    {
+     "en": "The new line of products caters to environmentally conscious consumers.",
+     "zh": "這條新產品線專為注重環保的消費者打造。"
+    },
+    {
+     "en": "The hotel caters mainly to business travelers.",
+     "zh": "這家飯店主要服務商務旅客。"
+    }
+   ],
+   "similar": [
+    "serve",
+    "target",
+    "appeal to",
+    "accommodate"
+   ],
+   "trap": "cater to 的 to 是介系詞，接名詞或動名詞。另一個意思 cater an event / a catering service（外燴），Part 7 公司活動題很常見，不要混成「迎合」。英式也說 cater for，TOEIC 美式以 cater to 為主。"
+  },
+  {
+   "phrase": "by word of mouth",
+   "zh": "透過口耳相傳",
+   "usage": "說明消息或顧客是怎麼來的，常與 spread、hear about、grow 連用；word-of-mouth 可當形容詞（word-of-mouth marketing）。",
+   "examples": [
+    {
+     "en": "Most of our new clients find us by word of mouth.",
+     "zh": "我們大部分的新客戶都是透過口碑找上門的。"
+    },
+    {
+     "en": "The café never advertised; its reputation spread entirely by word of mouth.",
+     "zh": "這家咖啡館從沒打廣告，名聲完全靠口耳相傳。"
+    }
+   ],
+   "similar": [
+    "through personal recommendations",
+    "through referrals"
+   ],
+   "trap": "介系詞用 by（也可用 through），word 不加 s、不加冠詞。Part 7 常問 How did the writer learn about the business? 答案是 From a friend / colleague's recommendation。"
+  },
+  {
+   "phrase": "roll out",
+   "zh": "（分階段）推出、上市",
+   "usage": "指新產品、服務、制度正式推出，常帶有「逐步、分區推出」的意味；名詞為 rollout。",
+   "examples": [
+    {
+     "en": "The company will roll out its loyalty app in three cities next month.",
+     "zh": "公司下個月將在三個城市推出會員 App。"
+    },
+    {
+     "en": "The nationwide rollout is scheduled for early spring.",
+     "zh": "全國性的推出預計在初春進行。"
+    }
+   ],
+   "similar": [
+    "launch",
+    "introduce",
+    "release",
+    "unveil"
+   ],
+   "trap": "名詞 rollout 連寫（the rollout of the new system），動詞 roll out 分開寫，Part 5/6 會考形式。Part 7 同義題常把 roll out 改寫成 introduce / make available。"
+  },
+  {
+   "phrase": "stand out",
+   "zh": "突出、引人注目、脫穎而出",
+   "usage": "stand out from / among + 比較對象，表示比其他人或產品更顯眼；形容詞 standout 指「出色的人或物」。",
+   "examples": [
+    {
+     "en": "Bright packaging helps our products stand out on crowded store shelves.",
+     "zh": "鮮豔的包裝讓我們的產品在擁擠的貨架上更醒目。"
+    },
+    {
+     "en": "Her proposal stood out from the other submissions because of its detailed budget.",
+     "zh": "她的提案因為預算詳細，在其他投件中脫穎而出。"
+    }
+   ],
+   "similar": [
+    "be noticeable",
+    "distinguish oneself",
+    "differentiate"
+   ],
+   "trap": "stand out 是不及物，不能直接接受詞（✗ stand out the competitors），要加 from / among。不要和 stand for（代表）、stand by（待命；支持）、outstanding（傑出的；未付清的）搞混，outstanding balance 是「未付餘額」。"
+  },
+  {
+   "phrase": "in light of",
+   "zh": "鑑於、考慮到",
+   "usage": "正式書面語，後接名詞，說明做決定的原因或背景，常見於公告與商業書信開頭。",
+   "examples": [
+    {
+     "en": "In light of the positive feedback, we will extend the promotion until the end of the month.",
+     "zh": "鑑於反應熱烈，我們將把促銷延長至月底。"
+    },
+    {
+     "en": "In light of rising production costs, prices will increase by 5 percent.",
+     "zh": "考量到生產成本上漲，價格將調漲 5%。"
+    }
+   ],
+   "similar": [
+    "considering",
+    "given",
+    "in view of",
+    "because of"
+   ],
+   "trap": "in light of 不加 the（✗ in the light of 在美式考題少見），後面接名詞而非子句；接子句要用 given that / considering that。和 shed light on（闡明）不同意思。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "電子產品廣播廣告",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Are you looking for a smarter way to manage your home? This Saturday, Velmont Electronics is unveiling its new Aurelia smart speaker at our flagship store on Dunsmuir Avenue. The first two hundred customers will receive a complimentary charging dock, a three-month music subscription, and a personalized setup session. Don't miss this chance to experience the technology everyone is talking about. Visit Velmont Electronics, where innovation feels at home.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nAre you LOOKING ↗ / for a SMARTER way / to manage your HOME? ↗ / This SATURDAY, / VELMONT Electronics / is UNVEILING / its new AURELIA smart speaker / at our FLAGSHIP store / on DUNSMUIR Avenue. ↘",
+     "modelZh": "開頭是 Yes/No 問句，句尾語調上揚 ↗。廣告要念得有精神、重音放在 SATURDAY、AURELIA、FLAGSHIP 等關鍵資訊。三項贈品 a complimentary charging dock ↗, a three-month music subscription ↗, and a personalized setup session ↘ 前升後降，每項之間停頓。"
+    }
+   ],
+   "tips": "難字發音：Velmont /ˈvelmɑːnt/、Aurelia /ɔːˈriːliə/、Dunsmuir /ˈdʌnzmjʊr/、complimentary /ˌkɑːmpləˈmentri/、subscription /səbˈskrɪpʃn/、personalized /ˈpɜːrsənəlaɪzd/。three-month 當形容詞時 month 不加 s；two hundred 也不加 s。廣告語氣要比公告更有起伏，最後一句 where innovation feels at HOME 放慢收尾。"
+  },
+  {
+   "kind": "picture",
+   "title": "商場新品試用攤位",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】購物中心中庭的一個新品推廣攤位。前景有一位穿著紅色制服、戴耳麥的年輕女性推廣員，正面帶微笑地把一小杯飲料試喝品遞給一位推著嬰兒車的男性顧客。攤位桌上整齊排列著綠色瓶裝飲料，旁邊立著一塊寫著「NEW」的大型直立看板。右側有兩位女性正在掃描桌上的 QR code 立牌。背景是幾家商店的櫥窗，許多購物的人來來往往。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken at a promotional booth in a shopping mall. In the foreground, a young woman in a red uniform and a headset is handing a sample cup to a man who is pushing a stroller. She's smiling, so it looks like she's introducing a new drink. Green bottles are neatly arranged on the table, and there's a large sign that says \"NEW\" next to the booth. On the right, two women are scanning a QR code with their phones. In the background, shoppers are walking past several stores.",
+     "modelZh": "結構：地點（mall promotional booth）→ 前景主角（穿著＋動作 handing a sample）→ 推測（it looks like…）→ 桌上商品與看板 → 右側人物 → 背景人潮與店家。"
+    }
+   ],
+   "tips": "行銷場景常用字：promotional booth（推廣攤位）、free sample（試用品）、stroller（嬰兒車）、signboard / banner（看板／布條）、display（陳列）。描述商品用被動：bottles are neatly arranged / displayed。30 秒很短，先講最主要的「推廣員遞試喝品」，再補其他細節。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：廣告與新產品資訊",
+   "directions": "想像一家行銷研究公司正在做市場調查，你同意接受關於「你如何得知新產品」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How often do you notice advertisements, and where do you usually see them?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I notice ads pretty much every day. I usually see them on social media, especially in short videos, and sometimes on billboards on my way to work.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "What was the last product you bought because of an advertisement?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The last one was a pair of running shoes. I saw an online ad with a discount code, and the customer reviews were really positive, so I bought them.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "Do you trust recommendations from friends more than advertisements? Why or why not?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Yes, definitely. Ads are designed to make every product look perfect, but my friends have no reason to exaggerate. For example, I almost bought an expensive coffee machine after seeing a compelling ad, but a friend told me it broke easily. I chose a different brand, and I'm glad I did. That's why I think good products really spread by word of mouth.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5 兩部分（how often + where）都要答，地點舉兩個具體例子。Q6 直接說出產品，再補一個購買原因。Q7 先表態 Yes, definitely，再用「理由＋For example 小故事＋總結」；今天的 compelling、by word of mouth 可自然放進去。"
+  },
+  {
+   "kind": "info",
+   "title": "行銷研討會議程",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Brightline Digital Marketing Summit\nFriday, April 17 · Hollis Convention Center, Hall B\nRegistration: $180 (members $140)*\n\n8:30 a.m.   Registration & complimentary breakfast\n9:00 a.m.   Keynote: Building Brands That Stand Out — Dr. Renata Okafor, Sterling University\n10:15 a.m.  Panel: Influencer Marketing in a Saturated Market — moderated by Paul Chen\n11:30 a.m.  Workshop: Writing Compelling E-mail Campaigns — Lisa Moreau\n12:30 p.m.  Networking lunch (Garden Room)\n2:00 p.m.   Case Study: Rolling Out a Loyalty App — Marcus Hale, Orbit Coffee\n3:15 p.m.   Closing remarks\n\n* Member discount available only for registrations received by April 3.",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, I'm interested in attending the summit. What date is it, and how much does registration cost?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Sure. The summit is on Friday, April 17, at the Hollis Convention Center. Registration is 180 dollars, or 140 dollars for members.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard that the keynote speech will be given by Paul Chen. Is that right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not correct. The keynote at 9 a.m. will be given by Dr. Renata Okafor from Sterling University. Paul Chen is moderating the panel on influencer marketing at 10:15.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "I'm mostly interested in practical sessions. Could you tell me about the workshop and the case study?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Of course. There are two sessions you might like. First, at 11:30, Lisa Moreau will lead a workshop called Writing Compelling E-mail Campaigns. Then, after the networking lunch, at 2 p.m., Marcus Hale from Orbit Coffee will present a case study on rolling out a loyalty app. Also, if you're a member, please note that the discount is only available if you register by April 3.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q9 的錯誤是「人名配錯場次」：更正時說出正確講者＋時間，並補充對方提到的人實際負責哪一場。Q10 兩個項目用 First / Then 依時間報告，講出時間、講者、題目；最後主動補上星號備註（會員優惠截止日），是 Q10 拿高分的關鍵。"
+  },
+  {
+   "kind": "opinion",
+   "title": "網紅行銷還是傳統廣告",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some companies spend most of their marketing budget on social media influencers, while others prefer traditional advertising such as TV commercials and newspaper ads. Which approach do you think is more effective, and why? Give specific reasons and examples.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, working with social media influencers is more effective for most companies today.\nFirst, influencers can reach a specific demographic. A TV commercial is seen by everyone, but a fitness influencer, for example, speaks directly to people who care about exercise, so the message is much more targeted.\nSecond, people trust influencers more than traditional ads. Their content feels like a personal testimonial rather than a sales pitch. For instance, a small skincare company I know had almost no budget for TV. Instead, it sent free samples to a few beauty bloggers. Their honest reviews spread by word of mouth, and the company's online sales tripled in six months.\nOf course, traditional ads are still useful for reaching older customers.\nBut overall, I believe influencer marketing gives companies better results for their money.",
+     "modelZh": "結構：立場 → 理由一（精準觸及特定客群）→ 理由二（信任感）＋具體例子（小預算→送試用品→口碑→業績三倍）→ 讓步（傳統廣告觸及年長族群）→ 結論。使用了今天的 demographic、testimonial、by word of mouth。"
+    }
+   ],
+   "tips": "第一句清楚選邊，不要兩邊都說好。理由要「對比」另一方（TV 是大眾、網紅是精準），讓論點更有力。例子要有數字結果（sales tripled in six months），評分者會覺得具體可信。130–150 字、讓步一句即可，時間留給例子。"
+  }
+ ]
+}
