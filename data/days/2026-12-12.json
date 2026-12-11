@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-12",
+ "theme": "合約與法務",
+ "words": [
+  {
+   "word": "indemnify",
+   "pos": "v.",
+   "ipa": "/ɪnˈdemnɪfaɪ/",
+   "zh": "賠償、補償；使免於（法律）責任",
+   "def": "to promise to pay for any loss, damage or legal costs that another party may suffer",
+   "examples": [
+    {
+     "en": "The supplier agrees to indemnify the client against any claims arising from defective parts.",
+     "zh": "供應商同意，若因零件瑕疵而引發任何索賠，將賠償客戶的損失。"
+    },
+    {
+     "en": "Our insurance policy indemnifies employees for travel-related losses.",
+     "zh": "我們的保單會補償員工因出差產生的損失。"
+    }
+   ],
+   "collocations": [
+    "indemnify A against/for B 使 A 免受 B 的損失",
+    "indemnify and hold harmless（合約固定用語）",
+    "fully indemnify"
+   ],
+   "family": "indemnity (n. 賠償；賠償金)、indemnification (n. 賠償、免責保障)",
+   "synonyms": [
+    "compensate",
+    "reimburse",
+    "insure",
+    "protect"
+   ],
+   "antonyms": [
+    "hold liable"
+   ],
+   "trap": "句型是 indemnify + 被保障的人 + against/for + 損失，不能說 indemnify the damage to someone。Part 7 合約題常把 indemnify 改寫成 cover the costs / compensate，問「誰要負擔費用」時要看主詞是誰。"
+  },
+  {
+   "word": "waive",
+   "pos": "v.",
+   "ipa": "/weɪv/",
+   "zh": "放棄（權利）；免除（費用、規定）",
+   "def": "to choose not to demand something you have a right to, such as a fee, a rule or a claim",
+   "examples": [
+    {
+     "en": "The bank will waive the annual fee for customers who open an account this month.",
+     "zh": "本月開戶的客戶，銀行將免收年費。"
+    },
+    {
+     "en": "By signing this form, you waive your right to a refund.",
+     "zh": "簽署此表格即表示您放棄退款的權利。"
+    }
+   ],
+   "collocations": [
+    "waive a fee/charge 免收費用",
+    "waive the right to 放棄……的權利",
+    "waive a requirement 免除某項要求"
+   ],
+   "family": "waiver (n. 棄權聲明書；免除)",
+   "synonyms": [
+    "exempt from",
+    "forgo",
+    "relinquish",
+    "set aside"
+   ],
+   "antonyms": [
+    "enforce",
+    "impose",
+    "demand"
+   ],
+   "trap": "waive 和 wave（揮手）同音，Part 2 聽力會用同音字設陷阱。Part 5 常考 waive the fee（免收）vs. charge the fee；Part 7 的 the fee will be waived = 不用付錢，同義改寫為 free of charge。"
+  },
+  {
+   "word": "arbitration",
+   "pos": "n.",
+   "ipa": "/ˌɑːrbɪˈtreɪʃn/",
+   "zh": "仲裁",
+   "def": "the process of settling a dispute by having an independent person or group make a decision that both sides agree to accept",
+   "examples": [
+    {
+     "en": "Any dispute under this agreement shall be resolved through binding arbitration in Singapore.",
+     "zh": "本合約所生之任何爭議，應於新加坡以具拘束力的仲裁解決。"
+    },
+    {
+     "en": "The union and management agreed to go to arbitration after talks broke down.",
+     "zh": "談判破裂後，工會與資方同意交付仲裁。"
+    }
+   ],
+   "collocations": [
+    "go to arbitration 交付仲裁",
+    "binding arbitration 具拘束力的仲裁",
+    "an arbitration clause 仲裁條款"
+   ],
+   "family": "arbitrate (v. 仲裁)、arbitrator (n. 仲裁人)、arbitrary (adj. 任意的、武斷的；字根相關但意思不同)",
+   "synonyms": [
+    "mediation",
+    "adjudication",
+    "settlement"
+   ],
+   "antonyms": [
+    "litigation（訴訟，相對的解決途徑）"
+   ],
+   "trap": "arbitration（由第三方裁決，結果有拘束力）≠ mediation（調解，第三方只協助協商）。Part 5 詞性：arbitrator（人）/ arbitration（程序）；也別和形容詞 arbitrary（武斷的）混淆。"
+  },
+  {
+   "word": "liability",
+   "pos": "n.",
+   "ipa": "/ˌlaɪəˈbɪləti/",
+   "zh": "（法律）責任；負債；不利因素",
+   "def": "legal responsibility for something, especially for paying for damage or loss; (liabilities) debts a company owes",
+   "examples": [
+    {
+     "en": "The company accepts no liability for items left in the lockers.",
+     "zh": "對於留在置物櫃中的物品，本公司概不負責。"
+    },
+    {
+     "en": "Total liabilities exceeded assets for the second consecutive quarter.",
+     "zh": "總負債已連續第二季超過資產。"
+    }
+   ],
+   "collocations": [
+    "accept/deny liability 承認／否認責任",
+    "limited liability company 有限責任公司",
+    "liability insurance 責任險"
+   ],
+   "family": "liable (adj. 有法律責任的；易於……的)、be liable for/to",
+   "synonyms": [
+    "responsibility",
+    "accountability",
+    "obligation",
+    "debt"
+   ],
+   "antonyms": [
+    "asset",
+    "immunity",
+    "exemption"
+   ],
+   "trap": "liabilities（複數）在財報中是「負債」，與 assets 相對，Part 7 財務題常考。形容詞 liable 有兩種用法：be liable for damages（須負責賠償）vs. be liable to change（容易變動），Part 5 要看介系詞。"
+  },
+  {
+   "word": "binding",
+   "pos": "adj.",
+   "ipa": "/ˈbaɪndɪŋ/",
+   "zh": "有（法律）拘束力的",
+   "def": "(of an agreement or decision) that must be obeyed because it is legally enforceable",
+   "examples": [
+    {
+     "en": "Once both parties sign, the contract becomes legally binding.",
+     "zh": "雙方簽署後，合約即具法律拘束力。"
+    },
+    {
+     "en": "The quote is not binding until a purchase order has been issued.",
+     "zh": "在發出訂購單之前，報價不具拘束力。"
+    }
+   ],
+   "collocations": [
+    "legally binding 有法律效力的",
+    "a binding agreement/contract",
+    "binding on all parties 對各方皆有拘束力"
+   ],
+   "family": "bind (v. 約束；裝訂；bound-bound)、be bound by (受……約束)、non-binding (adj. 不具拘束力的)",
+   "synonyms": [
+    "obligatory",
+    "enforceable",
+    "mandatory"
+   ],
+   "antonyms": [
+    "non-binding",
+    "optional",
+    "voluntary"
+   ],
+   "trap": "binding on/upon + 對象（binding on both parties），介系詞不是 to。Part 7 常見 non-binding letter of intent（無拘束力的意向書），問「是否已經確定」時答案是否定的。bound 也可能是 bind 的過去分詞：be bound by the terms。"
+  },
+  {
+   "word": "amendment",
+   "pos": "n.",
+   "ipa": "/əˈmendmənt/",
+   "zh": "修正、修訂（條款）",
+   "def": "a small change or addition made to a contract, law or document",
+   "examples": [
+    {
+     "en": "Any amendment to this agreement must be made in writing and signed by both parties.",
+     "zh": "本合約之任何修訂須以書面為之並經雙方簽署。"
+    },
+    {
+     "en": "The lawyer proposed two amendments to the lease regarding parking spaces.",
+     "zh": "律師針對停車位提出了兩項租約修正。"
+    }
+   ],
+   "collocations": [
+    "make/propose an amendment to 對……提出修正",
+    "a contract amendment",
+    "adopt an amendment"
+   ],
+   "family": "amend (v. 修訂)、amended (adj. 修訂後的)；注意 amends (n. 賠罪，make amends)",
+   "synonyms": [
+    "revision",
+    "modification",
+    "alteration",
+    "change"
+   ],
+   "antonyms": [
+    "original",
+    "retention"
+   ],
+   "trap": "amendment to + 文件（an amendment to the contract），介系詞用 to。amend（修改）≠ emend（校訂文字），也別和 make amends（彌補）混淆。Part 6 常在「the amended schedule is attached」考形容詞 amended。"
+  },
+  {
+   "word": "breach",
+   "pos": "n.",
+   "ipa": "/briːtʃ/",
+   "zh": "違反（合約、法律）；破壞",
+   "def": "a failure to do what a contract, law or promise requires",
+   "examples": [
+    {
+     "en": "Delivering the goods three weeks late was a clear breach of contract.",
+     "zh": "延遲三週交貨明顯違約。"
+    },
+    {
+     "en": "The firm notified customers immediately after the data breach.",
+     "zh": "發生資料外洩後，該公司立即通知了客戶。"
+    }
+   ],
+   "collocations": [
+    "breach of contract 違約",
+    "in breach of 違反",
+    "a data/security breach 資料外洩／安全漏洞"
+   ],
+   "family": "breach (v. 違反：breach an agreement)",
+   "synonyms": [
+    "violation",
+    "infringement",
+    "infraction"
+   ],
+   "antonyms": [
+    "compliance",
+    "observance",
+    "fulfillment"
+   ],
+   "trap": "breach 可當名詞也可當動詞：The supplier breached the agreement / was in breach of the agreement。別和 breech（槍膛、臀位）或 broach（提出話題）搞混。Part 7 同義改寫：failed to meet the terms = breach。"
+  },
+  {
+   "word": "jurisdiction",
+   "pos": "n.",
+   "ipa": "/ˌdʒʊrɪsˈdɪkʃn/",
+   "zh": "司法管轄權；管轄範圍",
+   "def": "the official power to make legal decisions, or the area in which that power applies",
+   "examples": [
+    {
+     "en": "This agreement shall be governed by the laws of the jurisdiction in which the seller is located.",
+     "zh": "本合約以賣方所在地之法律為準據法。"
+    },
+    {
+     "en": "Building permits fall under the jurisdiction of the city planning department.",
+     "zh": "建築許可屬於市政府都市計畫局的管轄範圍。"
+    }
+   ],
+   "collocations": [
+    "fall under/within the jurisdiction of 屬於……管轄",
+    "have jurisdiction over 對……有管轄權",
+    "outside one's jurisdiction"
+   ],
+   "family": "jurisdictional (adj. 管轄權的)",
+   "synonyms": [
+    "authority",
+    "control",
+    "domain",
+    "purview"
+   ],
+   "antonyms": [],
+   "trap": "介系詞搭配：have jurisdiction over + 事項／地區；fall under the jurisdiction of + 機關。Part 7 推論題：「這不在本部門管轄範圍」= 對方要轉介給其他部門處理。"
+  },
+  {
+   "word": "enforceable",
+   "pos": "adj.",
+   "ipa": "/ɪnˈfɔːrsəbl/",
+   "zh": "可執行的、（法律上）有效的",
+   "def": "able to be imposed or made effective by law",
+   "examples": [
+    {
+     "en": "A verbal promise may not be enforceable without written evidence.",
+     "zh": "沒有書面證據，口頭承諾可能無法強制執行。"
+    },
+    {
+     "en": "The court ruled that the non-compete clause was not enforceable.",
+     "zh": "法院裁定該競業禁止條款無效。"
+    }
+   ],
+   "collocations": [
+    "legally enforceable",
+    "an enforceable contract/clause",
+    "unenforceable（無法執行的）"
+   ],
+   "family": "enforce (v. 執行、實施)、enforcement (n. 執行)、unenforceable (adj.)",
+   "synonyms": [
+    "valid",
+    "binding",
+    "executable"
+   ],
+   "antonyms": [
+    "unenforceable",
+    "void",
+    "invalid"
+   ],
+   "trap": "-able 形容詞代表「能被……的」（被動意涵），所以是 the clause is enforceable，不是 the court is enforceable。Part 5 會在 enforce / enforcement / enforceable 之間考詞性；law enforcement（執法單位）是固定名詞。"
+  },
+  {
+   "word": "proprietary",
+   "pos": "adj.",
+   "ipa": "/prəˈpraɪəteri/",
+   "zh": "專有的、獨家所有的；（資訊）機密的",
+   "def": "owned by a particular company and protected by law, so that others cannot use it freely",
+   "examples": [
+    {
+     "en": "Employees may not share proprietary information with third parties.",
+     "zh": "員工不得與第三方分享公司專有資訊。"
+    },
+    {
+     "en": "The software runs on a proprietary operating system developed in-house.",
+     "zh": "這套軟體在公司自行開發的專有作業系統上運作。"
+    }
+   ],
+   "collocations": [
+    "proprietary information/data 專有（機密）資訊",
+    "proprietary technology/software",
+    "proprietary rights 所有權"
+   ],
+   "family": "proprietor (n. 業主、所有人)、proprietorship (n. 所有權；sole proprietorship 獨資企業)",
+   "synonyms": [
+    "exclusive",
+    "patented",
+    "confidential",
+    "private"
+   ],
+   "antonyms": [
+    "generic",
+    "open-source",
+    "public"
+   ],
+   "trap": "proprietary 是形容詞，指「東西」專屬；人（業主）是 proprietor，Part 5 常考兩者詞性。Part 7 保密協議（NDA）題中，proprietary information 會改寫成 confidential company data。拼字注意 -tary 結尾。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "in accordance with",
+   "zh": "依照、遵照（規定、合約）",
+   "usage": "後接規則、合約、指示、法律等名詞，是正式書面語，合約與公告中極常見，等於較口語的 according to／following。",
+   "examples": [
+    {
+     "en": "All refunds will be processed in accordance with our return policy.",
+     "zh": "所有退款將依照本公司的退貨政策辦理。"
+    },
+    {
+     "en": "The renovation was completed in accordance with local building codes.",
+     "zh": "整修工程依照當地建築法規完成。"
+    }
+   ],
+   "similar": [
+    "according to",
+    "in compliance with",
+    "in line with",
+    "pursuant to"
+   ],
+   "trap": "介系詞固定：in accordance WITH，不是 in accordance to（according to 才用 to）。Part 5 常把 in accordance with / according to 放在一起考介系詞。"
+  },
+  {
+   "phrase": "abide by",
+   "zh": "遵守（規定、決定、協議）",
+   "usage": "後接 rules、terms、decision、agreement 等；強調接受並遵守，即使不喜歡也照做。",
+   "examples": [
+    {
+     "en": "All contractors must abide by the site's safety regulations.",
+     "zh": "所有承包商都必須遵守工地的安全規定。"
+    },
+    {
+     "en": "Both parties agreed to abide by the arbitrator's decision.",
+     "zh": "雙方同意遵守仲裁人的決定。"
+    }
+   ],
+   "similar": [
+    "comply with",
+    "adhere to",
+    "observe",
+    "follow"
+   ],
+   "trap": "abide by 是固定搭配，不加 to；同義的 comply 要用 with、adhere 要用 to，Part 5 常混在一起考介系詞。單獨 can't abide 是「無法忍受」，意思不同。"
+  },
+  {
+   "phrase": "null and void",
+   "zh": "無效的、失去法律效力的",
+   "usage": "法律慣用語，通常放在 be／become／declare 之後，表示合約或條款完全無效；常見於「若……則本合約無效」的條件句。",
+   "examples": [
+    {
+     "en": "If payment is not received by May 1, this offer will be null and void.",
+     "zh": "若 5 月 1 日前未收到款項，本報價即失效。"
+    },
+    {
+     "en": "The court declared the agreement null and void.",
+     "zh": "法院宣告該協議無效。"
+    }
+   ],
+   "similar": [
+    "invalid",
+    "void",
+    "of no legal effect",
+    "unenforceable"
+   ],
+   "trap": "順序固定是 null and void，不能說 void and null。Part 7 常問「什麼情況下合約失效」，答案在 if / unless 條件句裡；同義改寫為 no longer valid。"
+  },
+  {
+   "phrase": "on behalf of",
+   "zh": "代表（某人／公司）；為了……的利益",
+   "usage": "後接人或組織，表示以其名義行事；書信結尾或致詞中常見（On behalf of the board, I would like to…）。",
+   "examples": [
+    {
+     "en": "I am writing on behalf of Harlow Legal Services to confirm the terms.",
+     "zh": "我謹代表哈洛法律服務公司來信確認條款內容。"
+    },
+    {
+     "en": "The CFO signed the contract on behalf of the company.",
+     "zh": "財務長代表公司簽署了合約。"
+    }
+   ],
+   "similar": [
+    "representing",
+    "in the name of",
+    "as a representative of"
+   ],
+   "trap": "固定用 on behalf of（美式也有 in behalf of 但 TOEIC 幾乎只考 on）。Part 7 推論「寫信的人是誰」時，on behalf of 後面才是真正的委託方，寫信人本身可能是律師或助理。"
+  },
+  {
+   "phrase": "prior to",
+   "zh": "在……之前",
+   "usage": "正式用語，等於 before，但後面只能接名詞或動名詞，常見於合約、公告與注意事項。",
+   "examples": [
+    {
+     "en": "Please review the terms carefully prior to signing.",
+     "zh": "簽署前請仔細閱讀條款。"
+    },
+    {
+     "en": "Guests must cancel at least 48 hours prior to arrival to avoid a charge.",
+     "zh": "房客須於抵達前至少 48 小時取消，以免被收費。"
+    }
+   ],
+   "similar": [
+    "before",
+    "ahead of",
+    "in advance of",
+    "preceding"
+   ],
+   "trap": "prior to 的 to 是介系詞，後接 V-ing 或名詞（prior to signing），不能接原形動詞（× prior to sign）。Part 5 經典陷阱，和 be committed to / look forward to 同類。"
+  },
+  {
+   "phrase": "enter into",
+   "zh": "簽訂、締結（合約、協議）；開始（談判）",
+   "usage": "後接 agreement、contract、negotiations、partnership 等，是合約條文中描述「簽約」的標準動詞片語。",
+   "examples": [
+    {
+     "en": "The two firms entered into a five-year licensing agreement.",
+     "zh": "兩家公司簽訂了為期五年的授權協議。"
+    },
+    {
+     "en": "We are not prepared to enter into negotiations until the audit is complete.",
+     "zh": "在稽核完成前，我們不打算展開談判。"
+    }
+   ],
+   "similar": [
+    "sign",
+    "conclude",
+    "sign up for",
+    "engage in"
+   ],
+   "trap": "enter into + 協議／談判 是「締結、展開」；單用 enter + 地點（enter the room）不加 into。Part 5 常考 enter into an agreement 與 enter the market（進入市場，不加 into）的區別。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "法律事務所電台廣告",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Are you starting a new business or signing your first commercial lease? At Thibodeaux and Kowalczyk Legal Associates, our experienced attorneys can help. We offer contract review, trademark registration, and dispute resolution at competitive rates. Schedule a free thirty-minute consultation at our office on Beauregard Street, or book online at our website. Don't sign anything until you understand every clause. Thibodeaux and Kowalczyk: protecting your business, one agreement at a time.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nAre you STARTING a new BUSINESS ↗ / or signing your first commercial LEASE? ↘ / At THIBODEAUX and KOWALCZYK / Legal Associates, / our EXPERIENCED attorneys / can HELP. ↘ / We offer CONTRACT review, ↗ / TRADEMARK registration, ↗ / and DISPUTE resolution ↘ / at COMPETITIVE rates. ↘",
+     "modelZh": "開頭是 A or B 選擇問句：前項上揚 ↗、後項 lease 下降 ↘（不是 Yes/No 問句的全句上揚）。三項服務 contract review ↗, trademark registration ↗, and dispute resolution ↘ 前升後降、每項之間停頓。事務所名稱念穩、不要急，重音放在 FREE、THIRTY-MINUTE、EVERY clause。"
+    }
+   ],
+   "tips": "難字發音：Thibodeaux /ˈtɪbədoʊ/（x 不發音）、Kowalczyk /koʊˈvɑːltʃɪk/、Beauregard /ˈboʊrəɡɑːrd/、attorneys /əˈtɜːrniz/、consultation /ˌkɑːnsəlˈteɪʃn/、clause /klɔːz/。thirty-minute 當形容詞不加 s。專有名詞即使不確定也要自信、一致地念，不要停下來重念；評分重點是整體流暢與語調。"
+  },
+  {
+   "kind": "picture",
+   "title": "會議室簽約儀式",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】明亮的玻璃會議室裡正在舉行簽約。長桌中央坐著兩位穿深色西裝的人：左邊是一位戴眼鏡的中年男性，正低頭用鋼筆在文件上簽名；右邊是一位短髮女性，手上拿著另一份合約，面帶微笑看著他。兩人身後站著三位同事，其中一位正用手機拍照。桌上放著兩面小國旗、一瓶花和幾個水杯。背景的落地窗外可以看到城市的高樓。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture shows a contract signing in a bright meeting room with glass walls. In the middle, two people in dark suits are sitting at a long table. The man on the left, who is wearing glasses, is signing a document with a pen, while the woman next to him is holding a copy of the contract and smiling. Behind them, three colleagues are standing, and one of them is taking a photo with her phone. There are small flags and some flowers on the table, and through the windows I can see tall buildings.",
+     "modelZh": "結構：整體場景（contract signing, meeting room）→ 中央兩位主角（位置＋穿著＋動作 signing / holding）→ 後方站立的同事與拍照者 → 桌上物品 → 背景窗外高樓。用 while 連接兩人同時進行的動作。"
+    }
+   ],
+   "tips": "商務場景常用字：sign a document / contract（簽署）、fountain pen（鋼筆）、shake hands（握手）、be seated at（坐在）、in the middle / on the left（位置）。用現在進行式描述動作，用 who is wearing… 補充外貌。30 秒先講最主要的「簽約動作」，背景細節有時間再補。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：簽約與閱讀條款的習慣",
+   "directions": "想像一家消費者研究公司正在做調查，你同意接受關於「你如何處理合約與服務條款」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "When was the last time you signed a contract, and what was it for?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The last time was about two months ago. I signed a one-year contract for a new mobile phone plan because the old one was too expensive.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "How carefully do you usually read the terms and conditions before you sign up for a service?",
+     "prep": 3,
+     "resp": 15,
+     "model": "To be honest, not very carefully. I usually just check the price, the cancellation fee, and how long the contract lasts.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "If you had a problem with a contract, would you rather contact a lawyer or try to solve it yourself? Why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "I'd try to solve it myself first. Most problems, like a wrong charge, can be fixed with a phone call or an e-mail, and lawyers are expensive. For example, my gym once charged me after I canceled, but when I sent them my cancellation receipt, they refunded me within a week. Of course, if it were a serious breach of contract involving a lot of money, I'd definitely hire a lawyer.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5 要同時答「時間」和「內容」，再補一句原因就很完整。Q6 可以誠實回答，但要說出具體會看哪幾項（列舉三項）。Q7 先表態，給理由＋For example 小故事，最後用 Of course, if… 補充例外情況，展現思考層次；今天的 breach of contract 可自然放進去。"
+  },
+  {
+   "kind": "info",
+   "title": "商業法律研習會議程",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Contract Essentials for Small Business — Half-Day Seminar\nThursday, March 12 · Renfield Business Center, Room 4A\nFee: $95 per person ($75 for Chamber of Commerce members)*\n\n1:00 p.m.  Check-in & materials pickup\n1:30 p.m.  Understanding Binding Agreements — Attorney Grace Nakamura\n2:30 p.m.  Liability and Indemnity Clauses — Prof. Daniel Ostrowski, Wexford Law School\n3:30 p.m.  Coffee break\n3:45 p.m.  Workshop: Negotiating Commercial Leases — Maria Delgado, Delgado Realty\n4:45 p.m.  Q&A panel: Resolving Disputes Through Arbitration\n5:30 p.m.  Adjourn\n\n* Members must present a valid membership card at check-in.",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, I'd like to attend the seminar. Where is it being held, and what time should I arrive?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Sure. It's at the Renfield Business Center, in Room 4A, on Thursday, March 12. Check-in starts at 1 p.m., and the first session begins at 1:30.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard that the workshop on commercial leases is in the morning. Is that right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, I'm afraid that's not correct. It's a half-day seminar in the afternoon. The lease workshop with Maria Delgado starts at 3:45 p.m., right after the coffee break.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "I run a small online shop, and I'm worried about legal risks. Could you tell me about the sessions on liability and disputes?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Of course. There are two sessions that should be useful for you. First, at 2:30, Professor Daniel Ostrowski from Wexford Law School will talk about liability and indemnity clauses. Then, at 4:45, there's a Q&A panel on resolving disputes through arbitration. By the way, the fee is 95 dollars, or 75 dollars for Chamber of Commerce members, but members need to bring a valid membership card to check-in.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q8 問兩件事（地點＋時間）都要答，報到時間與開始時間一起說最保險。Q9 錯誤是「時段」：先用 Actually, I'm afraid that's not correct 禮貌更正，再給正確時間與講者。Q10 兩個場次用 First / Then 依時間報告（時間、講者、主題），最後主動補充費用與星號備註（會員須出示會員卡），是拿滿分的關鍵。"
+  },
+  {
+   "kind": "opinion",
+   "title": "請律師審約還是使用標準範本",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some people believe small businesses should always hire a lawyer to review every contract. Others think standard contract templates are good enough for most situations. Which view do you agree with, and why? Give specific reasons and examples.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, small businesses should have a lawyer review their important contracts instead of relying only on templates.\nFirst, templates are general, but every business is different. A standard form may not include a clear liability clause or explain what happens in case of a breach, and those details can be very costly later.\nSecond, a lawyer can spot terms that are not enforceable or that are unfair to you. For example, my cousin runs a small bakery. When she signed a lease using an online template, she didn't notice that she had waived her right to renew. Two years later, the landlord doubled the rent, and she had to move. A one-hour legal review would have cost much less than that.\nOf course, templates are fine for simple, low-risk agreements.\nBut for major contracts, hiring a lawyer is a smart investment.",
+     "modelZh": "結構：立場 → 理由一（範本太籠統，缺少責任與違約條款）→ 理由二（律師能抓出無效或不公平條款）＋具體例子（表姊麵包店租約放棄續約權→房租翻倍被迫搬家）→ 讓步（簡單低風險合約可用範本）→ 結論。使用了今天的 liability、breach、enforceable、waive。"
+    }
+   ],
+   "tips": "第一句清楚選邊，並稍微限定範圍（important contracts）讓立場更合理。例子要有「起因→後果→教訓」，加上數字（two years later, doubled the rent）更具說服力。最後用 would have cost much less 這類假設語氣做比較，展現高階文法。讓步一句即可，把時間留給例子。"
+  }
+ ]
+}
