@@ -1,0 +1,576 @@
+{
+ "date": "2026-12-13",
+ "theme": "不動產與設施管理",
+ "words": [
+  {
+   "word": "premises",
+   "pos": "n.",
+   "ipa": "/ˈpremɪsɪz/",
+   "zh": "（建築物連同土地的）營業場所、房屋",
+   "def": "the buildings and land that a business or organization uses",
+   "examples": [
+    {
+     "en": "Smoking is not permitted anywhere on the premises.",
+     "zh": "本場所內全面禁止吸菸。"
+    },
+    {
+     "en": "The restaurant is moving to larger premises on Harbor Road next spring.",
+     "zh": "這家餐廳明年春天將遷往港口路上更大的店面。"
+    }
+   ],
+   "collocations": [
+    "on the premises 在場所內",
+    "off the premises 在場所外",
+    "business/office premises 營業／辦公場所",
+    "vacate the premises 遷出場所"
+   ],
+   "family": "premise (n. 前提；單數意思不同)",
+   "synonyms": [
+    "property",
+    "site",
+    "facility",
+    "building"
+   ],
+   "antonyms": [],
+   "trap": "表示「場所」時永遠用複數 premises，即使只有一棟建築也一樣；單數 premise 是「前提、假設」。介系詞用 on the premises（不是 in the premises）。Part 7 常把 on-site 改寫成 on the premises。"
+  },
+  {
+   "word": "vacate",
+   "pos": "v.",
+   "ipa": "/ˈveɪkeɪt/",
+   "zh": "遷出、騰出（房屋、座位）；辭去（職位）",
+   "def": "to leave a building, room or seat so that it is available for someone else",
+   "examples": [
+    {
+     "en": "Tenants must vacate the unit by the end of the month.",
+     "zh": "房客必須在月底前遷出該單位。"
+    },
+    {
+     "en": "Guests are asked to vacate their rooms by 11 a.m. on the day of departure.",
+     "zh": "請房客於退房當日上午 11 點前騰出房間。"
+    }
+   ],
+   "collocations": [
+    "vacate the premises/office 遷出場所／辦公室",
+    "vacate a position 辭去職位",
+    "be required to vacate"
+   ],
+   "family": "vacant (adj. 空著的)、vacancy (n. 空房；職缺)、vacation (n. 假期)",
+   "synonyms": [
+    "move out of",
+    "leave",
+    "evacuate（緊急撤離）"
+   ],
+   "antonyms": [
+    "occupy",
+    "move into",
+    "inhabit"
+   ],
+   "trap": "vacate 是及物動詞，直接接受詞：vacate the office，不說 vacate from the office。別和 evacuate（因危險緊急撤離）混淆。Part 5 詞性題常考 vacant（adj.）／vacancy（n.）：a vacant lot、no vacancies。"
+  },
+  {
+   "word": "occupancy",
+   "pos": "n.",
+   "ipa": "/ˈɑːkjəpənsi/",
+   "zh": "（房屋、飯店的）使用、入住；入住率",
+   "def": "the use of a building or room by people; the proportion of rooms or space that is being used",
+   "examples": [
+    {
+     "en": "Hotel occupancy rose to 92 percent during the trade fair.",
+     "zh": "商展期間飯店住房率上升到 92%。"
+    },
+    {
+     "en": "The new office tower is expected to be ready for occupancy in June.",
+     "zh": "新辦公大樓預計 6 月可以進駐使用。"
+    }
+   ],
+   "collocations": [
+    "occupancy rate 入住率、使用率",
+    "ready for occupancy 可入住",
+    "maximum occupancy 最大容納人數",
+    "single/double occupancy 單人／雙人入住"
+   ],
+   "family": "occupy (v. 佔用)、occupant (n. 住戶、使用者)、occupied (adj. 使用中的)、occupation (n. 職業；佔領)",
+   "synonyms": [
+    "tenancy",
+    "residence",
+    "use"
+   ],
+   "antonyms": [
+    "vacancy"
+   ],
+   "trap": "occupancy（入住、使用狀態）≠ occupation（職業）≠ occupant（人）。Part 5 看空格要「人」還是「狀態」：The building's occupants（住戶）vs. occupancy rates（入住率）。Part 7 飯店題 occupancy rate 高 = 房間幾乎客滿。"
+  },
+  {
+   "word": "refurbish",
+   "pos": "v.",
+   "ipa": "/ˌriːˈfɜːrbɪʃ/",
+   "zh": "翻新、整修",
+   "def": "to clean, repair and decorate a building or room so that it looks new again",
+   "examples": [
+    {
+     "en": "The lobby will be closed for two weeks while it is being refurbished.",
+     "zh": "大廳整修期間將關閉兩週。"
+    },
+    {
+     "en": "We bought a refurbished printer to cut costs.",
+     "zh": "我們買了一台整新印表機以節省成本。"
+    }
+   ],
+   "collocations": [
+    "fully refurbished 全面翻新",
+    "a newly refurbished office",
+    "refurbish the interior"
+   ],
+   "family": "refurbishment (n. 翻新工程)、refurbished (adj. 整新的)",
+   "synonyms": [
+    "renovate",
+    "remodel",
+    "revamp",
+    "restore"
+   ],
+   "antonyms": [
+    "neglect",
+    "let fall into disrepair"
+   ],
+   "trap": "refurbish 多指內部裝修、換新設備，renovate 範圍更廣。Part 7 同義改寫：the office is being refurbished = is undergoing renovation / work is under way。注意被動進行式 is being refurbished（正在整修）vs. has been refurbished（已整修完成），常考時態。"
+  },
+  {
+   "word": "adjacent",
+   "pos": "adj.",
+   "ipa": "/əˈdʒeɪsnt/",
+   "zh": "鄰近的、毗連的",
+   "def": "very near or next to something, often sharing a wall or border",
+   "examples": [
+    {
+     "en": "Free parking is available in the lot adjacent to the building.",
+     "zh": "大樓旁的停車場提供免費停車。"
+    },
+    {
+     "en": "The two adjacent units can be combined into one large office.",
+     "zh": "這兩間相鄰的單位可以打通成一間大辦公室。"
+    }
+   ],
+   "collocations": [
+    "adjacent to 緊鄰……",
+    "an adjacent room/lot/property",
+    "immediately adjacent"
+   ],
+   "family": "adjacency (n. 鄰接)、adjoin (v. 毗連)、adjoining (adj. 相連的)",
+   "synonyms": [
+    "neighboring",
+    "next to",
+    "adjoining",
+    "bordering"
+   ],
+   "antonyms": [
+    "distant",
+    "remote",
+    "separate"
+   ],
+   "trap": "介系詞固定用 adjacent TO，不是 adjacent with。Part 7 地圖或樓層題中 adjacent to the elevator = next to the elevator。adjacent 是形容詞，不能當介系詞直接接名詞（✗ adjacent the lobby）。"
+  },
+  {
+   "word": "appraisal",
+   "pos": "n.",
+   "ipa": "/əˈpreɪzl/",
+   "zh": "（房地產等的）估價、鑑定；（員工）考核",
+   "def": "a professional judgment of how much something, such as a property, is worth; an evaluation of an employee's performance",
+   "examples": [
+    {
+     "en": "The bank requires an independent appraisal before approving the mortgage.",
+     "zh": "銀行在核准房貸前要求獨立估價。"
+    },
+    {
+     "en": "Annual performance appraisals will take place in January.",
+     "zh": "年度績效考核將於一月進行。"
+    }
+   ],
+   "collocations": [
+    "property/real estate appraisal 不動產估價",
+    "performance appraisal 績效考核",
+    "conduct an appraisal"
+   ],
+   "family": "appraise (v. 估價、評估)、appraiser (n. 估價師)",
+   "synonyms": [
+    "valuation",
+    "assessment",
+    "evaluation",
+    "estimate"
+   ],
+   "antonyms": [],
+   "trap": "appraise（估價）≠ apprise（告知：apprise someone of something），Part 5 常用形近字設陷阱。appraisal 在 TOEIC 有兩個常考意思：房地產估價和員工績效考核，要從上下文判斷。"
+  },
+  {
+   "word": "zoning",
+   "pos": "n.",
+   "ipa": "/ˈzoʊnɪŋ/",
+   "zh": "（都市計畫的）土地使用分區",
+   "def": "the system of officially dividing an area of land into parts for different uses, such as housing, business or industry",
+   "examples": [
+    {
+     "en": "Local zoning laws do not allow factories in residential areas.",
+     "zh": "當地分區法規不允許在住宅區設立工廠。"
+    },
+    {
+     "en": "The developer applied for a zoning change to build a shopping complex.",
+     "zh": "開發商申請變更分區，以興建購物中心。"
+    }
+   ],
+   "collocations": [
+    "zoning laws/regulations/restrictions 分區法規／限制",
+    "zoning permit 分區使用許可",
+    "rezoning 重新分區"
+   ],
+   "family": "zone (n. 區域；v. 劃分為……區)、be zoned for (被劃定為……用途)、rezone (v. 重新劃分)",
+   "synonyms": [
+    "land-use planning",
+    "districting"
+   ],
+   "antonyms": [],
+   "trap": "be zoned for commercial use（被劃為商業用途）是 Part 7 不動產題常見句型。注意 zoning 指的是法規制度，不是「區域」本身（區域是 zone）。"
+  },
+  {
+   "word": "sublet",
+   "pos": "v.",
+   "ipa": "/ˌsʌbˈlet/",
+   "zh": "轉租、分租",
+   "def": "to rent all or part of a property that you rent from its owner to another person",
+   "examples": [
+    {
+     "en": "Tenants may not sublet the apartment without the landlord's written consent.",
+     "zh": "未經房東書面同意，房客不得轉租此公寓。"
+    },
+    {
+     "en": "We plan to sublet part of our office space to a design studio.",
+     "zh": "我們打算把部分辦公空間分租給一家設計工作室。"
+    }
+   ],
+   "collocations": [
+    "sublet A to B 把 A 轉租給 B",
+    "sublet without permission",
+    "a sublet clause"
+   ],
+   "family": "sublet (n. 轉租的房屋)、sublease (v./n. 轉租)、subtenant (n. 次承租人)；sublet-sublet-sublet（三態同形）",
+   "synonyms": [
+    "sublease",
+    "rent out"
+   ],
+   "antonyms": [],
+   "trap": "sublet 三態同形（sublet-sublet-sublet），Part 5 考時態時不要寫成 subletted。租約常見 tenant shall not sublet or assign…，Part 7 問「房客不能做什麼」時正答會改寫為 rent the space to another party。"
+  },
+  {
+   "word": "dilapidated",
+   "pos": "adj.",
+   "ipa": "/dɪˈlæpɪdeɪtɪd/",
+   "zh": "破舊的、年久失修的",
+   "def": "(of a building or object) old and in very bad condition because it has not been cared for",
+   "examples": [
+    {
+     "en": "The city plans to convert the dilapidated warehouse into affordable housing.",
+     "zh": "市府計畫將那棟破舊的倉庫改建為平價住宅。"
+    },
+    {
+     "en": "Investors bought the dilapidated hotel and spent two years restoring it.",
+     "zh": "投資人買下這間破舊的飯店，花了兩年整修。"
+    }
+   ],
+   "collocations": [
+    "a dilapidated building/warehouse",
+    "fall into a dilapidated state",
+    "badly dilapidated"
+   ],
+   "family": "dilapidation (n. 破舊、失修)",
+   "synonyms": [
+    "run-down",
+    "decrepit",
+    "in disrepair",
+    "shabby"
+   ],
+   "antonyms": [
+    "well-maintained",
+    "refurbished",
+    "pristine"
+   ],
+   "trap": "dilapidated 只用來形容建築或物品，不形容人。Part 7 常用 run-down / in poor condition / in need of repair 改寫，問「建築物原本狀態」時要能辨認同義表達。"
+  },
+  {
+   "word": "custodial",
+   "pos": "adj.",
+   "ipa": "/kʌˈstoʊdiəl/",
+   "zh": "（建築物）清潔維護的；監護的",
+   "def": "relating to the cleaning and maintenance of a building; relating to having legal responsibility for someone",
+   "examples": [
+    {
+     "en": "The custodial staff will clean the conference rooms after the event.",
+     "zh": "活動結束後，清潔維護人員會清理會議室。"
+    },
+    {
+     "en": "Please report any spills to the custodial office on the first floor.",
+     "zh": "如有液體灑出，請通知一樓的清潔維護室。"
+    }
+   ],
+   "collocations": [
+    "custodial staff/services 清潔維護人員／服務",
+    "custodial crew",
+    "custodial duties"
+   ],
+   "family": "custodian (n. 管理員、清潔工；保管人)、custody (n. 保管；監護)",
+   "synonyms": [
+    "janitorial",
+    "maintenance",
+    "cleaning"
+   ],
+   "antonyms": [],
+   "trap": "TOEIC 設施公告常用 custodial staff / custodian 代替 janitor 或 cleaner，Part 7 問「誰會負責清理」時要認得。詞性：custodian（人）、custody（名詞，in custody 被拘留／保管中）、custodial（形容詞）。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "fall into disrepair",
+   "zh": "（建築物）年久失修、破敗",
+   "usage": "主詞是建築物或設施，表示因缺乏維護而逐漸損壞，常與 over the years、after years of neglect 連用。",
+   "examples": [
+    {
+     "en": "The old train station fell into disrepair after it closed in 1990.",
+     "zh": "舊火車站在 1990 年關閉後便年久失修。"
+    },
+    {
+     "en": "Without regular maintenance, the parking garage will quickly fall into disrepair.",
+     "zh": "若沒有定期維護，停車場很快就會損壞。"
+    }
+   ],
+   "similar": [
+    "deteriorate",
+    "become run-down",
+    "fall apart"
+   ],
+   "trap": "disrepair 是不可數名詞，前面不加 a：fall into disrepair / be in disrepair。動詞用 fall（fell-fallen），Part 5 時態題常考 has fallen into disrepair。"
+  },
+  {
+   "phrase": "up to code",
+   "zh": "符合（建築、安全）法規",
+   "usage": "指建築、電線、消防設施等符合政府規定的標準，常用 bring something up to code（使其符合法規）。",
+   "examples": [
+    {
+     "en": "The electrical wiring must be brought up to code before the building can reopen.",
+     "zh": "大樓重新開放前，電線必須改到符合法規。"
+    },
+    {
+     "en": "The inspector confirmed that the fire exits are up to code.",
+     "zh": "檢查員確認逃生出口符合法規。"
+    }
+   ],
+   "similar": [
+    "in compliance with regulations",
+    "meet the standards",
+    "up to standard"
+   ],
+   "trap": "code 在這裡是「法規」，不是密碼；固定說 up to code，不加冠詞（✗ up to the code）。Part 7 同義改寫：meet safety regulations。"
+  },
+  {
+   "phrase": "in close proximity to",
+   "zh": "非常靠近……",
+   "usage": "proximity 是「接近」，正式說法，常見於不動產廣告：in close proximity to public transportation。",
+   "examples": [
+    {
+     "en": "The apartment is in close proximity to two subway stations.",
+     "zh": "這間公寓離兩個地鐵站非常近。"
+    },
+    {
+     "en": "Our new warehouse is in close proximity to the port, which reduces shipping costs.",
+     "zh": "我們新倉庫離港口很近，降低了運費。"
+    }
+   ],
+   "similar": [
+    "close to",
+    "within walking distance of",
+    "near",
+    "adjacent to"
+   ],
+   "trap": "介系詞是 proximity TO（不是 of / with）；proximity 是名詞，形容詞是 proximate。Part 7 廣告題 in close proximity to = conveniently located near，常是「優點」題的答案。"
+  },
+  {
+   "phrase": "under way",
+   "zh": "進行中、已開始",
+   "usage": "be under way 表示計畫、工程已經開始並正在進行，正式文件與公告常用；get under way 表示「開始」。",
+   "examples": [
+    {
+     "en": "Renovations are under way on the third floor, so please use the east elevator.",
+     "zh": "三樓正在整修，請使用東側電梯。"
+    },
+    {
+     "en": "The meeting got under way at exactly 9 a.m.",
+     "zh": "會議在上午 9 點準時開始。"
+    }
+   ],
+   "similar": [
+    "in progress",
+    "ongoing",
+    "in the works"
+   ],
+   "trap": "常寫成兩個字 under way（美式也有 underway 一字的寫法）。Part 7 問「工程目前狀態」時，under way = has already begun，不是 will begin。"
+  },
+  {
+   "phrase": "out of order",
+   "zh": "故障、無法使用",
+   "usage": "用於機器、設備（電梯、販賣機、影印機），告示牌常見；也可表示「不合程序、不恰當」。",
+   "examples": [
+    {
+     "en": "The freight elevator is out of order until Friday.",
+     "zh": "貨梯在週五前暫停使用。"
+    },
+    {
+     "en": "Sorry, the vending machine on this floor is out of order.",
+     "zh": "抱歉，這層樓的販賣機故障了。"
+    }
+   ],
+   "similar": [
+    "not working",
+    "out of service",
+    "broken down"
+   ],
+   "trap": "out of order（故障）≠ in order（井然有序、文件齊全）≠ out of stock（缺貨）。Part 2 聽力常用 order 的不同意思混淆，例如問影印機狀況卻回答 order 下訂單。"
+  },
+  {
+   "phrase": "make way for",
+   "zh": "讓位給……、為……騰出空間",
+   "usage": "表示舊的東西被移除，以便新事物取代，常見於拆除、改建、人事更替的情境。",
+   "examples": [
+    {
+     "en": "The old parking lot was demolished to make way for a new office complex.",
+     "zh": "舊停車場被拆除，以興建新的辦公園區。"
+    },
+    {
+     "en": "Several departments will relocate to make way for the expanded research lab.",
+     "zh": "數個部門將搬遷，為擴建的研究實驗室騰出空間。"
+    }
+   ],
+   "similar": [
+    "give way to",
+    "clear space for",
+    "be replaced by"
+   ],
+   "trap": "for 後接「新來的東西」：make way for A = A 取而代之。Part 7 推論題常問被拆除的是哪一個，別把新舊搞反。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "商辦大樓招租廣播廣告",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Looking for the perfect space for your growing company? Welcome to Montgomery Plaza, a newly refurbished office tower in the heart of Fairhaven. Each floor features flexible layouts, high-speed internet, and private meeting rooms. Tenants also enjoy a rooftop garden and free parking adjacent to the building. Units are available for occupancy starting in April. To arrange a tour, call Aurelio Brzezinski at Cartwright Property Management today. Montgomery Plaza: where great businesses grow.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nLOOKING for the PERFECT space / for your GROWING company? ↗ / WELCOME to MONTGOMERY Plaza, / a NEWLY refurbished office tower / in the HEART of FAIRHAVEN. ↘ / Each floor features FLEXIBLE layouts, ↗ / HIGH-SPEED internet, ↗ / and PRIVATE meeting rooms. ↘",
+     "modelZh": "開頭是 Yes/No 問句，句尾 company 上揚 ↗。Montgomery Plaza 後面的同位語 a newly refurbished office tower 前稍停。三項設施 flexible layouts ↗, high-speed internet ↗, and private meeting rooms ↘ 前升後降。最後的標語 where great businesses GROW 放慢、句尾下降，聽起來有廣告感。"
+    }
+   ],
+   "tips": "難字發音：refurbished /ˌriːˈfɜːrbɪʃt/、Fairhaven /ˈferheɪvn/、adjacent /əˈdʒeɪsnt/、occupancy /ˈɑːkjəpənsi/、Aurelio /aʊˈreɪlioʊ/、Brzezinski /brəˈzɪnski/、Cartwright /ˈkɑːrtraɪt/。refurbished 字尾 -ed 念 /t/。人名念不準也要一口氣自信念完，不要重念；high-speed 重音在 HIGH。"
+  },
+  {
+   "kind": "picture",
+   "title": "辦公室整修工程",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】一間正在整修的開放式辦公室。前景地板鋪著保護用的塑膠布，一位戴黃色安全帽、穿反光背心的工人站在梯子上，正在安裝天花板的燈具。右邊有另一位工人蹲著，用捲尺測量牆面。左邊靠窗處堆著幾個紙箱和捲起來的地毯，旁邊還有一台推車。背景有一位穿襯衫、拿著平板電腦的女性，看起來是設施經理，正在和一位工人討論藍圖。窗外陽光明亮。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken in an office that is being renovated. In the foreground, a worker wearing a yellow hard hat and a safety vest is standing on a ladder and installing a light in the ceiling. On the right, another worker is kneeling down and measuring the wall with a tape measure. The floor is covered with plastic sheets. On the left, near the windows, there are some boxes and a rolled-up carpet. In the background, a woman holding a tablet is discussing some plans with a worker.",
+     "modelZh": "結構：整體場景（office being renovated）→ 前景主角（安全帽＋梯子＋安裝燈具）→ 右側測量的工人 → 地面塑膠布 → 左側紙箱與地毯 → 背景討論藍圖的經理。用被動進行式 is being renovated 和 is covered with 描述狀態，顯示文法變化。"
+    }
+   ],
+   "tips": "工程場景常用字：hard hat（安全帽）、safety vest（反光背心）、climb / stand on a ladder（站在梯子上）、install（安裝）、tape measure（捲尺）、blueprint（藍圖）、be covered with（覆蓋著）。用 is being renovated 描述「正在整修」的整體狀態，再依前景、左右、背景的順序描述，避免想到哪說到哪。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：你的工作或居住空間",
+   "directions": "想像一家不動產公司正在做市場調查，你同意接受關於「你的工作或居住空間」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How long have you lived or worked in your current building, and how did you find it?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I've been working in my current office building for about three years. My company moved there because it's in close proximity to a subway station.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "What facilities in your building do you use most often?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I use the elevators and the small gym on the ground floor almost every day. I also use the shared meeting rooms a couple of times a week.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "If your building were being refurbished, what improvement would you most like to see, and why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "I'd most like to see better air conditioning. In summer, some parts of our office get really hot, especially in the afternoon, and it's hard to concentrate. For example, last July two of the units were out of order for a week, and many of us had to work from a café. A modern, energy-efficient system would make everyone more comfortable and also cut the building's electricity costs.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5 要答「多久」和「怎麼找到」兩件事，第二句說原因就很完整，可自然用上今天的 in close proximity to。Q6 列出兩三項設施並加上頻率（every day / a couple of times a week）。Q7 先直接說出想改善的項目，再給理由＋For example 具體經驗（今天的 out of order），最後補一句好處收尾。"
+  },
+  {
+   "kind": "info",
+   "title": "辦公大樓整修工程時程表",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Halvorsen Tower — Building Improvement Schedule\nManaged by Brightline Facilities Group · Contact: Priya Raman, ext. 204\n\nMon., May 4 – Fri., May 8    Lobby refurbishment (main entrance closed; use the Elm Street entrance)\nSat., May 9                  Fire alarm system testing, 9:00 a.m. – 1:00 p.m.\nMon., May 11 – Wed., May 13  Elevator B upgrade (Elevator B out of service)\nThu., May 14                 Parking garage resurfacing, Level 2 only*\nFri., May 15                 Window cleaning, floors 10–20\n\n* Vehicles left on Level 2 after 7:00 p.m. on May 13 will be towed at the owner's expense.",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, I work on the fifteenth floor. Who's in charge of the project, and how can I contact them?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The project is managed by Brightline Facilities Group. You can contact Priya Raman at extension 204.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard the fire alarm testing will take all day on Saturday. Is that right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not quite right. The fire alarm testing is on Saturday, May 9, but only from 9 a.m. to 1 p.m., so it should be finished by the afternoon.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "I drive to work and usually take Elevator B. Could you tell me about any work that might affect me?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. There are two things that will affect you. First, from Monday, May 11 to Wednesday, May 13, Elevator B will be out of service for an upgrade, so you'll need to use another elevator. Second, on Thursday, May 14, Level 2 of the parking garage will be resurfaced. Please note that any vehicles left on Level 2 after 7 p.m. on May 13 will be towed at the owner's expense, so you should park on a different level that day.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q8 問「誰負責」和「怎麼聯絡」兩件事，公司名、人名、分機都要說完整。Q9 錯誤是「時長」：先禮貌更正，再給正確日期與時段。Q10 用 First / Second 依時間說明兩項工程（日期＋內容＋影響），最後一定要主動提星號備註（5/13 晚上 7 點後停在 B2 會被拖吊），這是拿滿分的關鍵。"
+  },
+  {
+   "kind": "opinion",
+   "title": "公司應該租辦公室還是買辦公室",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some people think it is better for a company to buy its own office building. Others believe renting office space is a smarter choice. Which do you prefer, and why? Give specific reasons and examples.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, renting office space is the smarter choice for most companies.\nFirst, renting gives a business flexibility. If the company grows quickly, it can move to larger premises when the lease ends, and if business slows down, it can move somewhere smaller or even sublet part of the space.\nSecond, buying a building ties up a lot of money, and the owner is responsible for every repair. For example, my uncle's trading company bought an old building ten years ago. It was cheap at first, but it was quite dilapidated, and they had to spend a fortune bringing the wiring up to code and fixing the roof. Meanwhile, their competitor rented a modern office and used that money to hire more salespeople.\nOf course, buying can be a good long-term investment for a large, stable company.\nBut for most businesses, renting is safer and more flexible.",
+     "modelZh": "結構：立場 → 理由一（租屋有彈性：可搬大或縮小、可轉租）→ 理由二（買樓卡資金又要負擔維修）＋具體例子（叔叔公司買舊樓→整修電線與屋頂花大錢，競爭對手租新辦公室把錢拿去聘業務）→ 讓步（大型穩定企業買樓可當投資）→ 結論。用了今天的 premises、sublet、dilapidated、up to code。"
+    }
+   ],
+   "tips": "第一句直接選邊，加上 for most companies 讓立場更合理。理由用 First / Second 分段，例子要有對比（自家公司 vs. 競爭對手）才有說服力。用 ties up a lot of money、spend a fortune 等道地片語提升語言分數。讓步只用一句，把時間留給例子。"
+  }
+ ]
+}
