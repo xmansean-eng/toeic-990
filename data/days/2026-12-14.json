@@ -1,0 +1,582 @@
+{
+ "date": "2026-12-14",
+ "theme": "旅遊與飯店業",
+ "words": [
+  {
+   "word": "accommodate",
+   "pos": "v.",
+   "ipa": "/əˈkɑːmədeɪt/",
+   "zh": "容納；提供住宿；配合、通融",
+   "def": "to have enough space for a number of people; to provide someone with a place to stay; to adjust to someone's needs",
+   "examples": [
+    {
+     "en": "The conference hall can accommodate up to 300 guests.",
+     "zh": "這個會議廳最多可容納 300 位賓客。"
+    },
+    {
+     "en": "We will do our best to accommodate any special dietary requests.",
+     "zh": "我們會盡力配合任何特殊的飲食需求。"
+    }
+   ],
+   "collocations": [
+    "accommodate up to + 人數 最多容納",
+    "accommodate a request 配合請求",
+    "accommodate guests 接待住客"
+   ],
+   "family": "accommodation(s) (n. 住宿)、accommodating (adj. 樂於通融的)",
+   "synonyms": [
+    "hold",
+    "house",
+    "lodge",
+    "cater to"
+   ],
+   "antonyms": [
+    "turn away",
+    "refuse"
+   ],
+   "trap": "accommodate 拼字是兩個 c、兩個 m，Part 5 拼字選項常設陷阱。表「容納」時是及物動詞，直接接數字：accommodate 200 people（不加 for）。accommodation 在英式指住宿為不可數，美式常用複數 accommodations；Part 7 travel arrangements 題常把 hotel 換成 accommodations。"
+  },
+  {
+   "word": "amenity",
+   "pos": "n.",
+   "ipa": "/əˈmenəti/",
+   "zh": "（飯店、住宅的）便利設施、生活機能",
+   "def": "a feature or service that makes a place more comfortable or convenient",
+   "examples": [
+    {
+     "en": "Guest amenities include a fitness center, an indoor pool, and free Wi-Fi.",
+     "zh": "住客設施包括健身中心、室內泳池和免費無線網路。"
+    },
+    {
+     "en": "The apartment complex is close to shops, parks, and other local amenities.",
+     "zh": "這個公寓社區鄰近商店、公園和其他生活機能。"
+    }
+   ],
+   "collocations": [
+    "hotel/guest amenities 飯店設施",
+    "modern amenities 現代化設施",
+    "in-room amenities 客房備品",
+    "amenity kit 盥洗包"
+   ],
+   "family": "amenities (n. 複數，最常見形式)",
+   "synonyms": [
+    "facility",
+    "convenience",
+    "feature",
+    "comfort"
+   ],
+   "antonyms": [
+    "inconvenience",
+    "drawback"
+   ],
+   "trap": "TOEIC 幾乎都用複數 amenities。Part 7 常考「下列何者不是飯店提供的設施」的 NOT 題，要逐一比對 amenities 清單。別和 amenable（adj. 願意接受的）混淆：be amenable to a suggestion。"
+  },
+  {
+   "word": "itinerary",
+   "pos": "n.",
+   "ipa": "/aɪˈtɪnəreri/",
+   "zh": "行程表、旅行路線",
+   "def": "a detailed plan of a journey, listing places to visit and times of travel",
+   "examples": [
+    {
+     "en": "Please review the attached itinerary and let us know if any changes are needed.",
+     "zh": "請查看附件的行程表，如需更改請告知我們。"
+    },
+    {
+     "en": "Our travel agent revised the itinerary to include a one-day stop in Osaka.",
+     "zh": "我們的旅行社修改了行程，加入大阪停留一天。"
+    }
+   ],
+   "collocations": [
+    "a detailed/tentative itinerary 詳細／暫定行程",
+    "revise/finalize an itinerary 修改／確定行程",
+    "travel itinerary 旅遊行程"
+   ],
+   "family": "itinerant (adj. 巡迴的、流動的)",
+   "synonyms": [
+    "schedule",
+    "route",
+    "travel plan",
+    "agenda"
+   ],
+   "antonyms": [],
+   "trap": "發音陷阱：重音在第二音節 i-TIN-er-ar-y，美式 /aɪˈtɪnəreri/。Part 3/4 常聽到 I'll e-mail you the itinerary，題目問 What will the speaker send? 答案會改寫成 a travel schedule。Part 6 常要選 itinerary vs. inventory（存貨）這類形近字。"
+  },
+  {
+   "word": "inclement",
+   "pos": "adj.",
+   "ipa": "/ɪnˈklemənt/",
+   "zh": "（天氣）惡劣的、狂風暴雨的",
+   "def": "(of weather) cold, wet, stormy, or otherwise unpleasant",
+   "examples": [
+    {
+     "en": "The outdoor reception will be moved indoors in the event of inclement weather.",
+     "zh": "若遇惡劣天氣，戶外酒會將移至室內舉行。"
+    },
+    {
+     "en": "Several flights were canceled due to inclement weather in Denver.",
+     "zh": "因丹佛天候惡劣，多個航班取消。"
+    }
+   ],
+   "collocations": [
+    "inclement weather 惡劣天氣（幾乎固定搭配）",
+    "in case of / in the event of inclement weather 若遇惡劣天氣"
+   ],
+   "family": "inclemency (n. 天氣惡劣)；反義 clement (adj. 溫和的)",
+   "synonyms": [
+    "severe",
+    "stormy",
+    "harsh",
+    "adverse"
+   ],
+   "antonyms": [
+    "clement",
+    "mild",
+    "fair"
+   ],
+   "trap": "inclement 在 TOEIC 幾乎只和 weather 連用，是 Part 4 機場／活動延期廣播的招牌字。Part 7 同義改寫常把 due to inclement weather 換成 because of a storm / poor weather conditions。注意 in the event of（介系詞片語）後接名詞，in the event that 後接子句。"
+  },
+  {
+   "word": "forfeit",
+   "pos": "v.",
+   "ipa": "/ˈfɔːrfɪt/",
+   "zh": "（因違規而）喪失、被沒收（權利、訂金）",
+   "def": "to lose a right, money, or property because you have broken a rule or failed to meet a condition",
+   "examples": [
+    {
+     "en": "Guests who cancel less than 48 hours in advance will forfeit their deposit.",
+     "zh": "於 48 小時內才取消的住客，訂金將不予退還。"
+    },
+    {
+     "en": "Unused vacation days will be forfeited at the end of the year.",
+     "zh": "未使用的假期將於年底失效。"
+    }
+   ],
+   "collocations": [
+    "forfeit a deposit 訂金被沒收",
+    "forfeit the right to 喪失…的權利",
+    "be forfeited 被沒收、失效"
+   ],
+   "family": "forfeiture (n. 沒收、喪失)；forfeit (n. 罰金、沒收物)",
+   "synonyms": [
+    "lose",
+    "give up",
+    "surrender"
+   ],
+   "antonyms": [
+    "retain",
+    "keep",
+    "be refunded"
+   ],
+   "trap": "ei 念 /ɪ/，不念 /eɪ/。forfeit 的主詞是「失去的人」：You will forfeit your deposit（你會失去訂金），不是 The hotel forfeits your deposit。Part 7 退訂政策題：題目問 What happens if a guest cancels late? 答案常改寫成 The deposit is not refundable / will not be returned。"
+  },
+  {
+   "word": "gratuity",
+   "pos": "n.",
+   "ipa": "/ɡrəˈtuːəti/",
+   "zh": "小費；服務費",
+   "def": "money given to someone, such as a waiter, for a service; a tip",
+   "examples": [
+    {
+     "en": "An 18 percent gratuity will be added to the bill for parties of six or more.",
+     "zh": "六人以上的團體，帳單將加收 18% 的服務費。"
+    },
+    {
+     "en": "Gratuities are included in the price of the guided tour.",
+     "zh": "導覽行程的價格已包含小費。"
+    }
+   ],
+   "collocations": [
+    "gratuity included 已含小費",
+    "add a gratuity 加收服務費",
+    "an automatic gratuity 自動加收的服務費"
+   ],
+   "family": "gratuitous (adj. 無端的、不必要的)、gratitude (n. 感激)",
+   "synonyms": [
+    "tip",
+    "service charge"
+   ],
+   "antonyms": [],
+   "trap": "gratuity（小費）≠ gratitude（感激）≠ gratuitous（無端的、多餘的），Part 5 字形題常三個一起出。Part 7 餐廳／旅遊收據題常考 Gratuity is included，選項會改寫成 Tips do not need to be added separately。"
+  },
+  {
+   "word": "excursion",
+   "pos": "n.",
+   "ipa": "/ɪkˈskɜːrʒn/",
+   "zh": "（短程）遊覽、團體出遊",
+   "def": "a short trip, especially one taken by a group of people for pleasure or education",
+   "examples": [
+    {
+     "en": "Conference attendees can sign up for an optional excursion to the national park.",
+     "zh": "與會者可以報名參加國家公園的自費行程。"
+    },
+    {
+     "en": "The cruise package includes three shore excursions.",
+     "zh": "郵輪套裝行程包含三次靠岸觀光。"
+    }
+   ],
+   "collocations": [
+    "an optional excursion 自選行程",
+    "a day excursion 一日遊",
+    "shore excursion 靠岸觀光",
+    "go on an excursion 去遊覽"
+   ],
+   "family": "excursionist (n. 遊客)",
+   "synonyms": [
+    "outing",
+    "trip",
+    "tour",
+    "day trip"
+   ],
+   "antonyms": [],
+   "trap": "excursion 搭配介系詞 to（目的地）：an excursion to the winery；動詞用 go on / take / organize an excursion。Part 7 會議行程表常出現 optional excursion，題目問 What is true about the excursion? 答案常是 It requires an additional fee / advance registration。"
+  },
+  {
+   "word": "layover",
+   "pos": "n.",
+   "ipa": "/ˈleɪoʊvər/",
+   "zh": "（旅途中的）轉機停留、中途停留",
+   "def": "a short stay in a place between parts of a journey, especially between flights",
+   "examples": [
+    {
+     "en": "We have a three-hour layover in Frankfurt before our flight to Cairo.",
+     "zh": "飛往開羅前，我們在法蘭克福有三小時的轉機時間。"
+    },
+    {
+     "en": "The cheapest fare includes an overnight layover in Seoul.",
+     "zh": "最便宜的票價要在首爾過夜轉機。"
+    }
+   ],
+   "collocations": [
+    "a long/short layover 長／短轉機時間",
+    "an overnight layover 過夜轉機",
+    "have a layover in + 地點"
+   ],
+   "family": "lay over (v. 中途停留)",
+   "synonyms": [
+    "stopover",
+    "connection",
+    "transfer"
+   ],
+   "antonyms": [
+    "nonstop flight",
+    "direct flight"
+   ],
+   "trap": "名詞 layover 一個字，動詞片語 lay over 分開寫（We laid over in Dubai）。stopover 通常停留較久（可過夜甚至幾天）。Part 3 對話常聽到 My connecting flight was canceled / I missed my connection，題目問問題原因時要辨認這是轉機問題。"
+  },
+  {
+   "word": "upscale",
+   "pos": "adj.",
+   "ipa": "/ˌʌpˈskeɪl/",
+   "zh": "高檔的、高級的（針對高收入客群）",
+   "def": "expensive and designed to appeal to wealthy customers",
+   "examples": [
+    {
+     "en": "The company is opening an upscale boutique hotel in the city's financial district.",
+     "zh": "該公司將在市區金融區開設一家高檔精品旅館。"
+    },
+    {
+     "en": "The restaurant attracts an upscale clientele.",
+     "zh": "這家餐廳吸引高消費客群。"
+    }
+   ],
+   "collocations": [
+    "an upscale hotel/restaurant/neighborhood 高檔飯店／餐廳／街區",
+    "upscale clientele/market 高端客群／市場",
+    "move upscale 轉向高端市場"
+   ],
+   "family": "upmarket (英式同義)；反義 downscale",
+   "synonyms": [
+    "high-end",
+    "luxury",
+    "upmarket",
+    "exclusive"
+   ],
+   "antonyms": [
+    "budget",
+    "low-end",
+    "downscale"
+   ],
+   "trap": "upscale 本身是形容詞放名詞前（an upscale hotel），也能當副詞 move upscale。注意不要和 scale up（v. 擴大規模）混淆：scale up production 是擴產，不是變高級。Part 7 同義改寫：upscale → high-end / luxury。"
+  },
+  {
+   "word": "concierge",
+   "pos": "n.",
+   "ipa": "/ˌkɑːnsiˈerʒ/",
+   "zh": "（飯店的）禮賓接待員、服務台",
+   "def": "a hotel employee whose job is to help guests by making reservations, giving information, etc.",
+   "examples": [
+    {
+     "en": "The concierge can arrange airport transportation and restaurant reservations.",
+     "zh": "禮賓人員可以安排機場接送和餐廳訂位。"
+    },
+    {
+     "en": "Please leave your luggage with the concierge after checkout.",
+     "zh": "退房後請將行李寄放在禮賓台。"
+    }
+   ],
+   "collocations": [
+    "concierge desk 禮賓服務台",
+    "concierge service 禮賓服務",
+    "ask the concierge 詢問禮賓人員"
+   ],
+   "family": "concierge (adj. 用法：concierge medicine 專屬醫療)",
+   "synonyms": [
+    "front desk staff",
+    "porter（行李員）",
+    "guest services"
+   ],
+   "antonyms": [],
+   "trap": "發音陷阱：法語借字，結尾 -ge 念 /ʒ/，不是 /dʒ/。concierge（安排訂位、提供資訊）≠ receptionist（辦理入住退房）≠ bellhop/porter（搬行李）。Part 1 和 Part 3 問 Who most likely is the speaker? 時，提到 recommend a restaurant / book a tour 的通常是 concierge。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "on short notice",
+   "zh": "臨時、在短時間通知下",
+   "usage": "表示幾乎沒有事先通知或準備時間，常與 change、cancel、arrange、available 連用；英式也說 at short notice。",
+   "examples": [
+    {
+     "en": "Thank you for agreeing to fill the speaking slot on such short notice.",
+     "zh": "謝謝您在這麼臨時的情況下答應上台演講。"
+    },
+    {
+     "en": "Hotel rooms are hard to find on short notice during the trade fair.",
+     "zh": "商展期間很難臨時訂到飯店房間。"
+    }
+   ],
+   "similar": [
+    "at the last minute",
+    "with little warning",
+    "at short notice（英式）"
+   ],
+   "trap": "介系詞是 on（美式）或 at（英式），不能用 in。強調時說 on such short notice，不說 on so short notice。Part 7 同義改寫：on short notice → at the last minute。"
+  },
+  {
+   "phrase": "at no extra charge",
+   "zh": "不另外收費、免費",
+   "usage": "表示某項服務已包含在原價中，不需要再付錢，常見於飯店、航空、商品促銷說明；同義的 at no additional cost 也很常見。",
+   "examples": [
+    {
+     "en": "Late checkout until 2 p.m. is available at no extra charge.",
+     "zh": "延遲退房至下午 2 點不另收費。"
+    },
+    {
+     "en": "Express shipping is provided at no extra charge for premium members.",
+     "zh": "高級會員可免費享有快遞運送。"
+    }
+   ],
+   "similar": [
+    "free of charge",
+    "at no additional cost",
+    "complimentary"
+   ],
+   "trap": "介系詞是 at：at no extra charge / at no cost。free of charge 則用 of。Part 5 常考 at 和 for 的選擇；Part 7 NOT/TRUE 題常把它改寫成 complimentary 或 included in the price。"
+  },
+  {
+   "phrase": "be booked solid",
+   "zh": "（飯店、行程）全部訂滿",
+   "usage": "表示某段時間所有房間、座位或時段都已預訂一空，solid 在此是「完全地」；也可說 be fully booked / be booked up。",
+   "examples": [
+    {
+     "en": "Downtown hotels are booked solid for the week of the medical convention.",
+     "zh": "醫學大會那一週，市中心的飯店全部客滿。"
+    },
+    {
+     "en": "I'm afraid Dr. Lee is booked solid until Friday.",
+     "zh": "恐怕李醫師到星期五之前的時段都約滿了。"
+    }
+   ],
+   "similar": [
+    "be fully booked",
+    "be booked up",
+    "be sold out",
+    "have no vacancies"
+   ],
+   "trap": "booked 是過去分詞當形容詞，前面要有 be 動詞；solid 是副詞性用法，放在 booked 後面，不說 solid booked。Part 3 常聽到 We're booked solid，題目問問題時答案是 There are no rooms/appointments available。"
+  },
+  {
+   "phrase": "take advantage of",
+   "zh": "利用（機會、優惠）",
+   "usage": "表示善用某個有利的條件或機會，例如折扣、設施、天氣；帶負面意思時也可指「佔…便宜」。",
+   "examples": [
+    {
+     "en": "Guests are encouraged to take advantage of the hotel's free shuttle service.",
+     "zh": "鼓勵住客多加利用飯店的免費接駁服務。"
+    },
+    {
+     "en": "Book before March 31 to take advantage of our early-bird rates.",
+     "zh": "請於 3 月 31 日前預訂，享受早鳥優惠價。"
+    }
+   ],
+   "similar": [
+    "make use of",
+    "capitalize on",
+    "benefit from",
+    "avail oneself of"
+   ],
+   "trap": "advantage 前不加冠詞：take advantage of（不說 take an advantage of）。介系詞固定用 of。Part 6 廣告信最後一句常是 Don't miss this chance to take advantage of…，選項會出現 take advantage in/for 陷阱。"
+  },
+  {
+   "phrase": "at your earliest convenience",
+   "zh": "在您方便時盡早",
+   "usage": "商業書信中禮貌地請對方「盡快」處理，語氣比 as soon as possible 客氣正式。",
+   "examples": [
+    {
+     "en": "Please confirm your travel dates at your earliest convenience.",
+     "zh": "請您方便時盡早確認您的出差日期。"
+    },
+    {
+     "en": "Kindly return the signed form at your earliest convenience.",
+     "zh": "煩請盡早將簽好的表格寄回。"
+    }
+   ],
+   "similar": [
+    "as soon as possible",
+    "promptly",
+    "without delay"
+   ],
+   "trap": "earliest 是最高級，前面用所有格 your/our，不說 at the earliest convenience。Part 6 信件結尾常考 convenience 的詞性（convenient 形容詞不可），也常考介系詞 at。"
+  },
+  {
+   "phrase": "be bound for",
+   "zh": "前往、開往（某地）",
+   "usage": "bound 在此是形容詞「準備前往」，主詞多為交通工具或旅客，常見於機場、車站廣播。",
+   "examples": [
+    {
+     "en": "All passengers bound for Singapore should proceed to Gate 22.",
+     "zh": "所有前往新加坡的旅客請前往 22 號登機門。"
+    },
+    {
+     "en": "The train bound for Kyoto will depart from Platform 4.",
+     "zh": "開往京都的列車將從第 4 月台出發。"
+    }
+   ],
+   "similar": [
+    "be headed for",
+    "be heading to",
+    "be destined for"
+   ],
+   "trap": "bound for 後直接接地點，不加 to：bound for London。別和 be bound to（必定會）混淆：Prices are bound to rise。Part 4 廣播題常以 Passengers bound for… 開頭，題目問 Who is the announcement for? 要聽地名。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "機場航班延誤廣播",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Attention, passengers on Nordvik Air Flight 382 to Reykjavik. Due to inclement weather, this flight has been delayed by approximately two hours. We sincerely apologize for the inconvenience. Passengers may visit the Halloran Lounge, pick up a complimentary meal voucher, or rebook at the service desk near Gate C14. Those with connecting flights should speak with an agent from Thibodeaux Travel Services. We will provide further updates as soon as they become available.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nATTENTION, ↘ / passengers on NORDVIK Air Flight THREE-eight-TWO / to REYKJAVIK. ↘ / Due to INCLEMENT weather, / this flight has been DELAYED / by approximately TWO HOURS. ↘ / We SINCERELY apologize / for the inconvenience. ↘ / Passengers may VISIT the HALLORAN Lounge, ↗ / pick up a COMPLIMENTARY meal voucher, ↗ / or REBOOK at the service desk / near Gate C-FOURTEEN. ↘",
+     "modelZh": "Attention 後明顯停頓、語調下降，像真的廣播。航班號 382 一個一個數字清楚念出。Due to inclement weather 是原因片語，念完稍停再接主句。三項選擇 visit the Halloran Lounge ↗, pick up a complimentary meal voucher ↗, or rebook… ↘ 前兩項上揚、最後一項下降。數字 two hours 和 Gate C14 要加重，因為是乘客最在意的資訊。"
+    }
+   ],
+   "tips": "難字發音：Nordvik /ˈnɔːrdvɪk/、Reykjavik /ˈreɪkjəvɪk/、inclement /ɪnˈklemənt/、approximately /əˈprɑːksɪmətli/、Halloran /ˈhælərən/、complimentary /ˌkɑːmplɪˈmentri/、voucher /ˈvaʊtʃər/、Thibodeaux /ˈtɪbədoʊ/。rebook 重音在 BOOK。廣播稿速度放慢、語氣穩定，聽起來專業有安撫感；地名念錯也要一次念完不回頭。"
+  },
+  {
+   "kind": "picture",
+   "title": "飯店大廳櫃台",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】一間明亮的飯店大廳。前景一位穿西裝外套的男性商務旅客站在櫃台前，一手拉著黑色登機箱，另一手把護照遞給櫃台人員。櫃台後方一位穿制服、綁馬尾的女性接待員正看著電腦螢幕打字。左邊有一位行李員推著裝滿行李箱的金色行李推車走向電梯。右邊沙發區有兩位旅客坐著喝咖啡、看手機。背景牆上掛著幾個顯示不同城市時間的時鐘，天花板上有一盞大型水晶吊燈。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken in the lobby of a hotel. In the foreground, a man in a suit jacket is checking in at the front desk. He's holding the handle of a suitcase and handing his passport to the receptionist. Behind the counter, a woman in a uniform is typing on a computer. On the left, a bellhop is pushing a luggage cart toward the elevators. On the right, two guests are sitting on a sofa, drinking coffee. In the background, there are several clocks on the wall and a large chandelier hanging from the ceiling.",
+     "modelZh": "結構：整體場景（hotel lobby）→ 前景主角（辦理入住、遞護照）→ 櫃台人員 → 左邊推行李車的行李員 → 右邊沙發上的旅客 → 背景時鐘與吊燈。用 is checking in、is handing、is pushing 等現在進行式描述動作，用 there are / hanging from 描述物品。"
+    }
+   ],
+   "tips": "飯店場景常用字：front desk / reception（櫃台）、check in（辦理入住）、receptionist（接待員）、bellhop / porter（行李員）、luggage cart（行李推車）、chandelier（吊燈）。先說地點，再由主要人物往外擴散。人物動作用現在進行式，30 秒內至少描述 4 個元素，時間剩下時再補細節（服裝、顏色）。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：出差與旅遊習慣",
+   "directions": "想像一家旅遊公司正在做市場調查，你同意接受關於「出差與旅遊習慣」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How often do you travel, and where did you go on your most recent trip?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I travel about three or four times a year, mostly for work. My most recent trip was to Tokyo last month for a three-day trade show.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "When you book a hotel, what amenities are most important to you?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The most important amenities for me are fast Wi-Fi and a quiet room, because I often work in the evenings. A good breakfast is a nice bonus, too.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "Would you rather book your trips through a travel agent or by yourself online? Why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "I'd rather book my trips through a travel agent, especially for business trips. A good agent can put together a complete itinerary and handle problems for me. For example, last year my flight was canceled because of inclement weather, and my agent rebooked me on short notice while I was still at the airport. If I had booked online, I would have spent hours on the phone. That kind of support is worth the small extra fee.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5 兩件事都要答：頻率（three or four times a year）＋最近一次去哪裡、做什麼。Q6 說出兩項設施再加 because 理由。Q7 先表態，再給理由＋For example 具體經驗，用上今天的 itinerary、inclement weather、on short notice，最後一句總結價值。"
+  },
+  {
+   "kind": "info",
+   "title": "商務出差行程表",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Business Travel Itinerary — Danielle Okafor, Kestrel Consulting\nBooked by Meridian Corporate Travel · Agent: Tomás Ferreira, (555) 018-2247\n\nTue., Oct. 6   7:45 a.m.          Depart Chicago O'Hare, Flight TW 218 → Toronto (arrive 10:30 a.m.)\nTue., Oct. 6   1:00 p.m.          Client meeting, Lakeshore Financial (Bay Street office)\nTue., Oct. 6   7:00 p.m.          Dinner with regional sales team, Harbor Grill\nWed., Oct. 7   9:00 a.m. – 4:00 p.m.  Industry workshop, Royal Crest Hotel, Ballroom B\nWed., Oct. 7   6:20 p.m.          Depart Toronto, Flight TW 233 → Chicago\n\nHotel: Royal Crest Hotel, 1 night, $189 per night (breakfast included)*\n* Late checkout until 2:00 p.m. is available at no extra charge; luggage may be left with the concierge.",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, this is Danielle. Where am I staying in Toronto, and how much does it cost?",
+     "prep": 3,
+     "resp": 15,
+     "model": "You're staying at the Royal Crest Hotel for one night. It costs 189 dollars per night, and breakfast is included.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I think my flight to Toronto leaves at 8:45 on Tuesday morning. Is that correct?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not quite right. Your flight, TW 218, leaves Chicago O'Hare at 7:45 a.m., not 8:45, and it arrives in Toronto at 10:30.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "What do I have scheduled on Tuesday after I arrive in Toronto?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. After you arrive on Tuesday, you have two things scheduled. First, at 1 p.m., you have a client meeting with Lakeshore Financial at their Bay Street office. Then, at 7 p.m., you'll have dinner with the regional sales team at Harbor Grill. Also, just so you know, on Wednesday you can check out as late as 2 p.m. at no extra charge, and you can leave your luggage with the concierge before your evening flight.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q8 一次回答「哪間飯店」和「多少錢」，順便補早餐包含。Q9 錯誤在時間：先禮貌更正 Actually, that's not quite right，再給正確時間與班機號。Q10 依時間順序用 First / Then 說明兩個行程（時間＋活動＋地點），最後主動補充星號備註（免費延遲退房、行李可寄放禮賓台），展現聽懂整份資料。"
+  },
+  {
+   "kind": "opinion",
+   "title": "親自出差拜訪客戶 vs. 視訊會議",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some companies prefer to meet overseas clients in person, while others use video conferencing to save time and money. Which approach do you think is better, and why? Give specific reasons and examples.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, meeting overseas clients in person is usually the better approach, especially for important deals.\nFirst, face-to-face meetings build trust much faster. Sharing a meal or visiting a client's office shows real commitment.\nSecond, in-person meetings make it easier to solve problems on the spot. For example, last year my manager flew to Vietnam to meet a new supplier. The itinerary was tight, with a long layover in Hong Kong, but during the visit she noticed a quality problem on the production line and the factory fixed it immediately. A video call could never have caught that. The supplier also agreed to accommodate our rush orders because they knew us personally.\nOf course, video calls are fine for routine updates and save on travel costs.\nBut when the relationship really matters, I think it's worth taking advantage of the chance to meet in person.",
+     "modelZh": "結構：立場（重要交易親自拜訪較好）→ 理由一（面對面建立信任更快）→ 理由二（能當場解決問題）＋具體例子（主管飛越南拜訪供應商，雖然行程緊又要轉機，但現場發現品質問題、供應商也願意配合急單）→ 讓步（例行更新用視訊即可）→ 結論。用了今天的 itinerary、layover、accommodate、take advantage of。"
+    }
+   ],
+   "tips": "第一句選邊時加條件 especially for important deals，讓立場更穩。例子要有「親自去才發現」的關鍵細節，對比 A video call could never have caught that 很有說服力。讓步一句帶過，最後用 it's worth + V-ing 收尾。注意 60 秒控制在 130–150 字，練習時計時。"
+  }
+ ]
+}
