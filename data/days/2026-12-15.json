@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-15",
+  "theme": "資訊科技與資安",
+  "words": [
+    {
+      "word": "obsolete",
+      "pos": "adj.",
+      "ipa": "/ˌɑːbsəˈliːt/",
+      "zh": "過時的、淘汰的",
+      "def": "no longer produced or used because something newer and better exists",
+      "examples": [
+        {
+          "en": "Much of our accounting software will become obsolete when the new platform is launched.",
+          "zh": "新平台上線後，我們許多會計軟體將會被淘汰。"
+        },
+        {
+          "en": "The warehouse is clearing out obsolete equipment to make room for automated scanners.",
+          "zh": "倉庫正在清掉過時的設備，以騰出空間放自動掃描機。"
+        }
+      ],
+      "collocations": [
+        "become/render something obsolete 使…過時",
+        "obsolete equipment/technology 過時設備／技術",
+        "largely obsolete 大致已淘汰"
+      ],
+      "family": "obsolescence (n. 過時、淘汰)、planned obsolescence (計畫性汰舊)、obsoletely (adv.)",
+      "synonyms": [
+        "outdated",
+        "outmoded",
+        "out of date"
+      ],
+      "antonyms": [
+        "state-of-the-art",
+        "cutting-edge",
+        "current"
+      ],
+      "trap": "obsolete 是形容詞，Part 5 常考 render/make + 受詞 + obsolete（受詞補語用形容詞，不能用 obsolescence）。另注意與 absolute 拼字混淆。Part 7 同義改寫：obsolete → no longer in use / outdated。"
+    },
+    {
+      "word": "compatible",
+      "pos": "adj.",
+      "ipa": "/kəmˈpætəbl/",
+      "zh": "相容的；合得來的",
+      "def": "able to be used together with another device or system without problems",
+      "examples": [
+        {
+          "en": "Please make sure your laptop is compatible with the new video conferencing system.",
+          "zh": "請確認您的筆電與新的視訊會議系統相容。"
+        },
+        {
+          "en": "The printer is not compatible with older versions of the operating system.",
+          "zh": "這台印表機不相容於舊版作業系統。"
+        }
+      ],
+      "collocations": [
+        "be compatible with 與…相容",
+        "fully compatible 完全相容",
+        "backward compatible 向下相容"
+      ],
+      "family": "compatibility (n. 相容性)、incompatible (adj. 不相容的)、incompatibility (n.)",
+      "synonyms": [
+        "consistent with",
+        "interoperable",
+        "suited"
+      ],
+      "antonyms": [
+        "incompatible",
+        "mismatched"
+      ],
+      "trap": "固定介系詞是 with，不是 to 或 for。Part 5 詞性題：ensure compatibility with（名詞）vs. be compatible with（形容詞）。字尾是 -ible 不是 -able，拼字選項常設陷阱。"
+    },
+    {
+      "word": "malfunction",
+      "pos": "n.",
+      "ipa": "/mælˈfʌŋkʃn/",
+      "zh": "故障、失靈",
+      "def": "a failure of a machine or system to work properly",
+      "examples": [
+        {
+          "en": "A malfunction in the cooling system forced the data center to shut down temporarily.",
+          "zh": "冷卻系統故障，迫使資料中心暫時停機。"
+        },
+        {
+          "en": "Report any equipment malfunction to the facilities team immediately.",
+          "zh": "任何設備故障請立即通報設施組。"
+        }
+      ],
+      "collocations": [
+        "equipment/system malfunction 設備／系統故障",
+        "technical malfunction 技術故障",
+        "cause a malfunction 造成故障"
+      ],
+      "family": "malfunction (v. 故障，不及物)、malfunctioning (adj. 故障中的)、function (n./v. 功能；運作)",
+      "synonyms": [
+        "breakdown",
+        "failure",
+        "fault"
+      ],
+      "antonyms": [
+        "proper operation"
+      ],
+      "trap": "malfunction 當動詞時是不及物動詞：The scanner malfunctioned.（不能說 malfunctioned the scanner，也沒有被動式）。Part 7 常以 malfunction 改寫 out of order / not working properly / technical problem。"
+    },
+    {
+      "word": "encrypt",
+      "pos": "v.",
+      "ipa": "/ɪnˈkrɪpt/",
+      "zh": "加密",
+      "def": "to change information into a code so that unauthorized people cannot read it",
+      "examples": [
+        {
+          "en": "All customer data is encrypted before it is stored on our servers.",
+          "zh": "所有客戶資料在存到我們伺服器之前都會先加密。"
+        },
+        {
+          "en": "Employees must encrypt any file that contains financial information before sending it by e-mail.",
+          "zh": "員工以電子郵件寄送任何含財務資訊的檔案前，都必須先加密。"
+        }
+      ],
+      "collocations": [
+        "encrypt data/files 加密資料／檔案",
+        "be fully encrypted 完全加密",
+        "end-to-end encryption 端對端加密"
+      ],
+      "family": "encryption (n. 加密)、encrypted (adj. 已加密的)、decrypt (v. 解密)、decryption (n.)",
+      "synonyms": [
+        "encode",
+        "scramble",
+        "secure"
+      ],
+      "antonyms": [
+        "decrypt",
+        "decode"
+      ],
+      "trap": "資料是「被加密」：data is encrypted（被動），Part 5 常考語態。名詞是 encryption 不是 encryptment。注意 en- 開頭（不是 in-crypt）。Part 7 安全公告常把 encrypted 改寫成 protected / secure。"
+    },
+    {
+      "word": "glitch",
+      "pos": "n.",
+      "ipa": "/ɡlɪtʃ/",
+      "zh": "（小）故障、小毛病",
+      "def": "a small problem or fault that stops something from working properly, often temporarily",
+      "examples": [
+        {
+          "en": "A software glitch caused some customers to be charged twice for their orders.",
+          "zh": "軟體小故障導致部分顧客的訂單被重複扣款。"
+        },
+        {
+          "en": "The IT team fixed the glitch within an hour, and the website is running normally again.",
+          "zh": "IT 團隊一小時內就修好了故障，網站已恢復正常運作。"
+        }
+      ],
+      "collocations": [
+        "technical/software glitch 技術／軟體故障",
+        "fix/resolve a glitch 修正故障",
+        "a minor glitch 小問題"
+      ],
+      "family": "glitchy (adj. 常出小毛病的)",
+      "synonyms": [
+        "bug",
+        "hitch",
+        "snag",
+        "malfunction"
+      ],
+      "antonyms": [
+        "smooth operation"
+      ],
+      "trap": "glitch 是可數名詞，要寫 a glitch / glitches。與 malfunction 的差別：glitch 偏小型、暫時性的問題。Part 7 道歉信常見 due to a technical glitch，題目改寫為 a computer error / a system problem。"
+    },
+    {
+      "word": "intermittent",
+      "pos": "adj.",
+      "ipa": "/ˌɪntərˈmɪtənt/",
+      "zh": "斷斷續續的、間歇的",
+      "def": "stopping and starting repeatedly over a period of time; not continuous",
+      "examples": [
+        {
+          "en": "Several employees have reported intermittent Internet connection problems on the third floor.",
+          "zh": "好幾位員工反映三樓網路連線斷斷續續。"
+        },
+        {
+          "en": "The forecast calls for intermittent rain throughout the day of the outdoor event.",
+          "zh": "氣象預報戶外活動當天整天會有間歇性降雨。"
+        }
+      ],
+      "collocations": [
+        "intermittent connection/service 斷續的連線／服務",
+        "intermittent problems 間歇性問題",
+        "intermittent rain 間歇性降雨"
+      ],
+      "family": "intermittently (adv. 斷斷續續地)、intermit (v.，罕用)",
+      "synonyms": [
+        "sporadic",
+        "periodic",
+        "on and off"
+      ],
+      "antonyms": [
+        "continuous",
+        "constant",
+        "uninterrupted"
+      ],
+      "trap": "Part 5 詞性題：形容詞 intermittent 修飾名詞，副詞 intermittently 修飾動詞（The system has been failing intermittently）。Part 7 同義改寫：intermittent → on and off / from time to time，不要誤選 permanently 或 completely。"
+    },
+    {
+      "word": "troubleshoot",
+      "pos": "v.",
+      "ipa": "/ˈtrʌblʃuːt/",
+      "zh": "排除故障、找出並解決問題",
+      "def": "to find and solve problems in a system or machine",
+      "examples": [
+        {
+          "en": "Our help desk staff can troubleshoot most network issues remotely.",
+          "zh": "我們的服務台人員可以遠端排除大部分網路問題。"
+        },
+        {
+          "en": "The manual explains how to troubleshoot common printer errors.",
+          "zh": "手冊說明如何排除常見的印表機錯誤。"
+        }
+      ],
+      "collocations": [
+        "troubleshoot a problem/issue 排除問題",
+        "troubleshooting guide 故障排除指南",
+        "help users troubleshoot 協助使用者排除問題"
+      ],
+      "family": "troubleshooting (n. 故障排除)、troubleshooter (n. 排除問題的人；調解者)",
+      "synonyms": [
+        "diagnose",
+        "fix",
+        "resolve"
+      ],
+      "antonyms": [
+        "cause",
+        "create (a problem)"
+      ],
+      "trap": "過去式是 troubleshot 或 troubleshooted 都有人用，但考試題目通常避開，最常考名詞 troubleshooting（a troubleshooting section）。注意 troubleshoot 直接接受詞，不加 for。Part 7 FAQ 常出現 troubleshooting tips。"
+    },
+    {
+      "word": "bandwidth",
+      "pos": "n.",
+      "ipa": "/ˈbændwɪdθ/",
+      "zh": "頻寬；（引申）處理能力、餘力",
+      "def": "the amount of data that can be sent over a network at one time; (informal) the time or energy a person has to deal with something",
+      "examples": [
+        {
+          "en": "We need to increase our bandwidth before we start streaming the training videos company-wide.",
+          "zh": "在全公司串流播放培訓影片之前，我們需要增加頻寬。"
+        },
+        {
+          "en": "I don't have the bandwidth to take on another project until the audit is finished.",
+          "zh": "在稽核完成之前，我沒有餘力再接另一個專案。"
+        }
+      ],
+      "collocations": [
+        "increase/upgrade bandwidth 提升頻寬",
+        "limited bandwidth 有限頻寬",
+        "have the bandwidth to V 有餘力做…"
+      ],
+      "family": "broadband (n. 寬頻)、band (n. 頻段)",
+      "synonyms": [
+        "capacity",
+        "throughput",
+        "(引申) time",
+        "resources"
+      ],
+      "antonyms": [
+        "congestion（相對概念）"
+      ],
+      "trap": "bandwidth 一般當不可數名詞，說 more bandwidth，不說 more bandwidths。商務口語的引申義「餘力」常出現在 Part 3/4 對話（I don't have the bandwidth right now = 我現在忙不過來），題目會改寫為 The speaker is too busy。"
+    },
+    {
+      "word": "redundancy",
+      "pos": "n.",
+      "ipa": "/rɪˈdʌndənsi/",
+      "zh": "備援、多餘重複；（英式）裁員",
+      "def": "the inclusion of extra components so that a system keeps working if one part fails; (BrE) the loss of a job because it is no longer needed",
+      "examples": [
+        {
+          "en": "The new data center was designed with full redundancy, so a single power failure will not interrupt service.",
+          "zh": "新資料中心採完整備援設計，單一電力故障不會中斷服務。"
+        },
+        {
+          "en": "The merger led to dozens of redundancies in the London office.",
+          "zh": "合併導致倫敦辦公室數十人遭到裁員。"
+        }
+      ],
+      "collocations": [
+        "build in redundancy 設計備援",
+        "data redundancy 資料冗餘",
+        "voluntary redundancy（英）自願離職方案"
+      ],
+      "family": "redundant (adj. 多餘的；被裁員的)、redundantly (adv.)",
+      "synonyms": [
+        "backup",
+        "duplication",
+        "(英) layoff"
+      ],
+      "antonyms": [
+        "shortage",
+        "(就業) retention"
+      ],
+      "trap": "一字多義是 Part 7 同義詞題常考點：IT 語境 = backup system；英式人資語境 = layoff；寫作語境 = 不必要的重複。be made redundant（英）= 被裁員，不是「變多餘」。要看上下文判斷。"
+    },
+    {
+      "word": "deploy",
+      "pos": "v.",
+      "ipa": "/dɪˈplɔɪ/",
+      "zh": "部署、啟用；調派（人力、資源）",
+      "def": "to put a system or software into use; to move people or resources into position for a purpose",
+      "examples": [
+        {
+          "en": "The upgraded security software will be deployed across all branch offices next month.",
+          "zh": "升級後的資安軟體將於下個月部署到所有分公司。"
+        },
+        {
+          "en": "The company deployed additional customer service staff during the holiday season.",
+          "zh": "公司在假期旺季調派了更多客服人員。"
+        }
+      ],
+      "collocations": [
+        "deploy software/a system 部署軟體／系統",
+        "deploy staff/resources 調派人員／資源",
+        "be deployed across 部署到…各處"
+      ],
+      "family": "deployment (n. 部署)、redeploy (v. 重新調派)、redeployment (n.)",
+      "synonyms": [
+        "implement",
+        "roll out",
+        "launch",
+        "station"
+      ],
+      "antonyms": [
+        "withdraw",
+        "recall"
+      ],
+      "trap": "Part 5 詞性題：the deployment of the new system（名詞）vs. be deployed（被動）。Part 7 常把 deploy 改寫成 roll out / implement / introduce。deploy 用在人員時是「調派」而非「雇用」，不要誤選 hire。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "up and running",
+      "zh": "正常運作中、已啟用",
+      "usage": "表示系統、機器或新業務已開始正常運作，常與 get / be / have 連用：get the system up and running。",
+      "examples": [
+        {
+          "en": "The IT team expects to have the new server up and running by Monday morning.",
+          "zh": "IT 團隊預計週一早上前讓新伺服器上線運作。"
+        },
+        {
+          "en": "Once the online store is up and running, we'll start the advertising campaign.",
+          "zh": "網路商店一開始運作，我們就啟動廣告活動。"
+        }
+      ],
+      "similar": [
+        "operational",
+        "in operation",
+        "functioning"
+      ],
+      "trap": "固定順序 up and running，不能說 running and up。Part 7 同義改寫：be up and running → be operational / be working。注意 get + 受詞 + up and running 的結構。"
+    },
+    {
+      "phrase": "phase out",
+      "zh": "逐步淘汰、分階段停用",
+      "usage": "及物片語動詞，表示有計畫地逐步停止使用某產品、系統或政策；可分開：phase the old system out。",
+      "examples": [
+        {
+          "en": "The company will phase out paper invoices by the end of the year.",
+          "zh": "公司將在年底前逐步停用紙本發票。"
+        },
+        {
+          "en": "Older laptop models are being phased out and replaced with lighter ones.",
+          "zh": "舊款筆電正逐步淘汰，換成較輕的機型。"
+        }
+      ],
+      "similar": [
+        "discontinue",
+        "gradually eliminate",
+        "retire"
+      ],
+      "trap": "相反詞是 phase in（逐步導入）。Part 5 常考被動進行式 is being phased out。Part 7 改寫：phase out → discontinue / no longer offer，但 phase out 強調「逐步」，不是立刻停止。"
+    },
+    {
+      "phrase": "in the event of",
+      "zh": "萬一發生…、如果…",
+      "usage": "正式用語，後面接名詞（片語），常見於公告、合約、安全說明：in the event of a power failure。",
+      "examples": [
+        {
+          "en": "In the event of a system failure, all data will be restored from the backup server.",
+          "zh": "萬一系統故障，所有資料將從備份伺服器還原。"
+        },
+        {
+          "en": "In the event of rain, the company picnic will be held in the cafeteria.",
+          "zh": "如果下雨，公司野餐將改在員工餐廳舉行。"
+        }
+      ],
+      "similar": [
+        "in case of",
+        "should there be",
+        "if there is"
+      ],
+      "trap": "in the event of 後接名詞；接子句要用 in the event that + S + V。Part 5 常考兩者區別，也會與 in case of、in spite of 混在選項中，注意語意是「萬一」不是「儘管」。"
+    },
+    {
+      "phrase": "back up",
+      "zh": "備份（資料）；支持、佐證；（交通）堵塞",
+      "usage": "動詞片語寫成兩個字 back up；名詞／形容詞寫成 backup（a backup copy）。",
+      "examples": [
+        {
+          "en": "Please back up all your files before the system upgrade this weekend.",
+          "zh": "請在本週末系統升級前備份您所有的檔案。"
+        },
+        {
+          "en": "Make sure you can back up your proposal with solid sales figures.",
+          "zh": "確定你能用確實的銷售數字支持你的提案。"
+        }
+      ],
+      "similar": [
+        "make a copy of",
+        "support",
+        "save"
+      ],
+      "trap": "動詞 back up（分開寫）vs. 名詞 backup（連寫）是 Part 5/6 常考拼寫陷阱：You should back up your data. / Keep a backup of your data. 另外 traffic is backed up = 交通堵塞，Part 4 交通廣播常見。"
+    },
+    {
+      "phrase": "keep up with",
+      "zh": "跟上；與…保持同步",
+      "usage": "表示在速度、進度、資訊或競爭上不落後：keep up with demand / technology / competitors。",
+      "examples": [
+        {
+          "en": "Our servers can no longer keep up with the growing number of online orders.",
+          "zh": "我們的伺服器已無法應付日益增加的線上訂單。"
+        },
+        {
+          "en": "Attending trade shows helps us keep up with the latest industry trends.",
+          "zh": "參加商展幫助我們掌握最新的產業趨勢。"
+        }
+      ],
+      "similar": [
+        "stay current with",
+        "keep pace with",
+        "match"
+      ],
+      "trap": "注意與 keep up（維持）、catch up with（追上，原本落後）、come up with（想出）區別，Part 5 常放在同一組選項。keep up with demand = 能滿足需求，Part 7 常改寫為 meet demand。"
+    },
+    {
+      "phrase": "be prone to",
+      "zh": "容易發生…、有…的傾向",
+      "usage": "後接名詞或動名詞，常指不好的傾向：be prone to errors / be prone to crashing。",
+      "examples": [
+        {
+          "en": "The old billing system is prone to errors, so invoices must be checked manually.",
+          "zh": "舊的帳務系統容易出錯，所以發票必須人工檢查。"
+        },
+        {
+          "en": "Laptops that are not updated regularly are more prone to security attacks.",
+          "zh": "沒有定期更新的筆電更容易受到資安攻擊。"
+        }
+      ],
+      "similar": [
+        "be susceptible to",
+        "be liable to",
+        "tend to"
+      ],
+      "trap": "to 是介系詞，後面接名詞或 V-ing（prone to crashing），不接原形動詞。也可用複合形容詞 error-prone / accident-prone。Part 5 常把 prone、liable、apt 放在一起：be liable to + V原形，be prone to + N/V-ing。"
+    }
+  ],
+  "speaking": [
+    {
+      "kind": "read",
+      "title": "公司系統升級公告",
+      "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+      "context": "Attention, all Valcourt Logistics employees. This Saturday, our IT department will upgrade the company's network servers. During the upgrade, from 8 a.m. to 2 p.m., you will be unable to access e-mail, the shared drive, or the Quillon payroll system. Please save your files, log out of all programs, and shut down your computers before leaving on Friday. If you have any questions, contact Priya Ramaswamy at extension 4417. Thank you for your cooperation.",
+      "questions": [
+        {
+          "n": "1",
+          "text": "",
+          "prep": 45,
+          "resp": 45,
+          "model": "（朗讀上方短文）\nATTENTION, ↘ / all VALCOURT Logistics employees. ↘ / This SATURDAY, / our I-T department will UPGRADE / the company's NETWORK servers. ↘ / During the upgrade, / from EIGHT a.m. to TWO p.m., / you will be UNABLE to access E-MAIL, ↗ / the SHARED DRIVE, ↗ / or the QUILLON PAYROLL system. ↘ / Please SAVE your files, ↗ / LOG OUT of all programs, ↗ / and SHUT DOWN your computers ↘ / before leaving on FRIDAY. ↘",
+          "modelZh": "本篇有兩組三項列舉：e-mail ↗ / the shared drive ↗ / or the Quillon payroll system ↘，以及 save ↗ / log out ↗ / and shut down ↘，前兩項上揚、最後一項下降。時間 from 8 a.m. to 2 p.m. 是插入資訊，前後稍停。IT 念成 I-T 兩個字母。分機 4417 念 four-four-one-seven。"
+        }
+      ],
+      "tips": "難字發音：Valcourt /ˈvælkɔːrt/、Logistics /ləˈdʒɪstɪks/、Quillon /ˈkwɪlən/、payroll /ˈpeɪroʊl/、Priya /ˈpriːjə/、Ramaswamy /ˌrɑːməˈswɑːmi/、extension /ɪkˈstenʃn/、cooperation /koʊˌɑːpəˈreɪʃn/。片語動詞 log OUT、shut DOWN 重音在介副詞。整篇有兩組列舉，語調要做出明顯對比；人名念錯也不要回頭重念。"
+    },
+    {
+      "kind": "picture",
+      "title": "辦公室 IT 支援",
+      "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+      "context": "【照片情境】一間開放式辦公室。前景一位穿深藍色 polo 衫、掛著識別證的男性 IT 人員蹲在辦公桌下方，正在把網路線插進電腦主機。桌前坐著一位戴眼鏡的女性員工，轉身看著他，手上拿著一杯咖啡。桌上有兩台螢幕，其中一台顯示藍色的錯誤畫面。右邊另一位同事站著，一邊講手機一邊看筆電。背景有一排排座位，大片窗戶外可以看到城市高樓，窗邊放著幾盆綠色植物。",
+      "questions": [
+        {
+          "n": "3",
+          "text": "Describe the picture in as much detail as possible.",
+          "prep": 45,
+          "resp": 30,
+          "model": "This picture was taken in an open-plan office. In the foreground, a technician wearing a dark blue polo shirt and an ID badge is crouching under a desk. He seems to be plugging a cable into a computer. A woman with glasses is sitting at the desk and turning to watch him. She's holding a cup of coffee. One of her two monitors is showing an error screen. On the right, a coworker is standing and talking on the phone while looking at a laptop. In the background, I can see rows of desks and large windows with a view of the city.",
+          "modelZh": "結構：整體場景（open-plan office）→ 前景主角（IT 人員蹲在桌下接線）→ 坐著的女性員工（轉頭看、拿咖啡）→ 螢幕錯誤畫面 → 右側講電話的同事 → 背景座位與窗外城市。不確定的動作用 He seems to be… 表達，避免說錯。"
+        }
+      ],
+      "tips": "辦公室 IT 場景常用字：technician（技術人員）、crouch / kneel（蹲／跪）、plug a cable into（插線）、monitor（螢幕）、error screen（錯誤畫面）、ID badge（識別證）、open-plan office（開放式辦公室）。先說地點，再由主角往外擴散；動作用現在進行式，看不清楚時用 seems to be / appears to be。"
+    },
+    {
+      "kind": "respond",
+      "title": "電話訪談：工作上的科技使用",
+      "directions": "想像一家科技研究公司正在做市場調查，你同意接受關於「工作上使用科技產品」的電話訪問。",
+      "context": "",
+      "questions": [
+        {
+          "n": "5",
+          "text": "What kind of devices do you use for work, and how long do you use them each day?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I mainly use a laptop and my smartphone for work. I'm on my laptop for about seven or eight hours a day, and I check my phone for messages all day long.",
+          "modelZh": ""
+        },
+        {
+          "n": "6",
+          "text": "When you have a technical problem at work, what do you usually do first?",
+          "prep": 3,
+          "resp": 15,
+          "model": "First, I usually try to troubleshoot it myself by restarting the device or searching online. If that doesn't work, I contact our IT help desk.",
+          "modelZh": ""
+        },
+        {
+          "n": "7",
+          "text": "Do you think companies should replace employees' computers every few years, even if they still work? Why or why not?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Yes, I think companies should replace computers every three or four years. Older machines are prone to glitches and often aren't compatible with new software. For example, at my last company, our laptops were so old that video calls kept freezing, and we lost a lot of time. After the company upgraded them, everything ran smoothly. So in the long run, regular replacement actually saves money and keeps employees productive.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q5 兩件事都要答：用什麼裝置＋每天用多久。Q6 用 First… If that doesn't work… 說出先後步驟，順帶用上今天的 troubleshoot。Q7 先表態，再給理由（prone to glitches、not compatible），接 For example 具體經驗，最後 in the long run 總結效益。"
+    },
+    {
+      "kind": "info",
+      "title": "資安訓練日議程",
+      "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+      "context": "Cybersecurity Training Day — Brightwater Insurance\nFriday, March 12 · Conference Room 3A · Organizer: Helen Strauss, IT Department\n\n9:00 – 9:30 a.m.     Welcome and Opening Remarks — Marcus Lindqvist, Chief Technology Officer\n9:30 – 10:45 a.m.    Workshop: Recognizing Phishing E-mails — Aisha Bello\n11:00 a.m. – 12:00 p.m.  Presentation: Password Management and Two-Factor Authentication — Kenji Watanabe\n12:00 – 1:00 p.m.    Lunch (provided)\n1:00 – 2:30 p.m.     Workshop: Protecting Data on Mobile Devices* — Aisha Bello\n2:30 – 3:00 p.m.     Q&A Panel — all speakers\n\nRegistration fee: $40 per participant (includes lunch and materials)\n* Participants must bring a laptop. The IT help desk will lend one if needed.",
+      "questions": [
+        {
+          "n": "8",
+          "text": "Hi, this is Daniel from accounting. What day is the training, and where is it being held?",
+          "prep": 3,
+          "resp": 15,
+          "model": "The training is on Friday, March 12. It's being held in Conference Room 3A, and it starts at 9 a.m. with opening remarks.",
+          "modelZh": ""
+        },
+        {
+          "n": "9",
+          "text": "I heard Aisha Bello is giving the presentation on password management. Is that right?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Actually, that's not quite right. The presentation on password management and two-factor authentication will be given by Kenji Watanabe, from 11 a.m. to noon.",
+          "modelZh": ""
+        },
+        {
+          "n": "10",
+          "text": "Can you tell me about the sessions Aisha Bello is leading?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Sure. Aisha Bello is leading two workshops. The first one is from 9:30 to 10:45 a.m., and it's about recognizing phishing e-mails. The second one is after lunch, from 1 to 2:30 p.m., on protecting data on mobile devices. Please note that you'll need to bring a laptop for that afternoon workshop, but if you don't have one, the IT help desk will lend you one.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q8 回答「哪天」＋「在哪裡」，可多補開始時間。Q9 錯誤在講者：先 Actually, that's not quite right，再給正確講者與時間；Aisha Bello 負責的是兩場 workshop。Q10 用 The first one… The second one… 依時間說明兩場（時間＋主題），最後一定要主動補充星號備註（需帶筆電、服務台可借），這是拿高分的關鍵。"
+    },
+    {
+      "kind": "opinion",
+      "title": "公司自建 IT 團隊 vs. 委外 IT 支援",
+      "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+      "context": "",
+      "questions": [
+        {
+          "n": "11",
+          "text": "Some companies keep their own in-house IT team, while others outsource IT support to an external service provider. Which approach do you think is better for a mid-sized company, and why? Give specific reasons and examples.",
+          "prep": 45,
+          "resp": 60,
+          "model": "In my opinion, a mid-sized company is better off keeping its own in-house IT team.\nFirst, in-house staff respond much faster. When a system goes down, every minute matters, and an internal team is right there to troubleshoot the problem.\nSecond, they understand how the business actually works. For example, my company used to outsource IT support. One day our ordering system had a malfunction during our busiest week, and the provider took almost a day to fix it because they didn't know our setup. After we hired two IT specialists, they got everything up and running within an hour the next time it happened. They also phased out our obsolete servers step by step without disrupting work.\nOf course, outsourcing can be cheaper for very small firms.\nBut for a growing company, I think an in-house team is worth the investment.",
+          "modelZh": "結構：立場（中型公司自建 IT 較好）→ 理由一（反應快，能立即排除問題）→ 理由二（了解公司業務）＋具體例子（委外時系統故障修了快一天；自建團隊後一小時內恢復，還逐步汰換舊伺服器）→ 讓步（小公司委外較便宜）→ 結論。用了今天的 troubleshoot、malfunction、up and running、phase out、obsolete。"
+        }
+      ],
+      "tips": "第一句用 is better off + V-ing 清楚選邊並限定對象（mid-sized company）。例子用「之前 vs. 之後」對比（almost a day → within an hour），數字讓說服力加倍。讓步一句帶過，再用 worth the investment 收尾。控制在 130–150 字，練習時計時。"
+    }
+  ]
+}
