@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-16",
+ "theme": "客戶服務與顧客關係",
+ "words": [
+  {
+   "word": "rectify",
+   "pos": "v.",
+   "ipa": "/ˈrektɪfaɪ/",
+   "zh": "糾正、矯正（錯誤或問題）",
+   "def": "to correct something that is wrong",
+   "examples": [
+    {
+     "en": "We apologize for the billing error and will rectify it within two business days.",
+     "zh": "對於帳單錯誤我們深表歉意，將在兩個工作天內更正。"
+    },
+    {
+     "en": "The technician was sent to rectify the fault in the cooling system.",
+     "zh": "技術人員被派去修正冷卻系統的故障。"
+    }
+   ],
+   "collocations": [
+    "rectify an error",
+    "rectify the situation",
+    "rectify a problem promptly"
+   ],
+   "family": "rectification (n.) 糾正、rectifiable (adj.) 可糾正的",
+   "synonyms": [
+    "correct",
+    "remedy",
+    "fix"
+   ],
+   "antonyms": [
+    "worsen",
+    "aggravate"
+   ],
+   "trap": "rectify 是及物動詞，直接接受詞（rectify the mistake），不要寫成 rectify with / rectify to。Part 5 常和 remedy、resolve 一起出現在選項中，三者都可接 problem，但 rectify 偏重「改正錯誤」。"
+  },
+  {
+   "word": "escalate",
+   "pos": "v.",
+   "ipa": "/ˈeskəleɪt/",
+   "zh": "（問題）升級處理、轉交上級；（情勢）惡化擴大",
+   "def": "to pass a problem to a higher level of authority; to become more serious or intense",
+   "examples": [
+    {
+     "en": "If the agent cannot resolve your complaint, it will be escalated to a customer care supervisor.",
+     "zh": "如果客服人員無法解決您的投訴，將轉交客服主管處理。"
+    },
+    {
+     "en": "The dispute escalated after the supplier refused to issue a refund.",
+     "zh": "供應商拒絕退款後，爭議進一步擴大。"
+    }
+   ],
+   "collocations": [
+    "escalate a complaint to a manager",
+    "escalate an issue",
+    "escalating costs 不斷攀升的成本"
+   ],
+   "family": "escalation (n.) 升級、擴大、escalating (adj.) 逐步上升的",
+   "synonyms": [
+    "refer",
+    "intensify",
+    "heighten"
+   ],
+   "antonyms": [
+    "de-escalate",
+    "defuse"
+   ],
+   "trap": "客服語境用 escalate A to B（轉交 B）；不及物用法 tensions escalated 表「惡化」。Part 7 同義替換常把 escalate the issue 改寫成 refer the matter to a supervisor。"
+  },
+  {
+   "word": "grievance",
+   "pos": "n.",
+   "ipa": "/ˈɡriːvəns/",
+   "zh": "不滿、申訴（的事由）",
+   "def": "a complaint about a situation that is believed to be unfair",
+   "examples": [
+    {
+     "en": "Customers can submit a formal grievance through our online portal.",
+     "zh": "顧客可以透過我們的線上平台提出正式申訴。"
+    },
+    {
+     "en": "The union filed a grievance over the new overtime policy.",
+     "zh": "工會針對新的加班政策提出申訴。"
+    }
+   ],
+   "collocations": [
+    "file / lodge a grievance",
+    "grievance procedure 申訴程序",
+    "air a grievance 表達不滿"
+   ],
+   "family": "grieve (v.) 悲傷、aggrieved (adj.) 受委屈的",
+   "synonyms": [
+    "complaint",
+    "objection",
+    "dissatisfaction"
+   ],
+   "antonyms": [
+    "compliment",
+    "praise"
+   ],
+   "trap": "可數名詞，要說 a grievance / grievances；動詞搭配用 file 或 lodge，不用 make a grievance。注意 aggrieved party（受害方）常出現在合約、客服信件。"
+  },
+  {
+   "word": "disgruntled",
+   "pos": "adj.",
+   "ipa": "/dɪsˈɡrʌntəld/",
+   "zh": "不滿的、心懷怨氣的",
+   "def": "annoyed and dissatisfied, especially because things have not happened as expected",
+   "examples": [
+    {
+     "en": "A disgruntled customer posted a long review about the delayed delivery.",
+     "zh": "一位不滿的顧客針對延遲送貨發表了一篇長評論。"
+    },
+    {
+     "en": "Our training shows agents how to calm disgruntled callers.",
+     "zh": "我們的培訓教客服人員如何安撫不滿的來電者。"
+    }
+   ],
+   "collocations": [
+    "disgruntled customer",
+    "disgruntled employee",
+    "become disgruntled with"
+   ],
+   "family": "gruntle（罕用）；常用同義名詞 dissatisfaction",
+   "synonyms": [
+    "dissatisfied",
+    "displeased",
+    "resentful"
+   ],
+   "antonyms": [
+    "satisfied",
+    "content",
+    "pleased"
+   ],
+   "trap": "只有 -ed 形容詞形式，沒有 disgruntling；後接介系詞用 with / about / at。Part 7 常以 an unhappy client 改寫 disgruntled client。"
+  },
+  {
+   "word": "defective",
+   "pos": "adj.",
+   "ipa": "/dɪˈfektɪv/",
+   "zh": "有瑕疵的、有缺陷的",
+   "def": "not made correctly or not working properly",
+   "examples": [
+    {
+     "en": "Defective items may be returned within 30 days for a full refund.",
+     "zh": "瑕疵品可於 30 天內退貨並全額退款。"
+    },
+    {
+     "en": "A defective valve was identified as the cause of the leak.",
+     "zh": "經查漏水原因是一個有缺陷的閥門。"
+    }
+   ],
+   "collocations": [
+    "defective merchandise",
+    "replace a defective unit",
+    "defective parts"
+   ],
+   "family": "defect (n.) 瑕疵、defect (v.) 叛逃、defectively (adv.)",
+   "synonyms": [
+    "faulty",
+    "flawed",
+    "malfunctioning"
+   ],
+   "antonyms": [
+    "flawless",
+    "intact"
+   ],
+   "trap": "defective（有瑕疵）≠ deficient（不足、缺乏）。Part 5 常把兩者放在一起：a defective product vs. deficient in vitamins。名詞 defect 重音在前 /ˈdiːfekt/，動詞「叛逃」重音在後。"
+  },
+  {
+   "word": "redress",
+   "pos": "n.",
+   "ipa": "/rɪˈdres/",
+   "zh": "賠償、補救；（v.）糾正、補償",
+   "def": "compensation or a remedy for a wrong or complaint; (v.) to correct an unfair situation",
+   "examples": [
+    {
+     "en": "Passengers whose flights were canceled may seek redress from the airline.",
+     "zh": "航班被取消的旅客可以向航空公司要求賠償。"
+    },
+    {
+     "en": "The company took immediate steps to redress the imbalance in its pricing.",
+     "zh": "公司立即採取措施修正定價上的不公平。"
+    }
+   ],
+   "collocations": [
+    "seek redress",
+    "obtain redress",
+    "redress the balance 恢復平衡"
+   ],
+   "family": "redress (v.)、redressal (n.，印度英語常見)",
+   "synonyms": [
+    "compensation",
+    "remedy",
+    "reparation"
+   ],
+   "antonyms": [
+    "injury",
+    "grievance"
+   ],
+   "trap": "名詞 redress 為不可數，不說 a redress；seek redress for something。別和 re-dress（重新穿衣）混淆。"
+  },
+  {
+   "word": "recourse",
+   "pos": "n.",
+   "ipa": "/ˈriːkɔːrs/",
+   "zh": "求助（的對象或途徑）、追索權",
+   "def": "a source of help in a difficult situation; the legal right to demand compensation",
+   "examples": [
+    {
+     "en": "If the vendor fails to deliver, customers have recourse to the consumer protection agency.",
+     "zh": "若廠商未交貨，顧客可以向消保機構求助。"
+    },
+    {
+     "en": "Without a written warranty, buyers may have little recourse.",
+     "zh": "沒有書面保固，買家可能幾乎無從追討。"
+    }
+   ],
+   "collocations": [
+    "have recourse to",
+    "without recourse to",
+    "legal recourse"
+   ],
+   "family": "同根：course (n.)；相關 resort (n./v.)",
+   "synonyms": [
+    "option",
+    "remedy",
+    "resort"
+   ],
+   "antonyms": [],
+   "trap": "固定搭配 have recourse to + 名詞（to 是介系詞）；不可說 have recourse of。與 resource（資源）拼字相近，Part 5 常拿來當干擾選項。"
+  },
+  {
+   "word": "clientele",
+   "pos": "n.",
+   "ipa": "/ˌklaɪənˈtel/",
+   "zh": "（集合）顧客群、客戶群",
+   "def": "all the customers or clients of a business, considered as a group",
+   "examples": [
+    {
+     "en": "The boutique hotel caters to an international clientele.",
+     "zh": "這家精品飯店服務的是國際客群。"
+    },
+    {
+     "en": "We are expanding our services to attract a younger clientele.",
+     "zh": "我們正在擴展服務以吸引較年輕的客群。"
+    }
+   ],
+   "collocations": [
+    "loyal clientele",
+    "affluent clientele",
+    "build a clientele"
+   ],
+   "family": "client (n.) 個別客戶",
+   "synonyms": [
+    "customer base",
+    "patrons",
+    "customers"
+   ],
+   "antonyms": [],
+   "trap": "集合名詞，通常不加 s；可接單數或複數動詞（The clientele is / are…），但不能說 a clientele of 50 people 來指個人數量。要說 50 clients。重音在最後音節 -tel。"
+  },
+  {
+   "word": "courteous",
+   "pos": "adj.",
+   "ipa": "/ˈkɝːtiəs/",
+   "zh": "有禮貌的、謙恭的",
+   "def": "polite and showing respect for others",
+   "examples": [
+    {
+     "en": "All representatives are expected to remain courteous, even with difficult callers.",
+     "zh": "所有客服人員即使面對難纏的來電者，也應保持禮貌。"
+    },
+    {
+     "en": "Thank you for your courteous and prompt reply.",
+     "zh": "感謝您有禮且迅速的回覆。"
+    }
+   ],
+   "collocations": [
+    "courteous staff",
+    "courteous service",
+    "remain courteous"
+   ],
+   "family": "courtesy (n.) 禮貌、courteously (adv.)、discourteous (adj.)",
+   "synonyms": [
+    "polite",
+    "respectful",
+    "gracious"
+   ],
+   "antonyms": [
+    "rude",
+    "discourteous",
+    "impolite"
+   ],
+   "trap": "名詞 courtesy 常見固定用法：courtesy call（禮貌性拜訪）、courtesy shuttle（免費接駁車）、(by) courtesy of（承蒙…提供）。Part 5 常考詞性：provide courteous service（形容詞修飾名詞）vs. respond courteously（副詞修飾動詞）。"
+  },
+  {
+   "word": "retention",
+   "pos": "n.",
+   "ipa": "/rɪˈtenʃən/",
+   "zh": "保留、留住（顧客、員工）；保存",
+   "def": "the act of keeping customers or employees; the continued possession or use of something",
+   "examples": [
+    {
+     "en": "Faster response times have significantly improved our customer retention rate.",
+     "zh": "更快的回應速度大幅提升了我們的顧客留存率。"
+    },
+    {
+     "en": "Records must be kept in accordance with the company's data retention policy.",
+     "zh": "紀錄必須依照公司的資料保存政策保留。"
+    }
+   ],
+   "collocations": [
+    "customer retention",
+    "retention rate",
+    "employee retention",
+    "data retention policy"
+   ],
+   "family": "retain (v.) 保留、retentive (adj.)",
+   "synonyms": [
+    "preservation",
+    "maintenance",
+    "keeping"
+   ],
+   "antonyms": [
+    "attrition",
+    "loss",
+    "churn"
+   ],
+   "trap": "retain 是及物動詞（retain customers），名詞 retention 後接 of（the retention of key staff）。Part 6 常與 attrition（人員流失）形成對比，要看上下文選對方向。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "look into",
+   "zh": "調查、研究（問題）",
+   "usage": "及物片語動詞，後接問題或事件；客服回覆最常見的承諾句型。可分開說 look into it。",
+   "examples": [
+    {
+     "en": "I'll look into why your order hasn't shipped and call you back this afternoon.",
+     "zh": "我會查一下您的訂單為何還沒出貨，今天下午回電給您。"
+    }
+   ],
+   "similar": [
+    "investigate",
+    "examine",
+    "check on"
+   ],
+   "trap": "look into 不可拆開成 look it into（受詞放後面：look into it）。與 look over（大致檢查）、look up（查詢資料）意思不同，Part 5 常一起出現。"
+  },
+  {
+   "phrase": "follow up on",
+   "zh": "追蹤、後續處理",
+   "usage": "follow up on + 事情；follow up with + 人。名詞 follow-up 有連字號。",
+   "examples": [
+    {
+     "en": "Our team will follow up on your request within 24 hours.",
+     "zh": "我們的團隊將在 24 小時內跟進您的請求。"
+    }
+   ],
+   "similar": [
+    "check on",
+    "pursue"
+   ],
+   "trap": "介系詞：follow up on the complaint（事）vs. follow up with the client（人）。名詞與形容詞要加連字號：a follow-up call。"
+  },
+  {
+   "phrase": "as a token of",
+   "zh": "作為…的表示（心意）",
+   "usage": "常接 appreciation / gratitude / apology，用於道歉信或感謝信附贈禮券、折扣。",
+   "examples": [
+    {
+     "en": "As a token of our apology, please accept this $20 voucher toward your next purchase.",
+     "zh": "為表達我們的歉意，請收下這張 20 美元的折價券，供您下次購物使用。"
+    }
+   ],
+   "similar": [
+    "as a gesture of",
+    "as a sign of"
+   ],
+   "trap": "固定用 as a token of，不是 for a token of；token 在這裡指「象徵」，不是「代幣」。Part 6 書信題常考這個開頭。"
+  },
+  {
+   "phrase": "go out of one's way to",
+   "zh": "特地、不辭辛勞地（做某事）",
+   "usage": "後接原形動詞，稱讚員工超出職責的服務；one's 要依主詞變化。",
+   "examples": [
+    {
+     "en": "The concierge went out of her way to find a replacement charger for me.",
+     "zh": "櫃檯人員特地幫我找了一個替代的充電器。"
+    }
+   ],
+   "similar": [
+    "go the extra mile",
+    "make a special effort to"
+   ],
+   "trap": "one's 必須和主詞一致（they went out of their way）；不要說 go out of the way，那是「讓開、走偏」的意思。"
+  },
+  {
+   "phrase": "be eligible for",
+   "zh": "有資格獲得",
+   "usage": "後接名詞；若接動詞用 be eligible to + 原形。退貨、保固、會員優惠條款常見。",
+   "examples": [
+    {
+     "en": "Items purchased during the sale are not eligible for a refund but may be exchanged.",
+     "zh": "特價期間購買的商品不能退款，但可以換貨。"
+    }
+   ],
+   "similar": [
+    "be entitled to",
+    "qualify for"
+   ],
+   "trap": "for + 名詞、to + 原形動詞（eligible to apply）。名詞 eligibility。反義 ineligible。不要和 legible（字跡清楚的）搞混。"
+  },
+  {
+   "phrase": "on hold",
+   "zh": "（電話）保留等候；（計畫）暫緩",
+   "usage": "put someone on hold（請對方等候）、be on hold（等待中）；put a project on hold（暫停計畫）。",
+   "examples": [
+    {
+     "en": "Sorry to keep you on hold. I've just confirmed that your replacement has been shipped.",
+     "zh": "抱歉讓您久等，我剛確認您的替換品已經寄出了。"
+    }
+   ],
+   "similar": [
+    "waiting",
+    "suspended",
+    "postponed"
+   ],
+   "trap": "Part 2、Part 3 常見：Could you hold, please? = 請稍候。計畫暫停用 put on hold，不是 put in hold。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "客服專線語音公告",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Thank you for calling Belvedere Home Appliances in Ridgemont. Our customer care center is open Monday through Saturday, from eight a.m. to nine p.m. To check the status of a repair, request a replacement part, or speak with a product specialist, please stay on the line. You may also visit our website at belvederehome.com, where you can chat with an agent at any time. Thank you for your patience; your call is important to us.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nThank you for calling BELVEDERE Home Appliances ↗ in RIDGEMONT. ↘ / Our customer CARE center is open / MONDAY through SATURDAY, / from EIGHT a.m. to NINE p.m. ↘ / To check the status of a REPAIR, ↗ / request a replacement PART, ↗ / or speak with a product SPECIALIST, ↘ / please stay on the LINE. ↘",
+     "modelZh": "斜線處停頓；大寫處加重音。三項列舉 repair ↗、part ↗、specialist ↘。網址 belvederehome.com 讀作 belvedere-home dot com，dot 要清楚。"
+    }
+   ],
+   "tips": "難字重音：Belvedere /ˈbelvədɪr/、appliances /əˈplaɪənsɪz/、specialist /ˈspeʃəlɪst/。時間 8 a.m. 讀 eight A-M。分號（;）處要比逗號停得稍長。語音公告的語氣要親切、穩定，不要讀太快。"
+  },
+  {
+   "kind": "picture",
+   "title": "賣場的退換貨櫃檯",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】一家 3C 賣場的「Returns & Exchanges」服務櫃檯。櫃檯後方一位戴耳麥、穿藍色制服的男店員正看著電腦螢幕打字。櫃檯前一位綁馬尾的女顧客把一個打開的紙箱放在檯面上，手指著裡面的咖啡機。她後面有兩、三位顧客排隊，其中一人在看手機。背景牆上掛著大型電視螢幕，貨架上擺滿家電。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken at the returns and exchanges counter of an electronics store. In the center, a woman with a ponytail has placed an open box on the counter and is pointing at a coffee maker inside, so it looks like she's returning a defective product. Behind the counter, a clerk in a blue uniform and a headset is typing on a computer. A few customers are waiting in line behind her, and one of them is checking his phone. In the background, there are large TV screens and shelves full of appliances.",
+     "modelZh": "結構：地點（看牌子判斷）→ 主角動作 → 推測（it looks like…）→ 店員 → 排隊人群 → 背景。"
+    }
+   ],
+   "tips": "先用招牌或明顯物品鎖定地點（returns counter）。描述人物用「外表＋動作」：a woman with a ponytail is pointing at…。推測句 it looks like / apparently 能展現思考，是高分加分項。結尾一句背景收尾，不要拖到時間結束還沒講完。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：客戶服務經驗",
+   "directions": "想像一家消費者研究公司正在做調查，你同意接受關於「客戶服務經驗」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "When was the last time you contacted a company's customer service, and how did you contact them?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The last time was about two weeks ago. My internet connection kept dropping, so I contacted my service provider through the live chat on their app.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "Do you prefer to contact customer service by phone or by online chat? Why?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I prefer online chat, mainly because I don't have to wait on hold. I can also keep a written record of what the agent promised, which is really useful.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "In your opinion, what is the most important quality for a customer service representative to have? Why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "I think the most important quality is patience. When customers call, they're often frustrated or even disgruntled, so a representative who listens calmly can make them feel respected. For example, last year an agent spent twenty minutes walking me through a router setup without rushing me, and that experience made me stay with the company. Patience turns a complaint into customer loyalty.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5、Q6 第一句直接回答（時間／偏好），第二句給一個理由或細節。Q7 用「主張 → 原因 → 個人例子 → 一句總結」。可以自然帶入今天的單字 disgruntled、on hold，展現詞彙廣度。"
+  },
+  {
+   "kind": "info",
+   "title": "客服人員培訓日議程",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Customer Experience Training Day\nLakeview Conference Center, Room B · Friday, April 17\nFee: $180 per participant (includes materials)\n\n8:30 – 9:00   Registration and breakfast\n9:00 – 10:15  Workshop: Handling Difficult Callers — Megan Ortiz\n10:30 – 11:30 Session: Using the New Ticketing System — Daniel Kwan\n11:30 – 12:30 Lunch (on your own)\n12:30 – 1:45  Workshop: Writing Effective Apology Emails — Megan Ortiz\n2:00 – 3:00   Panel: Improving Customer Retention\n\n* Daniel Kwan's session requires a laptop",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, I'm signed up for the training day. Where is it being held, and what time should I arrive?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Sure. It's being held at the Lakeview Conference Center, in Room B, on Friday, April 17th. Registration and breakfast start at 8:30 a.m., so I'd suggest arriving then.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I understand lunch is provided, so I don't need to make any plans for it. Is that correct?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, I'm afraid that's not correct. Lunch isn't provided. It's on your own from 11:30 to 12:30, but breakfast is included in the morning.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "I'm interested in the sessions led by Megan Ortiz. Can you give me the details?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Of course. Megan Ortiz is leading two workshops. The first is \"Handling Difficult Callers,\" from 9 to 10:15 a.m. The second, \"Writing Effective Apology Emails,\" runs from 12:30 to 1:45 p.m., right after the lunch break. Both are included in the $180 fee, which also covers all the materials.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q9 必有錯誤資訊：先否定（Actually, I'm afraid that's not correct），再給正確內容，最後補一個相關資訊（早餐有供應）更完整。Q10 依時間順序列出兩場，說清楚「名稱＋時間」，再主動補充費用或備註。"
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 客服 vs 真人客服",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some companies use AI chatbots to handle most customer inquiries, while others rely mainly on human representatives. Which approach do you think is better for a business, and why? Use specific reasons and examples to support your opinion.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, businesses should rely mainly on human representatives, although chatbots are useful for simple questions.\nFirst, people can handle complicated problems far better than AI. For example, last month I received a defective vacuum cleaner. The chatbot kept sending me the same FAQ link, which made me quite disgruntled. When my case was finally escalated to a real agent, she looked into the issue and rectified it in ten minutes.\nSecond, human agents build loyalty. A courteous person who goes out of their way to help creates an emotional connection, and that leads to better customer retention.\nThat said, chatbots can answer basic questions like store hours around the clock, so customers never have to wait on hold for simple information.\nSo, for these reasons, I believe a human-centered approach is the better choice.",
+     "modelZh": "結構：立場（含讓步）→ 理由一＋個人經驗（瑕疵品→升級處理→解決）→ 理由二（忠誠度）→ 讓步（That said…）→ 結論。融入 defective、disgruntled、escalated、looked into、rectified、courteous、go out of their way、retention。"
+    }
+   ],
+   "tips": "60 秒約 130–150 字。個人例子要有「問題 → 經過 → 結果」三段，才有說服力。把當天學的單字放進例子裡，最容易自然使用。結論句不要只重複題目，要點出立場的關鍵（human-centered approach）。"
+  }
+ ]
+}
