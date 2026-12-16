@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-17",
+ "theme": "製造與品質管理",
+ "words": [
+  {
+   "word": "calibrate",
+   "pos": "v.",
+   "ipa": "/ˈkælɪbreɪt/",
+   "zh": "校準、校正（儀器）",
+   "def": "to adjust a measuring instrument or machine so that it gives accurate results",
+   "examples": [
+    {
+     "en": "All torque wrenches must be calibrated every six months to meet ISO requirements.",
+     "zh": "所有扭力扳手每六個月必須校準一次，以符合 ISO 要求。"
+    },
+    {
+     "en": "The technician recalibrated the sensors after the production line was relocated.",
+     "zh": "產線搬遷後，技術人員重新校準了感測器。"
+    }
+   ],
+   "collocations": [
+    "calibrate equipment",
+    "be properly calibrated",
+    "calibrate against a standard"
+   ],
+   "family": "calibration (n.) 校準、recalibrate (v.) 重新校準、calibrated (adj.) 已校準的",
+   "synonyms": [
+    "adjust",
+    "fine-tune",
+    "standardize"
+   ],
+   "antonyms": [
+    "misalign"
+   ],
+   "trap": "Part 5 常考詞性：the calibration of the scales（名詞）vs. calibrate the scales（動詞）。看到冠詞 the 後面空格，選 calibration；被動語態 be calibrated 也很常見，注意不要選 calibrating。"
+  },
+  {
+   "word": "stringent",
+   "pos": "adj.",
+   "ipa": "/ˈstrɪndʒənt/",
+   "zh": "嚴格的、嚴厲的（規定、標準）",
+   "def": "(of rules or standards) very strict and precise",
+   "examples": [
+    {
+     "en": "Our suppliers must comply with stringent quality standards set by the automotive industry.",
+     "zh": "我們的供應商必須遵守汽車產業制定的嚴格品質標準。"
+    },
+    {
+     "en": "Stringent safety regulations have significantly reduced accidents on the factory floor.",
+     "zh": "嚴格的安全法規大幅減少了工廠現場的事故。"
+    }
+   ],
+   "collocations": [
+    "stringent standards",
+    "stringent requirements",
+    "stringent testing"
+   ],
+   "family": "stringently (adv.) 嚴格地、stringency (n.) 嚴格",
+   "synonyms": [
+    "strict",
+    "rigorous",
+    "exacting"
+   ],
+   "antonyms": [
+    "lenient",
+    "lax"
+   ],
+   "trap": "stringent 只修飾規定、標準、測試等「制度」，不形容人（人用 strict）。Part 5 選項常同時出現 stringent / rigorous / severe：severe 多指「嚴重的（損害、天氣）」，不能用在 standards。"
+  },
+  {
+   "word": "throughput",
+   "pos": "n.",
+   "ipa": "/ˈθruːpʊt/",
+   "zh": "產出量、處理量（單位時間內）",
+   "def": "the amount of material or work processed in a given period of time",
+   "examples": [
+    {
+     "en": "The new conveyor system increased the plant's throughput by 25 percent.",
+     "zh": "新的輸送系統使工廠產出量提高了 25%。"
+    },
+    {
+     "en": "We need to boost throughput without compromising quality.",
+     "zh": "我們必須在不影響品質的前提下提高產量。"
+    }
+   ],
+   "collocations": [
+    "increase throughput",
+    "daily throughput",
+    "throughput capacity"
+   ],
+   "family": "同義詞組：output (n.) 產量、production rate 生產速率",
+   "synonyms": [
+    "output",
+    "production rate",
+    "capacity"
+   ],
+   "antonyms": [
+    "bottleneck（瓶頸，反義概念）"
+   ],
+   "trap": "throughput 是不可數名詞，不加 s，也不說 a throughput。Part 7 常把 throughput 改寫成 output 或 production volume 出現在選項中，要能辨認同義改寫。"
+  },
+  {
+   "word": "fabricate",
+   "pos": "v.",
+   "ipa": "/ˈfæbrɪkeɪt/",
+   "zh": "製造、組裝（零件）；捏造",
+   "def": "to make or assemble something, especially from various parts; also, to invent false information",
+   "examples": [
+    {
+     "en": "The brackets are fabricated from recycled aluminum at our Ohio facility.",
+     "zh": "這些支架是在我們俄亥俄州的廠房以回收鋁製造的。"
+    },
+    {
+     "en": "The inspector discovered that the test results had been fabricated.",
+     "zh": "檢查員發現測試結果是捏造的。"
+    }
+   ],
+   "collocations": [
+    "fabricate parts",
+    "custom-fabricated",
+    "fabricate data"
+   ],
+   "family": "fabrication (n.) 製造；捏造、fabricator (n.) 製造商",
+   "synonyms": [
+    "manufacture",
+    "construct",
+    "assemble"
+   ],
+   "antonyms": [
+    "dismantle"
+   ],
+   "trap": "多義字：製造業脈絡是「製作」，但在報告、證詞脈絡是「捏造」。Part 7 同義字題（closest in meaning to）要看上下文：fabricated components = manufactured；fabricated figures = falsified。"
+  },
+  {
+   "word": "meticulous",
+   "pos": "adj.",
+   "ipa": "/məˈtɪkjələs/",
+   "zh": "一絲不苟的、極其細心的",
+   "def": "showing great attention to detail; very careful and precise",
+   "examples": [
+    {
+     "en": "Ms. Okafor is known for her meticulous inspection of every finished unit.",
+     "zh": "奧卡福女士以對每一件成品一絲不苟的檢驗聞名。"
+    },
+    {
+     "en": "Meticulous record-keeping helped the plant pass its audit with no findings.",
+     "zh": "一絲不苟的紀錄保存讓工廠零缺失通過稽核。"
+    }
+   ],
+   "collocations": [
+    "meticulous attention to detail",
+    "meticulous records",
+    "meticulously planned"
+   ],
+   "family": "meticulously (adv.) 一絲不苟地、meticulousness (n.) 細心",
+   "synonyms": [
+    "thorough",
+    "painstaking",
+    "scrupulous"
+   ],
+   "antonyms": [
+    "careless",
+    "sloppy"
+   ],
+   "trap": "Part 5 常考副詞位置：The report was meticulously prepared.（修飾過去分詞要用副詞）。和 meticulous 意思接近的 scrupulous 也常當干擾選項，兩者皆可，但 scrupulous 還帶有「正直、有操守」的意思。"
+  },
+  {
+   "word": "adherence",
+   "pos": "n.",
+   "ipa": "/ədˈhɪrəns/",
+   "zh": "遵守、堅持（規則、計畫）",
+   "def": "the act of following a rule, standard, or plan exactly",
+   "examples": [
+    {
+     "en": "Strict adherence to safety procedures is mandatory for all employees.",
+     "zh": "所有員工都必須嚴格遵守安全程序。"
+    },
+    {
+     "en": "The project's success was due to its adherence to the original timeline.",
+     "zh": "此專案的成功歸功於嚴守原定時程。"
+    }
+   ],
+   "collocations": [
+    "strict adherence to",
+    "adherence to guidelines",
+    "ensure adherence"
+   ],
+   "family": "adhere (v.) 遵守；黏附、adherent (n.) 支持者",
+   "synonyms": [
+    "compliance",
+    "observance",
+    "conformity"
+   ],
+   "antonyms": [
+    "violation",
+    "disregard"
+   ],
+   "trap": "介系詞固定用 to：adherence to the rules / adhere to the schedule。Part 5 常在 adhere ___ 後面考介系詞，別選 with 或 by（abide by 才用 by）。"
+  },
+  {
+   "word": "idle",
+   "pos": "adj.",
+   "ipa": "/ˈaɪdl/",
+   "zh": "閒置的、停擺的（機器、人員）",
+   "def": "(of machines or factories) not active or being used",
+   "examples": [
+    {
+     "en": "Two of the presses sat idle for a week while waiting for replacement parts.",
+     "zh": "有兩台沖壓機在等待替換零件期間閒置了一週。"
+    },
+    {
+     "en": "The strike left hundreds of workers idle.",
+     "zh": "罷工使數百名工人無事可做。"
+    }
+   ],
+   "collocations": [
+    "sit idle",
+    "idle capacity",
+    "idle time"
+   ],
+   "family": "idle (v.) 使停工；（引擎）空轉、idly (adv.) 閒散地",
+   "synonyms": [
+    "inactive",
+    "unused",
+    "dormant"
+   ],
+   "antonyms": [
+    "operational",
+    "busy"
+   ],
+   "trap": "注意 idle 與同音字 idol（偶像）的拼字。idle 也可當動詞：The plant was idled due to a parts shortage.（被動「被迫停工」）是 Part 7 新聞稿常見用法。"
+  },
+  {
+   "word": "retrofit",
+   "pos": "v.",
+   "ipa": "/ˈretroʊfɪt/",
+   "zh": "（為舊設備）加裝、改裝新零件",
+   "def": "to add a new component or feature to something that did not have it when it was originally built",
+   "examples": [
+    {
+     "en": "We plan to retrofit the older machines with energy-efficient motors.",
+     "zh": "我們計畫為舊機台加裝節能馬達。"
+    },
+    {
+     "en": "Retrofitting the warehouse with LED lighting cut electricity costs by a third.",
+     "zh": "將倉庫改裝為 LED 照明，電費減少了三分之一。"
+    }
+   ],
+   "collocations": [
+    "retrofit A with B",
+    "seismic retrofit",
+    "retrofit existing equipment"
+   ],
+   "family": "retrofit (n.) 改裝工程、retrofitted (adj.) 已改裝的",
+   "synonyms": [
+    "upgrade",
+    "modernize",
+    "refit"
+   ],
+   "antonyms": [
+    "replace (整台換新，相對概念)"
+   ],
+   "trap": "句型是 retrofit + 舊東西 + with + 新零件，和 equip A with B、provide A with B 同類。Part 5 若空格在 the machines ___ new sensors 前，答案選 with。"
+  },
+  {
+   "word": "deviation",
+   "pos": "n.",
+   "ipa": "/ˌdiːviˈeɪʃn/",
+   "zh": "偏差、偏離（標準或計畫）",
+   "def": "a difference from what is expected or acceptable",
+   "examples": [
+    {
+     "en": "Any deviation from the specifications must be reported to the quality manager immediately.",
+     "zh": "任何偏離規格的情況都必須立即回報品管經理。"
+    },
+    {
+     "en": "The audit found only minor deviations in the packaging process.",
+     "zh": "稽核只在包裝流程中發現輕微偏差。"
+    }
+   ],
+   "collocations": [
+    "deviation from",
+    "standard deviation",
+    "minor deviation"
+   ],
+   "family": "deviate (v.) 偏離、deviant (adj.) 異常的",
+   "synonyms": [
+    "departure",
+    "variation",
+    "discrepancy"
+   ],
+   "antonyms": [
+    "conformity",
+    "adherence"
+   ],
+   "trap": "固定接 from：deviation from the plan / deviate from the procedure。Part 6 常在段落中以 deviate / deviation / deviating 考詞性，前有冠詞 any 就選名詞 deviation。"
+  },
+  {
+   "word": "ergonomic",
+   "pos": "adj.",
+   "ipa": "/ˌɜːrɡəˈnɑːmɪk/",
+   "zh": "符合人體工學的",
+   "def": "designed to be comfortable and to reduce strain or injury for the user",
+   "examples": [
+    {
+     "en": "The assembly stations were redesigned with ergonomic tools to reduce wrist injuries.",
+     "zh": "組裝工作站以人體工學工具重新設計，以減少手腕受傷。"
+    },
+    {
+     "en": "Employees may request an ergonomic chair through the facilities office.",
+     "zh": "員工可透過總務處申請人體工學椅。"
+    }
+   ],
+   "collocations": [
+    "ergonomic design",
+    "ergonomic workstation",
+    "ergonomically designed"
+   ],
+   "family": "ergonomics (n.) 人體工學、ergonomically (adv.) 符合人體工學地",
+   "synonyms": [
+    "comfortable",
+    "user-friendly"
+   ],
+   "antonyms": [
+    "awkward",
+    "uncomfortable"
+   ],
+   "trap": "ergonomics 是學科名稱，雖以 s 結尾但當單數用（Ergonomics is…）。Part 5 若空格修飾 designed（過去分詞），要選副詞 ergonomically。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "in compliance with",
+   "zh": "符合、遵照（法規、標準）",
+   "usage": "正式用語，後接 regulations、standards、requirements；常見於公告、合約與稽核報告。",
+   "examples": [
+    {
+     "en": "All products are manufactured in compliance with EU safety directives.",
+     "zh": "所有產品皆依照歐盟安全指令製造。"
+    }
+   ],
+   "similar": [
+    "in accordance with",
+    "in line with",
+    "conforming to"
+   ],
+   "trap": "介系詞是 with，不是 to（comply with → in compliance with）。注意不要和已學過的 in accordance with 混淆：兩者都可用，但不能說 in compliance to。"
+  },
+  {
+   "phrase": "run at full capacity",
+   "zh": "全力運轉、滿載生產",
+   "usage": "形容工廠、機器、設施處於最大產能；反義是 run below capacity。",
+   "examples": [
+    {
+     "en": "To meet holiday demand, the plant has been running at full capacity since October.",
+     "zh": "為了應付假期需求，工廠從十月起就一直滿載生產。"
+    }
+   ],
+   "similar": [
+    "operate at maximum output",
+    "be maxed out"
+   ],
+   "trap": "capacity 前用 at，不用 in 或 on。Part 7 常以 The factory cannot take on additional orders 間接表達同一意思，要能推論。"
+  },
+  {
+   "phrase": "come to a standstill",
+   "zh": "陷入停頓、完全停擺",
+   "usage": "主詞多為生產、交通、談判等；強調「完全停止」。可用 bring … to a standstill（使停擺）。",
+   "examples": [
+    {
+     "en": "Production came to a standstill when the main generator failed.",
+     "zh": "主發電機故障時，生產完全停擺。"
+    }
+   ],
+   "similar": [
+    "grind to a halt",
+    "stop completely"
+   ],
+   "trap": "standstill 是名詞，必須有冠詞 a：come to a standstill，不能寫 come to standstill。Part 6 常要求選出 halt / standstill 搭配 come to a ___。"
+  },
+  {
+   "phrase": "cut corners",
+   "zh": "偷工減料、走捷徑",
+   "usage": "貶義，指為省錢或省時而忽略品質或規定；常用否定 never cut corners。",
+   "examples": [
+    {
+     "en": "We never cut corners on safety, even when deadlines are tight.",
+     "zh": "即使期限很趕，我們也絕不在安全上偷工減料。"
+    }
+   ],
+   "similar": [
+    "skimp on",
+    "take shortcuts"
+   ],
+   "trap": "corners 固定用複數，不說 cut a corner。後面要接領域時用 on：cut corners on quality。口說題用來表達「重視品質」非常自然。"
+  },
+  {
+   "phrase": "gear up for",
+   "zh": "為……做好準備、整裝待發",
+   "usage": "後接即將到來的事件（launch、peak season、inspection）；常用進行式 be gearing up for。",
+   "examples": [
+    {
+     "en": "The factory is gearing up for the launch of its new electric scooter line.",
+     "zh": "工廠正為新電動機車產品線的上市做準備。"
+    }
+   ],
+   "similar": [
+    "prepare for",
+    "get ready for",
+    "gear up to + V"
+   ],
+   "trap": "for 接名詞，to 接原形動詞：gear up for the launch / gear up to launch。Part 5 常把 for 與 to 並列考你看後面的詞性。"
+  },
+  {
+   "phrase": "be up to standard",
+   "zh": "達到標準、合格",
+   "usage": "描述產品、工作品質是否符合要求；否定 not up to standard 很常見。",
+   "examples": [
+    {
+     "en": "Units that are not up to standard are sent back to the line for rework.",
+     "zh": "不合格的產品會被送回產線重工。"
+    }
+   ],
+   "similar": [
+    "meet the standard",
+    "be up to par",
+    "pass inspection"
+   ],
+   "trap": "注意和 up to date（最新的）、up to code（符合建築法規，已學過）區分。standard 此處不加 s；若用 meet，則說 meet (the) standards。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "工廠參觀行前廣播",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Welcome to the Hollingsworth Precision Components plant in Fairhaven. Before we begin today's tour, please put on the safety glasses, ear protection, and visitor badges provided at the entrance. Our guide, Mr. Takahashi, will lead you through the assembly floor, the calibration laboratory, and the packaging area. For your safety, please stay inside the marked walkways and do not touch any machinery. We hope you enjoy your visit.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nWelcome to the HOLLINGSWORTH Precision Components plant ↗ in FAIRHAVEN. ↘ / Before we begin today's TOUR, / please put on the safety GLASSES, ↗ / ear PROTECTION, ↗ / and visitor BADGES ↘ / provided at the ENTRANCE. ↘ / Our guide, / Mr. TAKAHASHI, / will lead you through the assembly FLOOR, ↗ / the calibration LABORATORY, ↗ / and the packaging AREA. ↘",
+     "modelZh": "斜線處停頓；大寫處加重音。兩組三項列舉都是「前兩項上揚 ↗、最後一項下降 ↘」，and 前稍停。同位語 Our guide, Mr. Takahashi, 前後都要短暫停頓。"
+    }
+   ],
+   "tips": "難字重音：Hollingsworth /ˈhɑːlɪŋzwɝːθ/、Fairhaven /ˈferheɪvən/、Takahashi /ˌtɑːkəˈhɑːʃi/、laboratory 美式 /ˈlæbrətɔːri/（重音在第一音節）、machinery /məˈʃiːnəri/。遇到人名地名不要停下來猶豫，照拼音穩定唸過去，評分重點是整體流暢與語調。"
+  },
+  {
+   "kind": "picture",
+   "title": "產線上的品質檢驗",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】明亮的工廠廠房內，一條輸送帶上排列著銀色金屬零件。前景一位戴白色安全帽、護目鏡和藍色手套的女性檢驗員，正用游標卡尺測量手中的零件，旁邊的平板電腦顯示著數據表格。她右側一位穿橘色反光背心的男同事一手拿著寫字板，正在勾選表格。背景有幾台大型自動化機械手臂，地上畫著黃色的走道標線，遠處牆上掛著「Safety First」的標語。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken inside a factory, probably on a production line. In the foreground, a woman wearing a white hard hat, safety goggles, and blue gloves is measuring a metal part with a caliper, so she seems to be doing a quality inspection. Next to her, a man in an orange safety vest is holding a clipboard and checking off a form. Silver parts are lined up on the conveyor belt, and in the background, there are several robotic arms and a Safety First sign on the wall.",
+     "modelZh": "結構：地點（工廠產線）→ 前景主角（外表＋動作＋推測）→ 旁邊同事 → 輸送帶物品 → 背景（機械手臂、標語）。"
+    }
+   ],
+   "tips": "不知道 caliper 怎麼說時，可用 a measuring tool 代替，不要卡住。描述穿著用 wearing / in：a man in an orange vest。用 seems to be / probably 做合理推測。30 秒很短，前景兩人講清楚、背景一句帶過即可。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：家電產品品質",
+   "directions": "想像一家家電製造商正在做市場調查，你同意接受關於「產品品質與耐用度」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "When was the last time you bought a home appliance, and where did you buy it?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The last time was about three months ago. I bought a new air purifier at an electronics store near my office, because my old one stopped working.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "When you buy an appliance, do you check where it was manufactured? Why or why not?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Yes, I usually do. Some countries have very stringent quality standards, so the place of manufacture gives me a rough idea of how durable the product will be.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "Which is more important to you when buying an electronic product: a low price or a long warranty? Why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "For me, a long warranty is more important. A cheap product might save money at first, but if it breaks after a year, I have to pay for repairs or buy a new one. A long warranty also shows that the manufacturer is confident its products are up to standard. For example, I paid a little more for a washing machine with a five-year warranty, and when the motor failed, it was replaced for free.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5、Q6 一句直接回答＋一句理由或細節即可。Q7 用「立場 → 理由 → 個人例子 → 結果」，例子要具體（產品、年數、結果）。順手用今天的 stringent、up to standard，展現詞彙廣度。"
+  },
+  {
+   "kind": "info",
+   "title": "客戶參訪工廠行程表",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Visit Itinerary: Delegation from Arcadia Motors\nNorland Industries, Plant 2 · Tuesday, March 10\n\n9:00 – 9:30   Welcome and safety briefing — Laura Bennett, Plant Manager\n9:30 – 10:45  Tour: Assembly Line A (automated welding)\n11:00 – 12:00 Quality Control Lab demonstration — Raj Patel\n12:00 – 1:15  Lunch at Riverside Grill (hosted by Norland)\n1:30 – 2:30   Meeting: Supply contract and pricing — Laura Bennett\n2:30 – 3:00   Q&A and departure\n\nSample kit: $250 per set (fee waived for contracts signed by March 31)\n* Closed-toe shoes are required on the production floor",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, this is Ken from Arcadia Motors. What day is our visit, and what's the first thing on the schedule?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Your visit is on Tuesday, March 10th. It starts at 9 a.m. with a welcome and safety briefing led by Laura Bennett, our plant manager.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard that the quality control demonstration is in the afternoon, after lunch. Is that right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not quite right. The Quality Control Lab demonstration is in the morning, from 11 to 12, and it will be led by Raj Patel. Lunch comes right after it.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "Could you tell me everything that's planned for after lunch?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. After lunch at Riverside Grill, which Norland is hosting, there's a meeting on the supply contract and pricing with Laura Bennett from 1:30 to 2:30. Then, from 2:30 to 3:00, there will be a Q&A session before your departure. Also, if you're interested in sample kits, they're $250 per set, but the fee is waived for contracts signed by March 31st.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q9 必有錯誤：先禮貌否定（Actually, that's not quite right），再給正確時間＋負責人。Q10 依時間順序報告，每項說「活動＋時間＋人」；最後主動補充星號或費用資訊（waived）能展現完整度。"
+  },
+  {
+   "kind": "opinion",
+   "title": "自動化產線 vs 熟練技術工人",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some manufacturers invest heavily in fully automated production lines, while others continue to rely on skilled human workers. Which approach do you think is better for a company in the long run, and why? Use specific reasons and examples to support your opinion.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, automation is better in the long run, as long as companies keep some skilled workers to supervise it.\nFirst, automated lines dramatically increase throughput. For example, my cousin works at an electronics plant that installed robotic assembly arms last year. Now the plant can run at full capacity around the clock, and production no longer comes to a standstill when someone calls in sick.\nSecond, machines are extremely consistent. Once they're properly calibrated, every unit is up to standard, and there's no temptation to cut corners when deadlines are tight.\nThat said, people are still essential. Meticulous technicians are needed to maintain the equipment and catch deviations that sensors might miss.\nSo, for these reasons, I believe a company that combines automation with a small team of skilled workers will be the most competitive.",
+     "modelZh": "結構：立場（含條件）→ 理由一（產量）＋親友實例 → 理由二（品質穩定）→ 讓步（That said…）→ 結論。融入 throughput、run at full capacity、come to a standstill、calibrated、up to standard、cut corners、meticulous、deviations。"
+    }
+   ],
+   "tips": "60 秒約 130–150 字。立場句加上條件（as long as…）能顯示思考層次，但後面理由要一致支持立場。例子可用親友經驗，重點是具體（產業、設備、結果）。讓步段一句帶過即可，最後回到立場收尾。"
+  }
+ ]
+}
