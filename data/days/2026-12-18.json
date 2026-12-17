@@ -1,0 +1,552 @@
+{
+ "date": "2026-12-18",
+ "theme": "醫療與保險",
+ "words": [
+  {
+   "word": "deductible",
+   "pos": "n.",
+   "ipa": "/dɪˈdʌktəbəl/",
+   "zh": "（保險）自付額、免賠額",
+   "def": "the amount of money a policyholder must pay before an insurance company begins to pay a claim",
+   "examples": [
+    {
+     "en": "Under the new plan, employees have an annual deductible of $500 before coverage begins.",
+     "zh": "在新方案下，員工每年須先自付 500 美元，保險才開始給付。"
+    },
+    {
+     "en": "Choosing a higher deductible will lower your monthly premium.",
+     "zh": "選擇較高的自付額可以降低每月保費。"
+    }
+   ],
+   "collocations": [
+    "annual deductible",
+    "meet the deductible",
+    "high-deductible plan"
+   ],
+   "family": "deduct (v.) 扣除、deduction (n.) 扣除額、deductible (adj.) 可扣除的（tax-deductible 可抵稅的）",
+   "synonyms": [
+    "excess (英式)",
+    "out-of-pocket threshold"
+   ],
+   "antonyms": [
+    "full coverage"
+   ],
+   "trap": "同一個字可當名詞與形容詞：the deductible（自付額，名詞）vs. tax-deductible expenses（可抵稅的，形容詞）。Part 7 常問「保險何時開始給付」，答案就藏在 after the deductible is met 這類句子裡；meet the deductible 的 meet 是「達到」，不是「見面」。"
+  },
+  {
+   "word": "beneficiary",
+   "pos": "n.",
+   "ipa": "/ˌbenɪˈfɪʃieri/",
+   "zh": "受益人",
+   "def": "a person or organization that receives money or benefits from an insurance policy, will, or trust",
+   "examples": [
+    {
+     "en": "Please name a beneficiary when you enroll in the company's life insurance program.",
+     "zh": "加入公司壽險方案時，請指定一位受益人。"
+    },
+    {
+     "en": "Policyholders may change their beneficiary at any time through the online portal.",
+     "zh": "保戶可隨時透過線上平台變更受益人。"
+    }
+   ],
+   "collocations": [
+    "designate a beneficiary",
+    "primary beneficiary",
+    "the sole beneficiary"
+   ],
+   "family": "benefit (n./v.) 利益；受益、beneficial (adj.) 有益的、benefactor (n.) 捐助者",
+   "synonyms": [
+    "recipient",
+    "heir",
+    "payee"
+   ],
+   "antonyms": [
+    "benefactor",
+    "donor"
+   ],
+   "trap": "Part 5 字形陷阱：beneficiary（受益人，人）、beneficial（有益的，形容詞）、benefactor（捐助者，給錢的人）。空格前有 the 且指「領錢的人」選 beneficiary；修飾名詞選 beneficial。benefactor 與 beneficiary 方向相反，最常被誤選。"
+  },
+  {
+   "word": "premium",
+   "pos": "n.",
+   "ipa": "/ˈpriːmiəm/",
+   "zh": "保險費；溢價、額外費用",
+   "def": "the amount paid, usually monthly or yearly, for an insurance policy; also an extra amount above the normal price",
+   "examples": [
+    {
+     "en": "Health insurance premiums are expected to rise by 6 percent next year.",
+     "zh": "健康保險費預計明年將上漲 6%。"
+    },
+    {
+     "en": "Customers are willing to pay a premium for same-day delivery.",
+     "zh": "顧客願意為當日到貨多付一筆溢價。"
+    }
+   ],
+   "collocations": [
+    "monthly premium",
+    "pay a premium for",
+    "at a premium（供不應求、很難得到）"
+   ],
+   "family": "premium (adj.) 高級的、優質的（premium service 頂級服務）",
+   "synonyms": [
+    "installment",
+    "surcharge",
+    "fee"
+   ],
+   "antonyms": [
+    "discount",
+    "rebate"
+   ],
+   "trap": "多義字：保險語境＝保費；商品語境＝溢價或高級（premium brand）。片語 at a premium 意思是「稀少、供不應求」，例如 Office space downtown is at a premium. Part 7 同義詞題常考這個意思，不要選 expensive insurance 之類的選項。"
+  },
+  {
+   "word": "pre-existing",
+   "pos": "adj.",
+   "ipa": "/ˌpriːɪɡˈzɪstɪŋ/",
+   "zh": "先前已存在的（既往症）",
+   "def": "existing before a particular time or event, especially a medical condition present before insurance coverage begins",
+   "examples": [
+    {
+     "en": "The policy does not cover treatment for pre-existing conditions during the first twelve months.",
+     "zh": "此保單在前十二個月不給付既往症的治療。"
+    },
+    {
+     "en": "The renovation must comply with the building's pre-existing fire safety layout.",
+     "zh": "整修工程必須配合大樓原有的防火配置。"
+    }
+   ],
+   "collocations": [
+    "pre-existing condition",
+    "pre-existing agreement",
+    "pre-existing damage"
+   ],
+   "family": "exist (v.) 存在、existence (n.) 存在、existing (adj.) 現有的",
+   "synonyms": [
+    "prior",
+    "previous",
+    "existing"
+   ],
+   "antonyms": [
+    "subsequent",
+    "new"
+   ],
+   "trap": "Part 7 保單題常考「哪些情況不給付（exclusions）」，pre-existing conditions 幾乎是必考答案。注意 existing（現有的）與 pre-existing（在某時間點之前就已存在）時間點不同，題目問 before the policy started 時選 pre-existing。"
+  },
+  {
+   "word": "ailment",
+   "pos": "n.",
+   "ipa": "/ˈeɪlmənt/",
+   "zh": "（輕微的）疾病、病痛",
+   "def": "an illness, especially one that is not very serious",
+   "examples": [
+    {
+     "en": "The on-site clinic treats minor ailments such as colds, headaches, and allergies.",
+     "zh": "公司內的診所處理感冒、頭痛和過敏等小毛病。"
+    },
+    {
+     "en": "Employees with chronic ailments can schedule monthly check-ups free of charge.",
+     "zh": "有慢性病的員工可免費預約每月健康檢查。"
+    }
+   ],
+   "collocations": [
+    "minor ailment",
+    "chronic ailment",
+    "common ailments"
+   ],
+   "family": "ail (v.) 使不適、ailing (adj.) 生病的；（經濟、公司）陷入困境的",
+   "synonyms": [
+    "illness",
+    "disorder",
+    "malady"
+   ],
+   "antonyms": [
+    "wellness",
+    "good health"
+   ],
+   "trap": "ailing 常用來形容公司或產業：an ailing retailer（經營困難的零售商）。Part 7 同義詞題問 ailing 時應選 struggling，而不是 sick。ailment 本身是可數名詞，minor ailments 要用複數。"
+  },
+  {
+   "word": "underwrite",
+   "pos": "v.",
+   "ipa": "/ˌʌndərˈraɪt/",
+   "zh": "承保；（出資）擔保、贊助",
+   "def": "to accept financial responsibility for an insurance risk, a loan, or a project; to agree to pay for",
+   "examples": [
+    {
+     "en": "The insurer refused to underwrite the warehouse because it was located in a flood zone.",
+     "zh": "因倉庫位於淹水區，保險公司拒絕承保。"
+    },
+    {
+     "en": "The conference is partly underwritten by a grant from the Harmon Foundation.",
+     "zh": "這場研討會部分由哈蒙基金會的補助資助。"
+    }
+   ],
+   "collocations": [
+    "underwrite a policy",
+    "underwrite the cost of",
+    "underwriting standards"
+   ],
+   "family": "underwriter (n.) 核保人、承銷商、underwriting (n.) 核保；承銷",
+   "synonyms": [
+    "insure",
+    "sponsor",
+    "guarantee",
+    "finance"
+   ],
+   "antonyms": [
+    "decline coverage"
+   ],
+   "trap": "不規則動詞：underwrite - underwrote - underwritten。Part 5 被動語態常考 is underwritten by（由…贊助），不要寫成 underwrited。活動公告中 underwritten by 意思是「由…出資贊助」，與「寫在下面」無關。"
+  },
+  {
+   "word": "lapse",
+   "pos": "v.",
+   "ipa": "/læps/",
+   "zh": "（保單、合約）失效、過期；（n.）疏失、中斷",
+   "def": "to end or stop being valid, usually because a payment was not made or a period of time has passed",
+   "examples": [
+    {
+     "en": "Your policy will lapse if the premium is not paid within 30 days of the due date.",
+     "zh": "若保費未在到期日後 30 天內繳交，保單將會失效。"
+    },
+    {
+     "en": "A brief lapse in concentration led to an error in the invoice.",
+     "zh": "一時的疏忽導致發票出錯。"
+    }
+   ],
+   "collocations": [
+    "allow a policy to lapse",
+    "a lapse in coverage",
+    "a lapse of judgment"
+   ],
+   "family": "lapsed (adj.) 已失效的（a lapsed membership 過期的會員資格）",
+   "synonyms": [
+    "expire",
+    "terminate",
+    "run out"
+   ],
+   "antonyms": [
+    "renew",
+    "reinstate"
+   ],
+   "trap": "lapse 是不及物動詞，不能用被動：正確是 The policy lapsed，不是 was lapsed。同義詞題常以 expire 配對。名詞 a lapse in coverage 指「保障中斷的空窗期」，Part 7 常問換工作時要避免什麼，答案就是它。"
+  },
+  {
+   "word": "outpatient",
+   "pos": "adj.",
+   "ipa": "/ˈaʊtpeɪʃənt/",
+   "zh": "門診的（不需住院的）",
+   "def": "relating to medical treatment given at a hospital or clinic without staying overnight",
+   "examples": [
+    {
+     "en": "Most outpatient procedures are covered at 80 percent after the deductible.",
+     "zh": "大部分門診手術在扣除自付額後給付 80%。"
+    },
+    {
+     "en": "The new outpatient wing on Maple Avenue will open in March.",
+     "zh": "位於楓樹大道的新門診大樓將於三月啟用。"
+    }
+   ],
+   "collocations": [
+    "outpatient clinic",
+    "outpatient surgery",
+    "outpatient care"
+   ],
+   "family": "outpatient (n.) 門診病人、inpatient (adj./n.) 住院的；住院病人",
+   "synonyms": [
+    "ambulatory",
+    "walk-in"
+   ],
+   "antonyms": [
+    "inpatient"
+   ],
+   "trap": "Part 3/4 聽力常出現 outpatient vs. inpatient 的對比，聽到 out- 表示「當天回家」。保單題常問住院與門診的給付比例不同，看清楚表格是哪一欄。"
+  },
+  {
+   "word": "preventive",
+   "pos": "adj.",
+   "ipa": "/prɪˈventɪv/",
+   "zh": "預防性的",
+   "def": "intended to stop something bad, such as illness or damage, from happening",
+   "examples": [
+    {
+     "en": "Annual physical exams and flu shots are classified as preventive care and cost nothing.",
+     "zh": "年度體檢與流感疫苗屬於預防性醫療，不收費。"
+    },
+    {
+     "en": "Regular preventive maintenance reduces the risk of costly breakdowns.",
+     "zh": "定期的預防性保養能降低昂貴故障的風險。"
+    }
+   ],
+   "collocations": [
+    "preventive care",
+    "preventive measures",
+    "preventive maintenance"
+   ],
+   "family": "prevent (v.) 預防、prevention (n.) 預防、preventable (adj.) 可預防的",
+   "synonyms": [
+    "precautionary",
+    "protective",
+    "prophylactic"
+   ],
+   "antonyms": [
+    "remedial",
+    "corrective"
+   ],
+   "trap": "preventive 與 preventative 意思相同，TOEIC 多用 preventive。Part 5 詞性題：take preventive measures（形容詞修飾名詞）vs. focus on prevention（介系詞後接名詞）。prevent A from V-ing 的 from 也常考。"
+  },
+  {
+   "word": "supplementary",
+   "pos": "adj.",
+   "ipa": "/ˌsʌpləˈmentəri/",
+   "zh": "補充的、附加的",
+   "def": "added to something else in order to improve it or make it complete",
+   "examples": [
+    {
+     "en": "Employees may purchase supplementary dental and vision coverage at a group rate.",
+     "zh": "員工可以團體費率加購牙科與眼科的附加保險。"
+    },
+    {
+     "en": "Supplementary materials will be distributed after the presentation.",
+     "zh": "補充資料將在簡報結束後發放。"
+    }
+   ],
+   "collocations": [
+    "supplementary coverage",
+    "supplementary materials",
+    "supplementary income"
+   ],
+   "family": "supplement (n./v.) 補充；增補、supplemental (adj.) 補充的",
+   "synonyms": [
+    "additional",
+    "extra",
+    "complementary"
+   ],
+   "antonyms": [
+    "primary",
+    "core"
+   ],
+   "trap": "不要和 complimentary（免費贈送的）、complementary（互補的）混淆。supplement 當動詞後面直接接受詞或用 supplement A with B：supplement your income with freelance work。Part 6 看到 additional 的換句話說時常選 supplementary。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "file a claim",
+   "zh": "提出（保險）理賠申請、索賠",
+   "usage": "保險、退貨、損害賠償的標準用語；file a claim with + 公司，file a claim for + 項目。",
+   "examples": [
+    {
+     "en": "To file a claim, submit the itemized receipt within 90 days of treatment.",
+     "zh": "申請理賠時，請在治療後 90 天內提交明細收據。"
+    }
+   ],
+   "similar": [
+    "submit a claim",
+    "make a claim",
+    "put in a claim"
+   ],
+   "trap": "搭配動詞是 file / submit / make，不說 do a claim。file a complaint（投訴）與 file a claim（理賠申請）在 Part 7 選項中常同時出現，要看文意是「要錢」還是「抱怨」。"
+  },
+  {
+   "phrase": "out of pocket",
+   "zh": "自掏腰包（的）",
+   "usage": "副詞或形容詞（加連字號 out-of-pocket expenses）；指保險或公司未支付、須自己負擔的費用。",
+   "examples": [
+    {
+     "en": "Any costs above the annual limit must be paid out of pocket.",
+     "zh": "超過年度上限的費用必須自行負擔。"
+    }
+   ],
+   "similar": [
+    "at one's own expense",
+    "self-funded"
+   ],
+   "trap": "放在名詞前要加連字號：out-of-pocket maximum（自付額上限）。注意與已學的 reimburse 連用：out-of-pocket expenses will be reimbursed（先自付、之後報銷）。"
+  },
+  {
+   "phrase": "opt out of",
+   "zh": "選擇退出、不參加",
+   "usage": "後接名詞或 V-ing；常見於福利方案、電子報、問卷等可自由選擇是否參加的情況。",
+   "examples": [
+    {
+     "en": "Employees who already have coverage through a spouse may opt out of the company plan.",
+     "zh": "已透過配偶投保的員工可選擇不參加公司的方案。"
+    }
+   ],
+   "similar": [
+    "withdraw from",
+    "decline to participate in"
+   ],
+   "trap": "反義是 opt in / opt into（選擇加入）。介系詞是 of，不能省略或寫成 opt out from。Part 7 常問「員工若不想參加該怎麼做」，答案就是 opt out 的程序。"
+  },
+  {
+   "phrase": "keep on file",
+   "zh": "存檔、留存紀錄",
+   "usage": "keep + 物 + on file；正式通知、求職回覆、病歷資料常用。被動 be kept on file。",
+   "examples": [
+    {
+     "en": "Your vaccination records will be kept on file at the HR office.",
+     "zh": "你的疫苗接種紀錄會留存在人資辦公室。"
+    }
+   ],
+   "similar": [
+    "keep a record of",
+    "retain",
+    "archive"
+   ],
+   "trap": "求職信回覆常見 We will keep your résumé on file for future openings，意思是「暫不錄用，但會保留」。Part 7 推論題常問這句代表什麼：應選「目前沒有職缺給你」。"
+  },
+  {
+   "phrase": "at one's own expense",
+   "zh": "自費；（引申）以…為代價",
+   "usage": "表示費用由某人自行負擔；at the expense of 則多指「犧牲…」。",
+   "examples": [
+    {
+     "en": "Staff who wish to upgrade to a private room may do so at their own expense.",
+     "zh": "想升等為單人病房的員工可自費升等。"
+    }
+   ],
+   "similar": [
+    "out of pocket",
+    "at one's own cost"
+   ],
+   "trap": "注意區分 at the company's expense（公司出錢）與 at the expense of quality（犧牲品質）。Part 5 介系詞固定是 at，不是 on 或 by。"
+  },
+  {
+   "phrase": "take effect",
+   "zh": "生效；開始起作用",
+   "usage": "主詞是政策、法規、費率、變更；後常接日期：take effect on January 1。",
+   "examples": [
+    {
+     "en": "The revised premium rates will take effect on the first day of next quarter.",
+     "zh": "修訂後的保費費率將於下一季第一天起生效。"
+    }
+   ],
+   "similar": [
+    "come into effect",
+    "go into effect",
+    "become effective"
+   ],
+   "trap": "take effect 是不及物片語，不能用被動，也不加受詞。別與 affect（動詞，影響）混淆：the change will affect employees（影響員工）vs. the change will take effect（生效）。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "保險公司語音留言",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Thank you for calling Greenbriar Mutual Insurance. Our offices in Shrewsbury and Worcester are closed for the holiday weekend. To file a claim, check the status of a reimbursement, or update your beneficiary information, please visit our secure online portal. If you are experiencing a medical emergency, hang up and call your local emergency number. A member of our customer care team, led by Ms. Siobhan Delacroix, will return your call on Tuesday morning.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nThank you for calling GREENBRIAR Mutual INSURANCE. ↘ / Our offices in SHREWSBURY ↗ and WORCESTER ↘ / are closed for the holiday WEEKEND. ↘ / To file a CLAIM, ↗ / check the status of a REIMBURSEMENT, ↗ / or update your BENEFICIARY information, ↘ / please visit our secure online PORTAL. ↘",
+     "modelZh": "斜線處停頓，大寫處加重音。三項列舉「前兩項上揚 ↗，最後一項下降 ↘」，or 前稍停。Shrewsbury and Worcester 是兩項並列：第一個上揚、第二個下降。最後一句 led by Ms. Siobhan Delacroix 前後短暫停頓。"
+    }
+   ],
+   "tips": "難字發音：Worcester /ˈwʊstər/（只有兩個音節，千萬不要唸成 War-ces-ter）、Shrewsbury /ˈʃruːzbəri/、Siobhan /ʃɪˈvɔːn/、Delacroix /ˌdeləˈkrwɑː/、reimbursement /ˌriːɪmˈbɝːsmənt/、beneficiary /ˌbenɪˈfɪʃieri/。專有名詞就算不確定也要自信、穩定地唸過去，評分重在流暢度、重音與語調。"
+  },
+  {
+   "kind": "picture",
+   "title": "診所掛號櫃檯",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】明亮的診所候診區。前景是白色的掛號櫃檯，一位穿淺藍色制服、戴耳機麥克風的櫃檯人員正面帶微笑，把一張保險卡遞還給櫃檯前一位穿灰色大衣的年長男性；男性一手拄著拐杖，一手拿著一份表格。櫃檯上有一台電腦螢幕和一瓶乾洗手。背景有一排藍色椅子，三、四位病患坐著候診：一位媽媽抱著小孩，一位年輕人低頭看手機。牆上掛著電視和寫著「Outpatient Clinic」的指示牌，旁邊有一盆大型綠色盆栽。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture shows the reception area of a medical clinic. In the foreground, a receptionist in a light blue uniform is wearing a headset and smiling as she hands an insurance card back to an elderly man. He's wearing a gray coat, leaning on a cane, and holding a form. On the counter, there's a computer monitor and a bottle of hand sanitizer. In the background, several patients are sitting in a row of blue chairs, waiting to be called, and there's a sign that says Outpatient Clinic on the wall.",
+     "modelZh": "結構：地點（診所掛號處）→ 前景兩人互動（穿著＋動作）→ 櫃檯物品 → 背景（候診病患、指示牌）。用 as she hands... 把兩人的動作串在一起。"
+    }
+   ],
+   "tips": "描述人物用「穿著＋正在做什麼」：a receptionist in a light blue uniform is handing...。不確定物品名稱時用通用詞（a walking stick 或 a cane 都可）。30 秒很短，先講清楚前景互動，背景一句帶過即可；waiting to be called 這類推測讓描述更生動。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：健康檢查習慣",
+   "directions": "想像一家健康保險公司正在做市場調查，你同意接受關於「定期健康檢查」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How often do you get a medical check-up, and when was your last one?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I usually get a full check-up once a year. My last one was in October, at a hospital near my office, and fortunately everything was normal.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "Do you usually go to a large hospital or a small local clinic when you have a minor ailment? Why?",
+     "prep": 3,
+     "resp": 15,
+     "model": "For minor ailments like a cold, I go to a small clinic near my home. The waiting time is much shorter, and the doctor already knows my medical history.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "If your employer offered free preventive health services, which service would you find most useful, and why?",
+     "prep": 3,
+     "resp": 30,
+     "model": "I think free annual health screenings would be the most useful. Many serious illnesses can be treated easily if they're found early, but people often skip check-ups because of the cost or the time. For example, a colleague of mine found out he had high blood pressure during a company screening, and he was able to control it with medication before it became a bigger problem. So preventive services save both money and lives.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5、Q6 用「直接回答＋一個理由或細節」即可，不要超時。Q7 用「選擇 → 理由 → 具體例子 → 小結」。順手用上今天的 ailment、preventive，讓考官聽到進階詞彙。"
+  },
+  {
+   "kind": "info",
+   "title": "員工健康福利說明會議程",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "2027 Employee Benefits Open Enrollment Session\nCaldwell & Finch Consulting · Conference Room B · Thursday, January 14\n\n10:00 – 10:20  Welcome and overview — Priya Raman, HR Director\n10:20 – 11:00  Health plans: Standard vs. High-Deductible — Marcus Oyelaran, Northgate Health\n11:00 – 11:15  Coffee break\n11:15 – 11:45  Supplementary dental and vision coverage — Elena Vargas\n11:45 – 12:15  Life insurance and naming beneficiaries — Priya Raman\n12:15 – 12:30  Q&A\n\nMonthly employee premiums: Standard plan $85 · High-Deductible plan $40\n* Enrollment forms must be submitted by January 29; coverage takes effect February 1",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, this is Daniel from the accounting team. Where and when is the enrollment session?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The session is on Thursday, January 14th, in Conference Room B. It starts at 10 a.m. with a welcome and overview by Priya Raman, our HR director.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard the enrollment forms are due by February 1. Is that correct?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not quite right. The forms must be submitted by January 29th. February 1st is the date when the new coverage takes effect.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "I'm mainly interested in insurance beyond the basic health plans. Could you tell me about the sessions on those topics?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. There are two sessions you'll be interested in. First, after the coffee break, from 11:15 to 11:45, Elena Vargas will talk about supplementary dental and vision coverage. Then, from 11:45 to 12:15, Priya Raman will explain life insurance and how to name beneficiaries. After that, there's a fifteen-minute Q&A session, so you can ask any questions you have.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q8 直接報日期、地點、第一項。Q9 一定是更正題：先說 Actually, that's not quite right，再給正確資訊，最後補充對方混淆的那個日期是什麼。Q10 用 First... Then... 依時間順序說明，每項包含時間、講者、主題；最後提 Q&A 讓回答更完整。"
+  },
+  {
+   "kind": "opinion",
+   "title": "健康保險福利 vs 較高薪資",
+   "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "When choosing between two job offers, some people prefer a company that offers comprehensive health insurance benefits, while others prefer a company that pays a higher salary. Which do you think is more important, and why? Use specific reasons and examples to support your opinion.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, comprehensive health benefits are more important than a slightly higher salary.\nFirst, medical costs can be unpredictable and very high. If you pay for treatment out of pocket, one serious illness can wipe out years of savings. Company plans usually have lower premiums and deductibles because they're negotiated for a large group.\nSecond, good benefits include preventive care. For example, my previous employer offered free annual check-ups, and during one of them, my doctor caught a minor problem before it became a serious ailment. I didn't pay anything, and I didn't have to file a claim.\nOf course, salary matters, but a few thousand dollars more a year can disappear quickly if your coverage lapses or you need surgery at your own expense.\nSo, for these reasons, I'd choose the company with better health benefits.",
+     "modelZh": "結構：立場 → 理由一（醫療費用不可預測、團體保費較低）→ 理由二（預防性醫療）＋個人實例 → 讓步（Of course...）→ 結論。融入 out of pocket、premiums、deductibles、preventive、ailment、file a claim、lapses、at your own expense。"
+    }
+   ],
+   "tips": "60 秒約可講 130–150 字。開頭一句明確表態，兩個理由各配一個具體細節，至少一個用親身經驗。加一句讓步（Of course / That said）顯示思考成熟，最後用 So, for these reasons 收尾。別背太多稿，自然穿插 2–3 個今日單字最有效。"
+  }
+ ]
+}
