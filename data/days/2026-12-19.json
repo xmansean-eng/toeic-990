@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-19",
+ "theme": "會議與活動籌辦",
+ "words": [
+  {
+   "word": "convene",
+   "pos": "v.",
+   "ipa": "/kənˈviːn/",
+   "zh": "召開（會議）；召集、聚集",
+   "def": "to bring people together for a formal meeting, or to come together for one",
+   "examples": [
+    {
+     "en": "The board of directors will convene next Monday to approve the conference budget.",
+     "zh": "董事會將於下週一召開會議，核准研討會預算。"
+    },
+    {
+     "en": "More than 2,000 industry leaders convened in Singapore for the annual logistics summit.",
+     "zh": "超過兩千位產業領袖齊聚新加坡，參加年度物流高峰會。"
+    }
+   ],
+   "collocations": [
+    "convene a meeting",
+    "convene a panel",
+    "be convened by"
+   ],
+   "family": "convention (n.) 大會、慣例、conventional (adj.) 傳統的、convener/convenor (n.) 召集人",
+   "synonyms": [
+    "assemble",
+    "gather",
+    "summon"
+   ],
+   "antonyms": [
+    "adjourn",
+    "disband",
+    "dismiss"
+   ],
+   "trap": "convene 可當及物（convene a meeting 召開會議）也可當不及物（The committee convened 委員會開會），所以 The panel will convene 後面不需要受詞。Part 5 別和 convince（說服）、convenient（方便的）混淆；convention 在 Part 7 常指「大型會議、展覽大會」，不是「慣例」。"
+  },
+  {
+   "word": "adjourn",
+   "pos": "v.",
+   "ipa": "/əˈdʒɝːn/",
+   "zh": "（會議）休會、暫停、延期",
+   "def": "to end or suspend a meeting, either for a short break or until a later time",
+   "examples": [
+    {
+     "en": "The meeting was adjourned at 4:30 p.m. and will resume tomorrow morning.",
+     "zh": "會議於下午四點半休會，明天上午繼續。"
+    },
+    {
+     "en": "Let's adjourn for lunch and reconvene in the main hall at 1:30.",
+     "zh": "我們先休會去吃午餐，一點半在主廳再開會。"
+    }
+   ],
+   "collocations": [
+    "adjourn the meeting",
+    "adjourn for lunch",
+    "adjourn until further notice"
+   ],
+   "family": "adjournment (n.) 休會、延期；reconvene (v.) 再次召開",
+   "synonyms": [
+    "suspend",
+    "recess",
+    "break off"
+   ],
+   "antonyms": [
+    "convene",
+    "resume",
+    "reconvene"
+   ],
+   "trap": "adjourn 不等於「取消」(cancel / call off)：休會後通常會 resume 或 reconvene。Part 7 若問「會議何時繼續」，答案常在 adjourned until... 後面。被動 The session was adjourned 很常見，主動時主詞是主席：The chair adjourned the meeting。"
+  },
+  {
+   "word": "honorarium",
+   "pos": "n.",
+   "ipa": "/ˌɑːnəˈreriəm/",
+   "zh": "（演講、出席等的）酬金、謝禮",
+   "def": "a payment given to a professional person, such as a guest speaker, for services that are usually provided without a set fee",
+   "examples": [
+    {
+     "en": "Each keynote speaker will receive an honorarium of $1,500 plus travel expenses.",
+     "zh": "每位主講人將獲得 1,500 美元酬金，另加差旅費。"
+    },
+    {
+     "en": "The honorarium will be paid within 30 days after the event, once the invoice is received.",
+     "zh": "收到發票後，酬金將於活動結束 30 天內支付。"
+    }
+   ],
+   "collocations": [
+    "pay an honorarium",
+    "receive an honorarium",
+    "a modest honorarium",
+    "speaker honorarium"
+   ],
+   "family": "honor (n./v.) 榮譽；表揚、honorary (adj.) 榮譽的（無給職）、honorable (adj.) 可敬的；複數 honoraria 或 honorariums",
+   "synonyms": [
+    "fee",
+    "stipend",
+    "remuneration"
+   ],
+   "antonyms": [
+    "unpaid",
+    "pro bono"
+   ],
+   "trap": "最大陷阱是 honorary：an honorary chairperson 是「榮譽（不支薪）主席」，和 honorarium（有錢可拿）意思幾乎相反。Part 7 常把 honorarium 和 travel expenses 分開列，題目問「講者可得到什麼」時要兩者都看到；honorarium 不是薪水 (salary)，是一次性謝禮。"
+  },
+  {
+   "word": "delegate",
+   "pos": "n.",
+   "ipa": "/ˈdelɪɡət/",
+   "zh": "（會議）代表、與會者",
+   "def": "a person chosen or sent to represent a group or organization at a conference or meeting",
+   "examples": [
+    {
+     "en": "Delegates from 35 countries attended the three-day trade conference.",
+     "zh": "來自 35 個國家的代表出席了為期三天的貿易會議。"
+    },
+    {
+     "en": "Registered delegates can collect their badges at the information desk on the ground floor.",
+     "zh": "已報名的與會者可在一樓服務台領取識別證。"
+    }
+   ],
+   "collocations": [
+    "conference delegates",
+    "a delegate pass",
+    "send a delegate",
+    "head of the delegation"
+   ],
+   "family": "delegate (v.) /ˈdelɪɡeɪt/ 委派、授權、delegation (n.) 代表團；授權",
+   "synonyms": [
+    "representative",
+    "attendee",
+    "envoy"
+   ],
+   "antonyms": [
+    "organizer",
+    "host"
+   ],
+   "trap": "發音陷阱：名詞結尾 /ɡət/、動詞結尾 /ɡeɪt/。Part 5 動詞用法 delegate A to B（把工作 A 交給 B）：The manager delegated the task to her assistant；不是 delegate B to A。delegation 可指「代表團」(a trade delegation) 或「授權」，看上下文判斷。"
+  },
+  {
+   "word": "inaugural",
+   "pos": "adj.",
+   "ipa": "/ɪˈnɔːɡjərəl/",
+   "zh": "首屆的、開幕的、就職的",
+   "def": "marking the beginning of something, such as the first event in a series or the start of a term in office",
+   "examples": [
+    {
+     "en": "The inaugural Pacific Food Expo attracted more than 300 exhibitors.",
+     "zh": "首屆太平洋食品博覽會吸引了三百多家參展商。"
+    },
+    {
+     "en": "The new CEO will deliver her inaugural address at the shareholders' meeting.",
+     "zh": "新任執行長將在股東大會上發表就職演說。"
+    }
+   ],
+   "collocations": [
+    "inaugural event",
+    "inaugural address",
+    "inaugural flight",
+    "inaugural season"
+   ],
+   "family": "inaugurate (v.) 為…舉行落成/就職典禮；開創、inauguration (n.) 就職典禮、落成典禮",
+   "synonyms": [
+    "first",
+    "opening",
+    "launch"
+   ],
+   "antonyms": [
+    "final",
+    "closing",
+    "annual (後續的例行舉辦)"
+   ],
+   "trap": "Part 7 常見推論題：文章寫 the inaugural conference，題目問 What is indicated about the conference? 答案是 It is being held for the first time。不要選 It is held every year。inaugural flight 指航空公司新航線的「首航」。"
+  },
+  {
+   "word": "concurrent",
+   "pos": "adj.",
+   "ipa": "/kənˈkɝːənt/",
+   "zh": "同時發生的、同時進行的",
+   "def": "happening or existing at the same time",
+   "examples": [
+    {
+     "en": "The conference features three concurrent sessions every afternoon, so attendees must choose one.",
+     "zh": "研討會每天下午有三場同時進行的分場，與會者須擇一參加。"
+    },
+    {
+     "en": "The renovation will be carried out concurrent with the new booking system's launch.",
+     "zh": "整修工程將與新訂位系統上線同時進行。"
+    }
+   ],
+   "collocations": [
+    "concurrent sessions",
+    "concurrent events",
+    "run concurrently with"
+   ],
+   "family": "concurrently (adv.) 同時地、concur (v.) 同意；同時發生、concurrence (n.) 同意；同時發生",
+   "synonyms": [
+    "simultaneous",
+    "parallel",
+    "coinciding"
+   ],
+   "antonyms": [
+    "consecutive",
+    "sequential",
+    "successive"
+   ],
+   "trap": "最容易和 consecutive（連續的）搞混：three consecutive days 是「連續三天」，three concurrent sessions 是「三場同時進行」。Part 5 副詞位置：The two workshops will run concurrently（修飾動詞用副詞）。concur 的常用意思是「同意」(concur with someone)，不要把 concurrent 翻成「同意的」。"
+  },
+  {
+   "word": "commemorate",
+   "pos": "v.",
+   "ipa": "/kəˈmeməreɪt/",
+   "zh": "紀念、慶祝（週年等）",
+   "def": "to honor or remember an important event or person with a ceremony, celebration, or object",
+   "examples": [
+    {
+     "en": "A gala dinner will be held to commemorate the company's 50th anniversary.",
+     "zh": "公司將舉辦晚宴慶祝創立 50 週年。"
+    },
+    {
+     "en": "Each guest received a plaque commemorating the opening of the new headquarters.",
+     "zh": "每位來賓都收到一面紀念新總部落成的匾額。"
+    }
+   ],
+   "collocations": [
+    "commemorate an anniversary",
+    "commemorate the opening",
+    "a commemorative plaque"
+   ],
+   "family": "commemoration (n.) 紀念（活動）、commemorative (adj.) 紀念的（commemorative coin 紀念幣）",
+   "synonyms": [
+    "celebrate",
+    "mark",
+    "honor"
+   ],
+   "antonyms": [
+    "forget",
+    "ignore",
+    "disregard"
+   ],
+   "trap": "Part 7 同義替換：to commemorate / to mark / to celebrate the anniversary 常互換，題目問活動目的時選 To celebrate a milestone。Part 5 詞性：a ______ gift 填形容詞 commemorative，不是 commemoration。commemorate 後面直接接事件，不加 for。"
+  },
+  {
+   "word": "exhibitor",
+   "pos": "n.",
+   "ipa": "/ɪɡˈzɪbɪtər/",
+   "zh": "參展商、參展者",
+   "def": "a person or company that displays products or work at a trade show, fair, or exhibition",
+   "examples": [
+    {
+     "en": "Exhibitors may begin setting up their booths at 7:00 a.m. on the opening day.",
+     "zh": "參展商可於開幕當天早上七點開始布置攤位。"
+    },
+    {
+     "en": "The deadline for exhibitor registration has been extended to March 15.",
+     "zh": "參展商報名截止日已延到 3 月 15 日。"
+    }
+   ],
+   "collocations": [
+    "exhibitor registration",
+    "exhibitor booth",
+    "exhibitor badge",
+    "prospective exhibitors"
+   ],
+   "family": "exhibit (v./n.) 展示；展品、exhibition (n.) 展覽（會）",
+   "synonyms": [
+    "vendor",
+    "participant",
+    "presenter"
+   ],
+   "antonyms": [
+    "visitor",
+    "attendee",
+    "spectator"
+   ],
+   "trap": "Part 5 人與物的陷阱：exhibitor 是「人／公司」，exhibit 是「展品」或動詞，exhibition 是「展覽會」。Part 7 雙篇閱讀常出現「參展商與一般參觀者入口／時間不同」，問題要分清楚是 exhibitors 還是 visitors。"
+  },
+  {
+   "word": "liaison",
+   "pos": "n.",
+   "ipa": "/ˈliːəzɑːn/",
+   "zh": "聯絡人、窗口；聯繫、合作",
+   "def": "a person who helps two groups communicate and work together, or the communication itself",
+   "examples": [
+    {
+     "en": "Ms. Okafor will act as our liaison with the hotel's events team.",
+     "zh": "Okafor 女士將擔任我們與飯店活動團隊之間的聯絡窗口。"
+    },
+    {
+     "en": "The event was a success thanks to close liaison between the marketing and sales departments.",
+     "zh": "多虧行銷與業務部門密切聯繫，這次活動非常成功。"
+    }
+   ],
+   "collocations": [
+    "serve as a liaison",
+    "act as liaison",
+    "liaison officer",
+    "in liaison with"
+   ],
+   "family": "liaise (v.) 聯繫、協調（liaise with someone）",
+   "synonyms": [
+    "contact person",
+    "intermediary",
+    "go-between",
+    "coordination"
+   ],
+   "antonyms": [
+    "(無直接反義)"
+   ],
+   "trap": "拼字陷阱：liaison 有兩個 i（l-i-a-i-s-o-n），Part 6 拼字選項常出 liason。動詞是 liaise with，不是 liaison with（動詞）。Part 7 問 Who is Ms. Okafor? 時，文中 liaison 常被改寫成 a contact person 或 a coordinator。"
+  },
+  {
+   "word": "turnout",
+   "pos": "n.",
+   "ipa": "/ˈtɝːnaʊt/",
+   "zh": "出席人數、參加人數",
+   "def": "the number of people who attend an event",
+   "examples": [
+    {
+     "en": "Despite the heavy rain, turnout for the product launch exceeded our expectations.",
+     "zh": "儘管下著大雨，產品發表會的出席人數仍超出我們的預期。"
+    },
+    {
+     "en": "Organizers attributed the low turnout to the event's short notice.",
+     "zh": "主辦單位將出席人數偏低歸因於活動通知太倉促。"
+    }
+   ],
+   "collocations": [
+    "high/low turnout",
+    "a strong turnout",
+    "turnout exceeded expectations",
+    "voter turnout"
+   ],
+   "family": "turn out (phr. v.) 出席；結果是（It turned out that...）",
+   "synonyms": [
+    "attendance",
+    "audience",
+    "participation"
+   ],
+   "antonyms": [
+    "absence",
+    "no-show"
+   ],
+   "trap": "turnout（名詞，一個字）vs. turn out（動詞片語，兩個字）：The turnout was high / Many people turned out。另一個意思 It turned out to be... 「結果是…」在 Part 7 常用來表示出乎意料。形容 turnout 用 high/low/large/strong，不用 many/much。"
+  }
+ ],
+ "phrases": [
+  {
+   "phrase": "kick off",
+   "zh": "（活動、會議）開始、揭開序幕",
+   "usage": "非正式但 TOEIC 極常見，主詞可以是活動本身（The festival kicks off on Friday），也可以是人（We'll kick off the meeting with...）。名詞 kickoff 指「開幕、啟動」，如 a kickoff meeting。",
+   "examples": [
+    {
+     "en": "The trade fair will kick off with a ribbon-cutting ceremony at 9 a.m.",
+     "zh": "商展將於早上九點以剪綵儀式揭開序幕。"
+    },
+    {
+     "en": "Let's kick off today's session with a brief update from each team.",
+     "zh": "今天的會議就從各組的簡短進度報告開始吧。"
+    }
+   ],
+   "similar": [
+    "get under way",
+    "start off",
+    "open with"
+   ],
+   "trap": "kick off with + 名詞（以…開場），不是 kick off by + 名詞；by 後面要接 V-ing（kick off by thanking the sponsors）。名詞 kickoff 常連寫或加連字號，Part 6 若空格前有 a 要選名詞形式。"
+  },
+  {
+   "phrase": "be slated for",
+   "zh": "預定於（某時）舉行；被安排做",
+   "usage": "be slated for + 時間／活動，或 be slated to + V。比 be scheduled for 更具新聞感，Part 7 公告與新聞稿很常見。",
+   "examples": [
+    {
+     "en": "The annual shareholders' meeting is slated for May 12.",
+     "zh": "年度股東大會預定於 5 月 12 日舉行。"
+    },
+    {
+     "en": "Dr. Lin is slated to deliver the closing remarks.",
+     "zh": "林博士預定致閉幕詞。"
+    }
+   ],
+   "similar": [
+    "be scheduled for",
+    "be set for",
+    "be due to"
+   ],
+   "trap": "Part 7 同義替換題的常客：is slated for → is scheduled to take place。注意介系詞：for + 時間／名詞、to + 原形動詞；不要和 slate（石板）或 a slate of candidates（候選人名單）混淆。"
+  },
+  {
+   "phrase": "wrap up",
+   "zh": "結束、收尾、總結",
+   "usage": "wrap up + 會議／活動／討論，或 wrap it up。名詞 wrap-up 指「總結、收尾環節」（a wrap-up session）。",
+   "examples": [
+    {
+     "en": "We need to wrap up the meeting by 5 so the caterers can set up.",
+     "zh": "我們得在五點前結束會議，讓外燴人員布置。"
+    },
+    {
+     "en": "The conference wrapped up with a networking reception.",
+     "zh": "研討會以一場交流酒會作結。"
+    }
+   ],
+   "similar": [
+    "conclude",
+    "finish up",
+    "bring to a close"
+   ],
+   "trap": "wrap up 的受詞可放中間或後面（wrap the meeting up / wrap up the meeting），但代名詞只能放中間：wrap it up，不能 wrap up it。Part 3/4 聽到 Let's wrap up 通常表示對話即將結束，題目可能問「說話者接下來要做什麼」。"
+  },
+  {
+   "phrase": "call off",
+   "zh": "取消（活動、計畫）",
+   "usage": "等於 cancel，用於已經安排好的活動。被動 be called off 很常見，常接 due to / because of 說明原因。",
+   "examples": [
+    {
+     "en": "The outdoor reception was called off due to inclement weather.",
+     "zh": "戶外酒會因天候惡劣而取消。"
+    },
+    {
+     "en": "If fewer than 20 people register, we'll have to call off the workshop.",
+     "zh": "如果報名少於 20 人，我們就得取消工作坊。"
+    }
+   ],
+   "similar": [
+    "cancel",
+    "scrap",
+    "scrub"
+   ],
+   "trap": "call off（取消）≠ put off（延期）≠ call on（拜訪；點名發言）。Part 5 常把這三個並列，看句意判斷：有新日期就是 put off / postpone，完全不辦才是 call off。"
+  },
+  {
+   "phrase": "in honor of",
+   "zh": "為了紀念／表揚…；為向…致敬",
+   "usage": "in honor of + 人／事件，表示活動的目的。英式拼法 in honour of。",
+   "examples": [
+    {
+     "en": "A reception will be held in honor of Mr. Haddad, who is retiring after 30 years.",
+     "zh": "將舉辦一場酒會，表揚服務 30 年即將退休的 Haddad 先生。"
+    },
+    {
+     "en": "The new auditorium was named in honor of the company's founder.",
+     "zh": "新禮堂以公司創辦人之名命名以示紀念。"
+    }
+   ],
+   "similar": [
+    "to commemorate",
+    "in recognition of",
+    "as a tribute to"
+   ],
+   "trap": "Part 7 問活動目的時，in honor of someone's retirement 會被改寫成 To celebrate an employee's retirement。不要和 on behalf of（代表…）混淆：on behalf of 是「代替某人做事」，in honor of 是「為了表揚某人」。"
+  },
+  {
+   "phrase": "draw a crowd",
+   "zh": "吸引人潮",
+   "usage": "draw a (large/big) crowd 表示活動、展位或講者吸引很多人。draw 也可換成 attract；名詞相關說法 a crowd-pleaser（受歡迎的節目）。",
+   "examples": [
+    {
+     "en": "The live cooking demonstration drew a large crowd at the food expo.",
+     "zh": "現場烹飪示範在食品展上吸引了大批人潮。"
+    },
+    {
+     "en": "Keynote speakers with famous names tend to draw a crowd.",
+     "zh": "知名主講人往往能吸引人潮。"
+    }
+   ],
+   "similar": [
+    "attract a large audience",
+    "pull in visitors",
+    "be well attended"
+   ],
+   "trap": "draw 的過去式是 drew、過去分詞 drawn（has drawn a crowd），Part 5 常考動詞變化。be well attended 是被動、表達同義：The seminar was well attended = The seminar drew a crowd；題目問「活動有什麼特點」時常是這樣替換。"
+  }
+ ],
+ "speaking": [
+  {
+   "kind": "read",
+   "title": "年度研討會開場廣播",
+   "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+   "context": "Good morning, and welcome to the inaugural Halvorsen Logistics Forum here in Leicester. Before we kick off, please note that today's concurrent sessions will take place in the Thorne Room, the Beaumont Suite, and the main auditorium. Lunch will be served at noon in the atrium. Delegates who have not yet collected their badges should visit the registration desk, where Ms. Aoife Nakashima will be happy to assist you.",
+   "questions": [
+    {
+     "n": "1",
+     "text": "",
+     "prep": 45,
+     "resp": 45,
+     "model": "（朗讀上方短文）\nGood MORNING, ↘ / and welcome to the INAUGURAL Halvorsen Logistics FORUM ↘ / here in LEICESTER. ↘ / Before we kick OFF, ↗ / please NOTE / that today's CONCURRENT sessions / will take place in the THORNE Room, ↗ / the BEAUMONT Suite, ↗ / and the main AUDITORIUM. ↘",
+     "modelZh": "斜線處停頓，大寫處加重音。三個地點列舉時「前兩項上揚 ↗，最後一項下降 ↘」，and 前稍停。Before we kick off 是前置子句，結尾微微上揚表示句子還沒結束。where Ms. Aoife Nakashima 前要停頓，人名唸慢一點。"
+    }
+   ],
+   "tips": "難字發音：Leicester /ˈlestər/（只有兩個音節，cester 唸 ster）、Halvorsen /ˈhælvərsən/、Beaumont /ˈboʊmɑːnt/、Aoife /ˈiːfə/、inaugural /ɪˈnɔːɡjərəl/、concurrent /kənˈkɝːənt/、atrium /ˈeɪtriəm/。遇到不確定的專有名詞，保持速度穩定、自信唸過去，不要停下來重唸；評分看的是整體發音、語調與重音。"
+  },
+  {
+   "kind": "picture",
+   "title": "商展攤位",
+   "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+   "context": "【照片情境】一個寬敞明亮的展覽館。前景是一個白色與綠色相間的參展攤位，一位穿深藍色西裝外套、脖子上掛著識別證的女性正拿著平板電腦，向兩位訪客介紹產品；其中一位男性訪客手上拿著宣傳手冊，另一位女性訪客正用手機拍下展示架上的樣品。攤位桌上擺著一疊型錄和一盤小點心。背景是一條走道，許多人提著帆布袋在走動，天花板垂掛著寫有「Hall C」的大型指示牌，遠處還有其他攤位。",
+   "questions": [
+    {
+     "n": "3",
+     "text": "Describe the picture in as much detail as possible.",
+     "prep": 45,
+     "resp": 30,
+     "model": "This picture was taken at a busy trade show. In the foreground, a woman in a dark blue blazer, wearing a name badge, is showing something on a tablet to two visitors at her booth. One man is holding a brochure, and the other visitor is taking a photo of some product samples on a display shelf. There's a stack of catalogs and a plate of snacks on the table. In the background, lots of people carrying tote bags are walking down the aisle, and a large sign that says Hall C is hanging from the ceiling.",
+     "modelZh": "結構：地點（商展）→ 前景主角（穿著＋正在做什麼）→ 兩位訪客各自動作 → 桌上物品 → 背景（走道人潮、指示牌）。用 One... the other... 分別描述兩個人，聽起來更有條理。"
+    }
+   ],
+   "tips": "開頭一句交代場景（This picture was taken at...），再由近到遠描述。人物用「穿著＋現在進行式動作」，物品用 There is / There are 加位置。30 秒很短，前景講清楚最重要；背景用一句 In the background... 收尾即可。"
+  },
+  {
+   "kind": "respond",
+   "title": "電話訪談：參加研討會的經驗",
+   "directions": "想像一家活動策劃公司正在做市場調查，你同意接受關於「參加研討會與商展」的電話訪問。",
+   "context": "",
+   "questions": [
+    {
+     "n": "5",
+     "text": "How often do you attend conferences or trade shows, and what was the last one you went to?",
+     "prep": 3,
+     "resp": 15,
+     "model": "I attend about two or three conferences a year. The last one was a technology trade show in Taipei last month, and it drew a huge crowd.",
+     "modelZh": ""
+    },
+    {
+     "n": "6",
+     "text": "When you choose a conference to attend, which is more important to you: the speakers or the location? Why?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The speakers are definitely more important. I go to conferences to learn, so I'd travel anywhere to hear experts who share practical, up-to-date ideas.",
+     "modelZh": ""
+    },
+    {
+     "n": "7",
+     "text": "What would make you more likely to attend a conference organized by our company?",
+     "prep": 3,
+     "resp": 30,
+     "model": "A few things would make me more likely to attend. First, I'd want a clear schedule early, so I could plan around my work. Second, I prefer events with small, hands-on workshops rather than only long lectures. For example, at a forum I went to last year, the concurrent workshops let me choose topics that were directly useful for my job. Finally, a reasonable early-bird discount would definitely help.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q5、Q6 用「直接回答＋一個理由或細節」，15 秒內講完兩句就好。Q7 用「First... Second... For example... Finally...」條列，順手用上今天的 draw a crowd、concurrent，讓回答聽起來更進階。"
+  },
+  {
+   "kind": "info",
+   "title": "產品發表會活動流程",
+   "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+   "context": "Lumora Home Appliances — Spring Product Launch\nGrand Meridian Hotel, Crystal Ballroom · Friday, March 19\n\n6:00 – 6:30 PM  Guest arrival and welcome drinks\n6:30 – 6:45 PM  Opening remarks — Ingrid Castellano, CEO\n6:45 – 7:30 PM  Product presentation: SmartChef Oven Series — Rafael Mendoza, Head of Design\n7:30 – 8:15 PM  Dinner buffet (catered by Saffron & Sage)\n8:15 – 8:45 PM  Live demonstration: AquaPure Dishwasher — Mei Tanaka, Product Manager\n8:45 – 9:00 PM  Closing remarks and prize drawing\n\nTickets: Media $0 · Retail partners $45 · General guests $75\n* Parking is complimentary for guests staying at the hotel",
+   "questions": [
+    {
+     "n": "8",
+     "text": "Hi, this is Jordan from the sales team. Where is the launch being held, and what time should guests arrive?",
+     "prep": 3,
+     "resp": 15,
+     "model": "The launch is being held in the Crystal Ballroom at the Grand Meridian Hotel on Friday, March 19th. Guests should arrive between 6 and 6:30 p.m. for welcome drinks.",
+     "modelZh": ""
+    },
+    {
+     "n": "9",
+     "text": "I heard the CEO is giving the live demonstration of the dishwasher. Is that right?",
+     "prep": 3,
+     "resp": 15,
+     "model": "Actually, that's not correct. The CEO, Ingrid Castellano, will give the opening remarks at 6:30. The live demonstration of the AquaPure Dishwasher will be given by Mei Tanaka, our product manager, at 8:15.",
+     "modelZh": ""
+    },
+    {
+     "n": "10",
+     "text": "Some of our retail partners want to know about the product sessions. Could you tell me the details?",
+     "prep": 3,
+     "resp": 30,
+     "model": "Sure. There are two product sessions. First, from 6:45 to 7:30, Rafael Mendoza, our head of design, will present the SmartChef Oven Series. Then, after the dinner buffet, from 8:15 to 8:45, Mei Tanaka, the product manager, will give a live demonstration of the AquaPure Dishwasher. Also, please let them know that tickets for retail partners are 45 dollars.",
+     "modelZh": ""
+    }
+   ],
+   "tips": "Q8 一次回答地點＋日期＋時間。Q9 是更正題：先說 Actually, that's not correct，再講對方搞錯的人實際負責什麼，最後給出正確負責人與時間。Q10 用 First... Then... 依時間順序說明，每項說出時間、講者、主題；若有和提問者相關的票價或附註，加一句會更完整。"
+  },
+  {
+   "kind": "opinion",
+   "title": "意見題：活動外包還是自辦",
+   "directions": "準備 45 秒後，針對問題陳述你的意見並提出理由與例子，作答時間 60 秒。",
+   "context": "",
+   "questions": [
+    {
+     "n": "11",
+     "text": "Some companies hire professional event planners to organize their conferences and celebrations, while others organize events using their own staff. Which approach do you think is better? Give specific reasons and examples to support your opinion.",
+     "prep": 45,
+     "resp": 60,
+     "model": "In my opinion, hiring a professional event planner is the better approach. First, professional planners have experience and connections. They know which venues and caterers are reliable, and they can often get better prices. Second, it allows employees to focus on their real jobs instead of spending weeks on logistics. For example, last year my company organized its 30th anniversary gala in-house. Our marketing team had to call off two client projects just to handle the details, and on the night of the event, the sound system failed because no one had checked it in advance. This year, we hired an event agency to commemorate the opening of our new office. They served as our liaison with the hotel, wrapped up everything on schedule, and the turnout was excellent. So, although planners cost more, I believe they save time and stress, and the results are usually much better.",
+     "modelZh": "結構：立場（外包較好）→ 理由一（專業經驗與人脈）→ 理由二（員工專注本業）→ 個人例子（去年自辦的問題 vs. 今年外包的成功對比）→ 結論（雖然貴但值得）。用上今日的 call off、commemorate、liaison、wrap up、turnout。"
+    }
+   ],
+   "tips": "60 秒約 130–150 字最理想。立場第一句就講清楚，再用 First / Second 給兩個理由，最重要的是一個具體、有細節的個人例子（前後對比特別有說服力）。最後一句用 So, although..., I believe... 收尾，承認對方論點的優點會讓回答顯得成熟，有助拿到高分。"
+  }
+ ]
+}
