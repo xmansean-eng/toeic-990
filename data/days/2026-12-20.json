@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-20",
+  "theme": "研發與產品開發",
+  "words": [
+    {
+      "word": "prototype",
+      "pos": "n.",
+      "ipa": "/ˈproʊtətaɪp/",
+      "zh": "原型、樣品機",
+      "def": "an early sample or model of a product, built to test a design before mass production",
+      "examples": [
+        {
+          "en": "Engineers will present a working prototype of the new air purifier at Friday's review.",
+          "zh": "工程師將在週五的審查會上展示新款空氣清淨機的可運作原型。"
+        },
+        {
+          "en": "Feedback from the user trials led us to redesign the prototype's battery compartment.",
+          "zh": "根據使用者試用的回饋，我們重新設計了原型機的電池槽。"
+        }
+      ],
+      "collocations": [
+        "a working prototype",
+        "build/develop a prototype",
+        "prototype testing"
+      ],
+      "family": "prototypical (adj.) 典型的、原型的、prototyping (n.) 原型製作、prototype (v.) 製作原型",
+      "synonyms": [
+        "model",
+        "mock-up",
+        "pilot version"
+      ],
+      "antonyms": [
+        "finished product",
+        "final version"
+      ],
+      "trap": "a prototype 是「尚未量產的試作品」，Part 7 若文章說 The product is still at the prototype stage，代表「還沒上市」，選項寫 The product is available in stores 就是錯的。也別和 mock-up（外觀模型，通常不能運作）混為一談；題目強調 working prototype 時重點在「能實際運作」。"
+    },
+    {
+      "word": "feasibility",
+      "pos": "n.",
+      "ipa": "/ˌfiːzəˈbɪləti/",
+      "zh": "可行性",
+      "def": "the degree to which a plan or project can be carried out successfully, especially in practical and financial terms",
+      "examples": [
+        {
+          "en": "The committee commissioned a feasibility study before approving funds for the new laboratory.",
+          "zh": "委員會在核准新實驗室的經費前，先委託進行了可行性研究。"
+        },
+        {
+          "en": "We need to assess the technical feasibility of using recycled plastic in the casing.",
+          "zh": "我們需要評估外殼使用回收塑膠的技術可行性。"
+        }
+      ],
+      "collocations": [
+        "a feasibility study",
+        "assess/evaluate the feasibility of",
+        "economic feasibility"
+      ],
+      "family": "feasible (adj.) 可行的、feasibly (adv.) 可行地、infeasible / unfeasible (adj.) 不可行的",
+      "synonyms": [
+        "viability",
+        "practicability",
+        "workability"
+      ],
+      "antonyms": [
+        "impracticality",
+        "infeasibility"
+      ],
+      "trap": "Part 5 詞性題常考：a ______ study 空格要名詞當複合名詞修飾語 → feasibility study，不是 feasible study。feasible 是形容詞，常見句型 It is feasible to + V。注意 feasibility of + N/V-ing，不接 to V。"
+    },
+    {
+      "word": "infringe",
+      "pos": "v.",
+      "ipa": "/ɪnˈfrɪndʒ/",
+      "zh": "侵犯（權利）、違反（法規）",
+      "def": "to break a law or agreement, or to violate someone's legal rights such as a patent or copyright",
+      "examples": [
+        {
+          "en": "The court ruled that the competitor's design infringed our patent on the hinge mechanism.",
+          "zh": "法院裁定競爭對手的設計侵犯了我們的鉸鏈機構專利。"
+        },
+        {
+          "en": "Before launch, our legal team checks that the packaging does not infringe on any trademarks.",
+          "zh": "上市前，我們的法務團隊會確認包裝沒有侵犯任何商標。"
+        }
+      ],
+      "collocations": [
+        "infringe a patent/copyright",
+        "infringe on/upon someone's rights",
+        "patent infringement"
+      ],
+      "family": "infringement (n.) 侵權、infringer (n.) 侵權者、non-infringing (adj.) 不侵權的",
+      "synonyms": [
+        "violate",
+        "breach",
+        "contravene"
+      ],
+      "antonyms": [
+        "comply with",
+        "respect",
+        "observe"
+      ],
+      "trap": "infringe 可直接接受詞（infringe a patent），也可用 infringe on/upon + 權利；但名詞 infringement 後面接 of 或 on（an infringement of copyright）。Part 7 常把 patent infringement 改寫成 unauthorized use of a protected design，要能認出同義改寫。"
+    },
+    {
+      "word": "iterate",
+      "pos": "v.",
+      "ipa": "/ˈɪtəreɪt/",
+      "zh": "反覆修改、迭代；重複",
+      "def": "to repeat a process, especially to improve a product step by step based on testing and feedback",
+      "examples": [
+        {
+          "en": "The design team iterated on the app's interface five times before the public beta.",
+          "zh": "設計團隊在公開測試版推出前，把應用程式介面反覆修改了五次。"
+        },
+        {
+          "en": "By iterating quickly, the start-up reduced its development cycle from a year to six months.",
+          "zh": "藉由快速迭代，這家新創把開發週期從一年縮短到六個月。"
+        }
+      ],
+      "collocations": [
+        "iterate on a design",
+        "iterate quickly",
+        "each iteration"
+      ],
+      "family": "iteration (n.) 迭代、版本、iterative (adj.) 反覆的、迭代的、reiterate (v.) 重申",
+      "synonyms": [
+        "refine",
+        "rework",
+        "repeat"
+      ],
+      "antonyms": [
+        "finalize",
+        "freeze (a design)"
+      ],
+      "trap": "Part 5 常放 reiterate（重申、再次強調）和 iterate 當干擾：The CEO ______ her commitment to quality 要選 reiterated（重申），不是 iterated。iterate 指產品的反覆修改時常接 on（iterate on the prototype）；名詞 iteration 在 Part 7 也可以指「某一版」（the latest iteration of the software）。"
+    },
+    {
+      "word": "viable",
+      "pos": "adj.",
+      "ipa": "/ˈvaɪəbəl/",
+      "zh": "可行的、能成功運作的；（商業上）能獲利的",
+      "def": "capable of working successfully, especially of making enough money to continue",
+      "examples": [
+        {
+          "en": "After two years of testing, the battery technology is finally commercially viable.",
+          "zh": "經過兩年的測試，這項電池技術終於具備商業可行性。"
+        },
+        {
+          "en": "The consultants concluded that a second factory was not a viable option at this time.",
+          "zh": "顧問的結論是，目前興建第二座工廠並不是可行的選項。"
+        }
+      ],
+      "collocations": [
+        "a viable option/alternative",
+        "commercially/economically viable",
+        "remain viable"
+      ],
+      "family": "viability (n.) 可行性、存活力、nonviable (adj.) 不可行的",
+      "synonyms": [
+        "feasible",
+        "workable",
+        "practicable"
+      ],
+      "antonyms": [
+        "unworkable",
+        "impractical",
+        "unfeasible"
+      ],
+      "trap": "viable 與 feasible 常可互換，但 viable 更強調「能長期存續／獲利」（a viable business）。Part 5 常考副詞＋形容詞搭配：commercially viable、economically viable，空格在 viable 前通常選 -ly 副詞。別和 variable（可變的）、valuable（有價值的）看錯。"
+    },
+    {
+      "word": "empirical",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpɪrɪkəl/",
+      "zh": "以實驗（觀察）為根據的、實證的",
+      "def": "based on observation, experiments, or measured data rather than theory or assumption",
+      "examples": [
+        {
+          "en": "Our recommendations are supported by empirical data from over 3,000 product tests.",
+          "zh": "我們的建議有超過三千次產品測試的實證數據作為支持。"
+        },
+        {
+          "en": "The new coating's durability has not yet been confirmed by empirical research.",
+          "zh": "新塗層的耐用度尚未經過實證研究證實。"
+        }
+      ],
+      "collocations": [
+        "empirical data/evidence",
+        "empirical research/study",
+        "empirically tested"
+      ],
+      "family": "empirically (adv.) 實證地、empiricism (n.) 經驗主義、empiricist (n.) 經驗主義者",
+      "synonyms": [
+        "experimental",
+        "observed",
+        "evidence-based"
+      ],
+      "antonyms": [
+        "theoretical",
+        "hypothetical",
+        "speculative"
+      ],
+      "trap": "Part 7 推論題：若文章說結論 lacks empirical support，代表「沒有實際數據證明」，選項 The claim has not been tested 是正確改寫。重音在第二音節 em-PIR-i-cal，口說時常被唸錯；副詞 empirically 常與 tested、proven 連用。"
+    },
+    {
+      "word": "breakthrough",
+      "pos": "n.",
+      "ipa": "/ˈbreɪkθruː/",
+      "zh": "突破、重大進展",
+      "def": "an important discovery or development that solves a problem or makes progress possible",
+      "examples": [
+        {
+          "en": "The lab's breakthrough in solid-state batteries could double the range of electric scooters.",
+          "zh": "該實驗室在固態電池上的突破，可能讓電動機車的續航力加倍。"
+        },
+        {
+          "en": "Negotiators finally made a breakthrough after three weeks of talks.",
+          "zh": "談判代表在三週的協商後終於取得突破。"
+        }
+      ],
+      "collocations": [
+        "make/achieve a breakthrough",
+        "a major/technological breakthrough",
+        "a breakthrough in + N"
+      ],
+      "family": "break through (v. phr.) 突破、穿透、breakthrough (adj.) 突破性的（a breakthrough product）",
+      "synonyms": [
+        "advance",
+        "discovery",
+        "milestone"
+      ],
+      "antonyms": [
+        "setback",
+        "stalemate",
+        "impasse"
+      ],
+      "trap": "名詞 breakthrough 是一個字；動詞片語 break through 要分開寫（Sunlight broke through the clouds）。介系詞考點：a breakthrough in + 領域（in battery technology），不是 of。Part 6 若空格前有 a major，要選名詞 breakthrough。"
+    },
+    {
+      "word": "replicate",
+      "pos": "v.",
+      "ipa": "/ˈreplɪkeɪt/",
+      "zh": "複製、重現（實驗結果等）",
+      "def": "to repeat or copy something exactly, such as an experiment, a result, or a successful process",
+      "examples": [
+        {
+          "en": "Independent labs were able to replicate the test results, confirming the material's strength.",
+          "zh": "獨立實驗室成功重現了測試結果，證實該材料的強度。"
+        },
+        {
+          "en": "Management hopes to replicate the success of the Osaka branch in other Asian markets.",
+          "zh": "管理層希望在其他亞洲市場複製大阪分公司的成功。"
+        }
+      ],
+      "collocations": [
+        "replicate results/findings",
+        "replicate the success of",
+        "difficult to replicate"
+      ],
+      "family": "replication (n.) 複製、重複實驗、replica (n.) 複製品、replicable (adj.) 可重複的",
+      "synonyms": [
+        "reproduce",
+        "duplicate",
+        "copy"
+      ],
+      "antonyms": [
+        "originate",
+        "initiate"
+      ],
+      "trap": "Part 7 常用 replicate the success 改寫 do as well as before；看到 hard to replicate 要理解成「難以複製（很獨特）」。名詞 replica 是「複製品、模型」，不是「回覆」（reply）；Part 5 空格前有 a 且指物品時選 replica，指過程選 replication。"
+    },
+    {
+      "word": "benchmark",
+      "pos": "n.",
+      "ipa": "/ˈbentʃmɑːrk/",
+      "zh": "基準、標竿",
+      "def": "a standard or point of reference used to measure or compare quality or performance",
+      "examples": [
+        {
+          "en": "The new processor outperformed the industry benchmark by nearly 20 percent.",
+          "zh": "新處理器的效能比業界基準高出將近百分之二十。"
+        },
+        {
+          "en": "Customer satisfaction scores are used as a benchmark for every product team.",
+          "zh": "顧客滿意度分數被用來當作每個產品團隊的評量基準。"
+        }
+      ],
+      "collocations": [
+        "set a benchmark",
+        "an industry benchmark",
+        "benchmark against competitors"
+      ],
+      "family": "benchmark (v.) 以…為基準比較、benchmarking (n.) 標竿管理、基準測試",
+      "synonyms": [
+        "standard",
+        "yardstick",
+        "criterion"
+      ],
+      "antonyms": [
+        "deviation",
+        "exception"
+      ],
+      "trap": "benchmark 可當動詞：benchmark our prices against competitors（以競爭對手為基準比較我們的價格），注意介系詞用 against。Part 7 若文章說 sales exceeded the benchmark，代表「超過預設標準」，相當於 surpassed expectations/targets。"
+    },
+    {
+      "word": "incremental",
+      "pos": "adj.",
+      "ipa": "/ˌɪŋkrəˈmentəl/",
+      "zh": "逐步增加的、漸進的",
+      "def": "increasing or developing gradually in a series of small steps or amounts",
+      "examples": [
+        {
+          "en": "Rather than a complete redesign, the update offers incremental improvements to battery life.",
+          "zh": "這次更新並非全面改版，而是逐步提升電池續航力。"
+        },
+        {
+          "en": "The contract includes incremental payments tied to each development milestone.",
+          "zh": "合約包含與每個開發里程碑掛鉤的分期付款。"
+        }
+      ],
+      "collocations": [
+        "incremental improvements/changes",
+        "incremental costs",
+        "on an incremental basis"
+      ],
+      "family": "increment (n.) 增加量、（薪資）級距、incrementally (adv.) 逐步地",
+      "synonyms": [
+        "gradual",
+        "step-by-step",
+        "progressive"
+      ],
+      "antonyms": [
+        "sudden",
+        "radical",
+        "drastic"
+      ],
+      "trap": "Part 7 常把 incremental 和 breakthrough／radical 對比：incremental innovation（漸進式創新）vs. radical innovation（突破式創新）。名詞 increment 在 HR 情境指「加薪級距」（an annual salary increment），別誤解成「獎金」。詞性題：improve ______ 空格選副詞 incrementally。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "back to the drawing board",
+      "zh": "重新來過、回到原點重新規劃",
+      "usage": "計畫或設計失敗後必須從頭開始時使用，常見 go back to the drawing board / It's back to the drawing board。語氣略口語，但 Part 3/4 對話與 Part 7 電子郵件都常出現。",
+      "examples": [
+        {
+          "en": "The prototype failed the safety test, so it's back to the drawing board for the engineering team.",
+          "zh": "原型機沒通過安全測試，所以工程團隊得重新設計。"
+        },
+        {
+          "en": "When the focus group rejected the packaging, we went back to the drawing board.",
+          "zh": "焦點團體不喜歡包裝之後，我們就回頭重新規劃。"
+        }
+      ],
+      "similar": [
+        "start over",
+        "start from scratch",
+        "rethink"
+      ],
+      "trap": "Part 3/4 推論題：說話者講 It's back to the drawing board，問 What does the speaker imply? 答案是「計畫需要重新設計／先前的方案不可行」，不是「要去買繪圖板」或「要回到辦公室」。相關片語 on the drawing board 意思不同，指「還在規劃階段」。"
+    },
+    {
+      "phrase": "in the pipeline",
+      "zh": "正在進行中、即將推出",
+      "usage": "指計畫、產品或交易「已經在準備中，不久會完成或推出」。常見 have something in the pipeline、be in the pipeline。",
+      "examples": [
+        {
+          "en": "We have three new models in the pipeline for next year's launch.",
+          "zh": "我們有三款新機型正在開發中，預計明年推出。"
+        },
+        {
+          "en": "A salary review is in the pipeline, and results will be announced in March.",
+          "zh": "薪資檢討正在進行中，結果將在三月公布。"
+        }
+      ],
+      "similar": [
+        "in the works",
+        "under development",
+        "forthcoming"
+      ],
+      "trap": "Part 7 同義改寫：in the pipeline ≈ in the works ≈ under development ≈ upcoming。注意介系詞固定是 in the pipeline，不是 on the pipeline；別和 under way（已經開始）混淆，in the pipeline 強調「尚未推出、正在準備」。"
+    },
+    {
+      "phrase": "carry out",
+      "zh": "執行、實施（研究、計畫、命令）",
+      "usage": "正式用語，受詞常是 research、a survey、tests、an inspection、a plan。可分開寫（carry it out），被動 be carried out 在 Part 5/7 非常常見。",
+      "examples": [
+        {
+          "en": "The lab will carry out a series of stress tests on the new material next week.",
+          "zh": "實驗室下週將對新材料進行一系列壓力測試。"
+        },
+        {
+          "en": "All safety inspections must be carried out by certified technicians.",
+          "zh": "所有安全檢查都必須由合格技術人員執行。"
+        }
+      ],
+      "similar": [
+        "conduct",
+        "perform",
+        "implement"
+      ],
+      "trap": "受詞是代名詞時要放中間：carry it out，不能說 carry out it。Part 5 常考被動語態：Research was ______ out by... 空格選 carried。別和 carry on（繼續）、carry over（延續、結轉）混淆，三者常一起出現在選項。"
+    },
+    {
+      "phrase": "come up with",
+      "zh": "想出、提出（點子、方案）",
+      "usage": "受詞是 idea、solution、plan、proposal、a name 等。是三字動詞片語，不可拆開。",
+      "examples": [
+        {
+          "en": "The R&D team came up with a cheaper way to seal the containers.",
+          "zh": "研發團隊想出一個更便宜的容器密封方法。"
+        },
+        {
+          "en": "We need to come up with a name for the product before the trade show.",
+          "zh": "我們得在商展前為這項產品想出名字。"
+        }
+      ],
+      "similar": [
+        "devise",
+        "think up",
+        "put forward"
+      ],
+      "trap": "come up with 是「想出」，come up 單獨用是「被提起、出現」（The issue came up at the meeting）。Part 5 若句子後面有受詞 a solution，就必須選含 with 的形式。另外 come up with 不能被動，要改用 devise 或 propose 才能寫成被動。"
+    },
+    {
+      "phrase": "pay off",
+      "zh": "（努力、投資）有回報、成功；還清（債務）",
+      "usage": "不及物時主詞是努力或投資（The hard work paid off），表示「得到好結果」；及物時是「還清」（pay off a loan）。名詞 payoff 指「回報、成果」。",
+      "examples": [
+        {
+          "en": "Years of research finally paid off when the drug received government approval.",
+          "zh": "多年的研究在新藥獲得政府核准時終於有了回報。"
+        },
+        {
+          "en": "The company expects to pay off its equipment loan within three years.",
+          "zh": "公司預計在三年內還清設備貸款。"
+        }
+      ],
+      "similar": [
+        "be worthwhile",
+        "succeed",
+        "settle (a debt)"
+      ],
+      "trap": "Part 7 推論：The investment paid off 代表「投資成功」，選項可能改寫成 The decision proved profitable/worthwhile。別和 pay back（償還某人）、pay out（支付大筆款項）混淆；pay off 當「有回報」時不接受詞，不能說 The effort paid off us。"
+    },
+    {
+      "phrase": "by trial and error",
+      "zh": "藉由反覆嘗試、從錯誤中學習",
+      "usage": "指沒有固定方法、靠一次次嘗試找出最佳做法，常接在動詞後當副詞片語。也可用 a process of trial and error。",
+      "examples": [
+        {
+          "en": "The engineers found the ideal temperature setting by trial and error.",
+          "zh": "工程師們透過反覆嘗試找出了最理想的溫度設定。"
+        },
+        {
+          "en": "Developing the recipe was a long process of trial and error.",
+          "zh": "研發這道配方是一段漫長的反覆試驗過程。"
+        }
+      ],
+      "similar": [
+        "through experimentation",
+        "by experimenting",
+        "learning by doing"
+      ],
+      "trap": "介系詞固定用 by（或 through），不說 with trial and error。片語本身不加冠詞（by trial and error，不是 by a trial and an error），但當名詞片語時可說 a process of trial and error。Part 7 常用它暗示「沒有事先規劃或文件可參考」。"
+    }
+  ],
+  "speaking": [
+    {
+      "kind": "read",
+      "title": "研發創新成果展廣播",
+      "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+      "context": "Attention, Vantorre Biotech employees. Our quarterly innovation showcase will be held this Thursday in the Okonkwo Research Pavilion. Teams from Lyon, Kraków, and Hsinchu will present their latest prototypes, feasibility studies, and patent applications. Dr. Siobhan Ferreira-Lindqvist will deliver the keynote address at ten o'clock. Seating is limited, so please register through the intranet by Wednesday afternoon. We look forward to celebrating this year's breakthroughs with you.",
+      "questions": [
+        {
+          "n": "1",
+          "text": "",
+          "prep": 45,
+          "resp": 45,
+          "model": "（朗讀上方短文）\nAtTENtion, ↘ / VanTORRE Biotech employees. ↘ / Our QUARterly innoVAtion showcase / will be held this THURSday / in the OKONkwo Research PAvilion. ↘ / Teams from LYON, ↗ / KRAków, ↗ / and HSINchu ↘ / will present their latest PROtotypes, ↗ / feasiBILity studies, ↗ / and PAtent applications. ↘",
+          "modelZh": "斜線處停頓，大寫處加重音。本篇有兩組三項列舉（城市、成果類型），都是「前兩項上揚 ↗、最後一項下降 ↘」，and 前稍停。Dr. Siobhan Ferreira-Lindqvist 前停頓，人名放慢、一個音節一個音節清楚唸出。so please register 前的逗號要停一下，讓語意分段。"
+        }
+      ],
+      "tips": "難字發音：Vantorre /vænˈtɔːri/、Okonkwo /oʊˈkɔːŋkwoʊ/、Kraków /ˈkrækaʊ/（英語常唸 KRAK-ow）、Hsinchu /ˌʃɪnˈtʃuː/、Siobhan /ʃɪˈvɔːn/（愛爾蘭名，唸「希逢」）、Lindqvist /ˈlɪndkvɪst/、feasibility /ˌfiːzəˈbɪləti/、pavilion /pəˈvɪljən/。遇到沒把握的專有名詞，維持穩定速度自信唸過，不要回頭重唸；評分重點是整體發音、語調和重音。"
+    },
+    {
+      "kind": "picture",
+      "title": "研發實驗室測試原型",
+      "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+      "context": "【照片情境】一間明亮的產品研發實驗室。前景是一張白色長工作檯，一位戴護目鏡、穿白色實驗袍的男性工程師正用螺絲起子調整一台拆開外殼的小型機器人原型；他旁邊一位綁馬尾、穿淺藍色襯衫的女性同事正看著筆電螢幕上的數據圖表，並在記事本上做筆記。桌上散放著電線、幾個零件盒和一把卡尺。背景有一面白板，上面畫滿了草圖和數字，靠牆的金屬架上擺著好幾個不同版本的機器人外殼，窗外可以看到樹木。",
+      "questions": [
+        {
+          "n": "3",
+          "text": "Describe the picture in as much detail as possible.",
+          "prep": 45,
+          "resp": 30,
+          "model": "This picture was taken in a product development lab. In the foreground, a male engineer wearing safety goggles and a white lab coat is adjusting a small robot prototype with a screwdriver. Next to him, a woman in a light blue shirt is looking at a chart on her laptop and taking notes. There are some wires and parts boxes scattered on the workbench. In the background, there's a whiteboard covered with sketches, and several robot casings are displayed on metal shelves along the wall.",
+          "modelZh": "結構：地點（研發實驗室）→ 前景主角（穿戴＋正在做什麼）→ 旁邊同事的動作 → 桌上物品 → 背景（白板、架上外殼）。用 Next to him 連接兩個人物，用 scattered、covered with、displayed on 描述物品狀態，字彙更精準。"
+        }
+      ],
+      "tips": "第一句交代場景，接著由近到遠。人物用「外表穿著＋現在進行式動作」，兩個以上的人用 Next to him / On the right 等位置詞串起來。物品狀態可用過去分詞（scattered on、covered with、stacked on）增加變化。30 秒很短，前景務必講完整，背景一句收尾。"
+    },
+    {
+      "kind": "respond",
+      "title": "電話訪談：購買新科技產品",
+      "directions": "想像一家科技產品市調公司正在進行電話調查，你同意回答關於「購買與試用新產品」的問題。",
+      "context": "",
+      "questions": [
+        {
+          "n": "5",
+          "text": "How often do you buy new electronic devices, and what was the last one you bought?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I buy a new device maybe once a year. The last one was a pair of wireless earbuds, which I bought about two months ago for my commute.",
+          "modelZh": ""
+        },
+        {
+          "n": "6",
+          "text": "Before buying a new product, do you usually read online reviews or ask your friends? Why?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I usually read online reviews, because they include empirical details like battery life and test results from many different users, not just one opinion.",
+          "modelZh": ""
+        },
+        {
+          "n": "7",
+          "text": "What would make you willing to try a new product from a company you have never heard of?",
+          "prep": 3,
+          "resp": 30,
+          "model": "A few things would convince me. First, I'd want a free trial period or an easy return policy, so the risk is low. Second, I'd look for reviews from tech experts who compared it against well-known brands as a benchmark. For example, I once tried an unknown brand of keyboard because a popular reviewer said it outperformed much more expensive models, and it really paid off. Finally, a reasonable price would definitely help.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q5、Q6 用「直接回答＋一個理由或細節」，兩句就夠。Q7 用 First... Second... For example... Finally... 條列，並自然帶入今天的 empirical、benchmark、pay off，讓答案聽起來更有深度。"
+    },
+    {
+      "kind": "info",
+      "title": "產品開發審查會議議程",
+      "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+      "context": "Corvane Electronics — Product Development Review\nConference Room 4B · Tuesday, May 12\n\n9:00 – 9:20 AM  Welcome and project overview — Helena Brandt, VP of Research & Development\n9:20 – 10:00 AM  Prototype test results: X7 Wireless Earbuds — Tomás Rivera, Lead Engineer\n10:00 – 10:15 AM  Coffee break\n10:15 – 11:00 AM  Market feasibility report — Priya Desai, Market Research Manager\n11:00 – 11:45 AM  Patent strategy discussion — Kenji Watanabe, Legal Counsel\n11:45 AM – 12:00 PM  Next steps and timeline approval\n\nLunch: Bistro Verde, $18 per person (charged to department budget)\n* A video link will be provided for the Shenzhen team",
+      "questions": [
+        {
+          "n": "8",
+          "text": "Hi, this is Dana from the design team. Where and when is the review meeting, and who's opening it?",
+          "prep": 3,
+          "resp": 15,
+          "model": "The review meeting is in Conference Room 4B on Tuesday, May 12th, starting at 9 a.m. Helena Brandt, our VP of Research and Development, will open it with a project overview.",
+          "modelZh": ""
+        },
+        {
+          "n": "9",
+          "text": "I heard the patent strategy discussion is right after the coffee break. Is that right?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Actually, that's not quite right. Right after the coffee break, at 10:15, Priya Desai will present the market feasibility report. The patent strategy discussion with Kenji Watanabe starts at 11.",
+          "modelZh": ""
+        },
+        {
+          "n": "10",
+          "text": "I'm especially interested in the product itself and how it might sell. Could you give me the details of the sessions about those topics?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Sure. There are two sessions you'll want to attend. First, from 9:20 to 10, Tomás Rivera, our lead engineer, will share the prototype test results for the X7 Wireless Earbuds. Then, after the coffee break, from 10:15 to 11, Priya Desai, the market research manager, will present the market feasibility report. Also, lunch from Bistro Verde will be provided and charged to the department budget, so you don't need to pay.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q8 一次答齊地點＋日期＋時間＋開場人。Q9 是更正題：先說 Actually, that's not quite right，再講休息後真正的議程，最後補上被問項目的正確時間與負責人。Q10 用 First... Then... 依時間說明，每項講時間、講者、職稱、主題；若有與提問者相關的附註（午餐、費用），加一句更完整。"
+    },
+    {
+      "kind": "opinion",
+      "title": "意見題：自行研發還是購買技術",
+      "directions": "準備 45 秒後，針對問題陳述你的意見並提出理由與例子，作答時間 60 秒。",
+      "context": "",
+      "questions": [
+        {
+          "n": "11",
+          "text": "Some companies develop new technology through their own research and development departments, while others prefer to buy or license technology from other companies. Which approach do you think is better? Give specific reasons and examples to support your opinion.",
+          "prep": 45,
+          "resp": 60,
+          "model": "In my opinion, developing technology in-house is the better approach in the long run. First, a company that does its own research owns the results, so it can protect them with patents and doesn't have to worry about license fees or accidentally infringing someone else's rights. Second, an internal team learns by trial and error, and that experience is hard for competitors to replicate. For example, a friend of mine works at a small electronics firm that used to license its charging technology. When the supplier raised its fees, the company had no viable alternative. So it built its own R&D team. The first prototype failed, and it was back to the drawing board, but after a year their investment paid off, and now they sell their technology to others. So, although buying technology is faster, I believe in-house research creates more lasting value.",
+          "modelZh": "結構：立場（自行研發較好）→ 理由一（擁有成果、專利、不怕侵權）→ 理由二（經驗難以被複製）→ 朋友公司的例子（授權受制於人 → 自建團隊 → 失敗後成功）→ 結論（雖然慢但更有長期價值）。用上今日的 infringe、by trial and error、replicate、viable、prototype、back to the drawing board、pay off。"
+        }
+      ],
+      "tips": "60 秒以 130–150 字為目標。第一句明確表態，再用 First / Second 給兩個理由，接著一個有起伏的具體例子（問題 → 行動 → 結果）最有說服力。結尾用 So, although..., I believe... 先承認另一方的優點再重申立場，顯得思考成熟，是拿 190 分以上的關鍵。"
+    }
+  ]
+}
