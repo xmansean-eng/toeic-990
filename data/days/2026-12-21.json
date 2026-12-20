@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-21",
+  "theme": "採購與供應商管理",
+  "words": [
+    {
+      "word": "requisition",
+      "pos": "n.",
+      "ipa": "/ˌrekwəˈzɪʃən/",
+      "zh": "請購單、正式申請",
+      "def": "an official written request for goods, supplies, or services, usually submitted to a purchasing department",
+      "examples": [
+        {
+          "en": "Please submit a purchase requisition to the procurement office before ordering any new equipment.",
+          "zh": "訂購任何新設備之前，請先向採購部門提交請購單。"
+        },
+        {
+          "en": "Requisitions over $5,000 must be approved by a department head.",
+          "zh": "金額超過五千美元的請購單必須經部門主管核准。"
+        }
+      ],
+      "collocations": [
+        "a purchase requisition",
+        "submit/approve a requisition",
+        "a requisition form"
+      ],
+      "family": "requisition (v.) 正式要求、徵用、requisitioner (n.) 請購人",
+      "synonyms": [
+        "request",
+        "order form",
+        "application"
+      ],
+      "antonyms": [
+        "cancellation",
+        "withdrawal"
+      ],
+      "trap": "Part 7 的採購流程題常把 requisition（內部請購單，員工向採購部申請）和 purchase order（採購單，公司發給供應商）放在一起考：先有 requisition，核准後才發出 purchase order。題目問 What must employees do first? 答案是 submit a requisition，不是 contact the supplier。"
+    },
+    {
+      "word": "procurement",
+      "pos": "n.",
+      "ipa": "/prəˈkjʊrmənt/",
+      "zh": "採購、籌辦取得",
+      "def": "the process of finding, agreeing terms with, and buying goods or services, especially for an organization",
+      "examples": [
+        {
+          "en": "The procurement team cut costs by eight percent after renegotiating several supplier contracts.",
+          "zh": "採購團隊重新協商了幾份供應商合約後，成本降低了百分之八。"
+        },
+        {
+          "en": "All procurement decisions above $50,000 are reviewed by the finance committee.",
+          "zh": "所有超過五萬美元的採購決策都要經過財務委員會審查。"
+        }
+      ],
+      "collocations": [
+        "procurement process/policy",
+        "public procurement",
+        "the procurement department"
+      ],
+      "family": "procure (v.) 取得、採購、procurable (adj.) 可取得的",
+      "synonyms": [
+        "purchasing",
+        "acquisition",
+        "sourcing"
+      ],
+      "antonyms": [
+        "sale",
+        "disposal"
+      ],
+      "trap": "Part 5 詞性題：空格前是 the 或形容詞時要用名詞 procurement，空格後接受詞時才用動詞 procure（procure raw materials）。另外 procure 偏正式，意思是「設法取得」，不只用於購買，例如 procure funding（籌得資金），不要只翻成「買」。"
+    },
+    {
+      "word": "tender",
+      "pos": "n.",
+      "ipa": "/ˈtendər/",
+      "zh": "投標、標案",
+      "def": "a formal written offer to supply goods or do work at a stated price, usually in competition with other companies",
+      "examples": [
+        {
+          "en": "Five construction firms submitted tenders for the new warehouse project.",
+          "zh": "有五家營造公司為新倉庫工程提交了標書。"
+        },
+        {
+          "en": "The city council will put the cleaning contract out to tender next month.",
+          "zh": "市議會下個月將把清潔合約公開招標。"
+        }
+      ],
+      "collocations": [
+        "submit a tender",
+        "put something out to tender",
+        "win a tender",
+        "a tender for (a contract)"
+      ],
+      "family": "tender (v.) 投標、正式提出（tender one's resignation）、tenderer (n.) 投標者",
+      "synonyms": [
+        "bid",
+        "offer",
+        "proposal"
+      ],
+      "antonyms": [
+        "award (由發包方決定得標)",
+        "acceptance"
+      ],
+      "trap": "tender 是一字多義的高分陷阱：作名詞是「標案、標書」，作動詞 tender one's resignation 是「正式提出辭呈」，形容詞才是「溫柔的、嫩的」；legal tender 則是「法定貨幣」。Part 7 同義字題問 the word tender in paragraph 2 is closest in meaning to，商業文章裡答案通常是 bid 或 offer，不是 gentle。"
+    },
+    {
+      "word": "leverage",
+      "pos": "v.",
+      "ipa": "/ˈlevərɪdʒ/",
+      "zh": "充分利用（優勢、資源）",
+      "def": "to use something you already have, such as size, influence, or information, to gain an advantage",
+      "examples": [
+        {
+          "en": "We plan to leverage our larger order volume to negotiate better prices with suppliers.",
+          "zh": "我們打算利用較大的訂購量，與供應商談到更好的價格。"
+        },
+        {
+          "en": "The company leveraged its existing distribution network to enter the Southeast Asian market.",
+          "zh": "這家公司利用既有的經銷網路打入東南亞市場。"
+        }
+      ],
+      "collocations": [
+        "leverage one's position/strengths",
+        "leverage technology/data",
+        "leverage (n.) over someone（對某人的影響力、籌碼）"
+      ],
+      "family": "leverage (n.) 槓桿作用、談判籌碼、leveraged (adj.) 舉債經營的（leveraged buyout 融資收購）",
+      "synonyms": [
+        "capitalize on",
+        "exploit",
+        "make the most of"
+      ],
+      "antonyms": [
+        "waste",
+        "squander",
+        "neglect"
+      ],
+      "trap": "leverage 作動詞是及物動詞，直接接受詞：leverage our experience，不說 leverage on our experience（那是和 capitalize on 混用的錯誤）。作名詞時 have leverage over / gain leverage in negotiations 指「籌碼」，Part 7 推論題若說 the buyer has more leverage，意思是「買方談判較有利」。"
+    },
+    {
+      "word": "surplus",
+      "pos": "n.",
+      "ipa": "/ˈsɜːrpləs/",
+      "zh": "過剩、盈餘",
+      "def": "an amount of something that is more than what is needed or used; also, money left over after expenses are paid",
+      "examples": [
+        {
+          "en": "The warehouse is selling its surplus of packaging materials at a discount.",
+          "zh": "倉庫正以折扣價出售過剩的包裝材料。"
+        },
+        {
+          "en": "Thanks to lower shipping costs, the department ended the year with a budget surplus.",
+          "zh": "由於運費降低，部門年底出現預算盈餘。"
+        }
+      ],
+      "collocations": [
+        "a budget/trade surplus",
+        "surplus stock/inventory",
+        "in surplus",
+        "a surplus of something"
+      ],
+      "family": "surplus (adj.) 過剩的、多餘的（surplus equipment）",
+      "synonyms": [
+        "excess",
+        "overstock",
+        "glut"
+      ],
+      "antonyms": [
+        "shortage",
+        "deficit",
+        "shortfall"
+      ],
+      "trap": "surplus 可當名詞也可直接當形容詞放在名詞前（surplus inventory），Part 5 不要硬改成 surplused 或 surplusing。和 deficit（赤字）、shortage（短缺）是反義的常考配對；Part 7 若財報說 a surplus of $2 million，問公司財務狀況，答案是「有盈餘」，不是「虧損兩百萬」。"
+    },
+    {
+      "word": "remittance",
+      "pos": "n.",
+      "ipa": "/rɪˈmɪtəns/",
+      "zh": "匯款、付款（金額）",
+      "def": "a sum of money sent as payment, or the act of sending payment",
+      "examples": [
+        {
+          "en": "Please include the invoice number with your remittance so that we can process it quickly.",
+          "zh": "匯款時請附上發票號碼，以便我們迅速處理。"
+        },
+        {
+          "en": "Remittance is due within thirty days of the invoice date.",
+          "zh": "款項應於發票日起三十天內付清。"
+        }
+      ],
+      "collocations": [
+        "remittance advice（付款通知）",
+        "make/send a remittance",
+        "upon remittance"
+      ],
+      "family": "remit (v.) 匯款、豁免、remitter (n.) 匯款人",
+      "synonyms": [
+        "payment",
+        "transfer",
+        "settlement"
+      ],
+      "antonyms": [
+        "nonpayment",
+        "default",
+        "arrears (欠款)"
+      ],
+      "trap": "remittance 常出現在發票與帳單（Part 7）：Please return this portion with your remittance 意思是「付款時請一併寄回這一聯」。動詞 remit 還有「職權範圍」的名詞用法（within the committee's remit），同義字題別一律選 payment；要看上下文。"
+    },
+    {
+      "word": "vet",
+      "pos": "v.",
+      "ipa": "/vet/",
+      "zh": "審查、徹底檢核",
+      "def": "to check someone or something carefully to make sure they are suitable or acceptable",
+      "examples": [
+        {
+          "en": "All new suppliers are thoroughly vetted for financial stability and quality standards.",
+          "zh": "所有新供應商都要經過財務穩定度與品質標準的徹底審查。"
+        },
+        {
+          "en": "The legal team vetted the agreement before it was sent to the vendor.",
+          "zh": "法務團隊在協議寄給廠商之前先審閱過一遍。"
+        }
+      ],
+      "collocations": [
+        "vet suppliers/candidates",
+        "be carefully/thoroughly vetted",
+        "a vetting process"
+      ],
+      "family": "vetting (n.) 審查程序、vetted (adj.) 經審核的（vetted vendors）",
+      "synonyms": [
+        "screen",
+        "examine",
+        "scrutinize"
+      ],
+      "antonyms": [
+        "overlook",
+        "rubber-stamp（不看就蓋章）"
+      ],
+      "trap": "vet 的過去式、過去分詞要重複子音：vetted、vetting，Part 5/6 拼字與時態題常見。名詞 vet 在一般英文是「獸醫」或 veteran（老兵）的縮寫，Part 7 同義字題若文章是採購或人事情境，vet 的意思是 examine / screen，不要被「獸醫」誤導。"
+    },
+    {
+      "word": "itemize",
+      "pos": "v.",
+      "ipa": "/ˈaɪtəmaɪz/",
+      "zh": "逐項列出、列明細",
+      "def": "to list things separately, giving details or prices for each one",
+      "examples": [
+        {
+          "en": "Could you send us an itemized quotation so we can compare the cost of each component?",
+          "zh": "可以寄一份逐項報價單給我們，方便比較每個零件的成本嗎？"
+        },
+        {
+          "en": "Employees must itemize all travel expenses on the reimbursement form.",
+          "zh": "員工必須在報銷單上逐項列出所有差旅費用。"
+        }
+      ],
+      "collocations": [
+        "an itemized bill/invoice/receipt",
+        "itemize expenses/deductions",
+        "an itemized list"
+      ],
+      "family": "item (n.) 項目、itemization (n.) 逐項列舉",
+      "synonyms": [
+        "list",
+        "detail",
+        "break down"
+      ],
+      "antonyms": [
+        "lump together",
+        "summarize"
+      ],
+      "trap": "TOEIC 最常考的是形容詞 itemized（an itemized invoice 明細發票），Part 5 空格在冠詞與名詞之間要選 itemized，不是 itemizing 或 itemize。Part 7 若顧客抱怨 the invoice was not itemized，意思是「發票沒有明細」，不是「金額錯誤」。"
+    },
+    {
+      "word": "expenditure",
+      "pos": "n.",
+      "ipa": "/ɪkˈspendɪtʃər/",
+      "zh": "支出、經費",
+      "def": "the total amount of money that a person or organization spends, or the act of spending it",
+      "examples": [
+        {
+          "en": "Capital expenditure on new machinery will rise by fifteen percent next year.",
+          "zh": "明年在新機器上的資本支出將增加百分之十五。"
+        },
+        {
+          "en": "Any expenditure over the approved budget requires written authorization.",
+          "zh": "任何超出核定預算的支出都需要書面授權。"
+        }
+      ],
+      "collocations": [
+        "capital expenditure (capex)",
+        "reduce/cut expenditure",
+        "expenditure on something",
+        "annual expenditure"
+      ],
+      "family": "expend (v.) 花費、消耗、expense (n.) 費用、expensive (adj.) 昂貴的",
+      "synonyms": [
+        "spending",
+        "outlay",
+        "expense"
+      ],
+      "antonyms": [
+        "income",
+        "revenue",
+        "savings"
+      ],
+      "trap": "介系詞陷阱：expenditure on something（花在某事物上），不是 expenditure for / in。也要分清 expenditure（支出總額、花費行為）與 expense（單項費用）：travel expenses 常用複數，expenditure 常作不可數。Part 5 詞性題空格前有 capital / total 就選名詞 expenditure。"
+    },
+    {
+      "word": "negotiable",
+      "pos": "adj.",
+      "ipa": "/nɪˈɡoʊʃiəbəl/",
+      "zh": "可協商的、可議的",
+      "def": "able to be changed or agreed through discussion",
+      "examples": [
+        {
+          "en": "The unit price is negotiable for orders of more than 10,000 pieces.",
+          "zh": "訂購量超過一萬件時，單價可以再議。"
+        },
+        {
+          "en": "Delivery dates are fixed, but payment terms are negotiable.",
+          "zh": "交貨日期是固定的，但付款條件可以協商。"
+        }
+      ],
+      "collocations": [
+        "price negotiable",
+        "a negotiable fee",
+        "non-negotiable terms",
+        "salary negotiable"
+      ],
+      "family": "negotiate (v.) 協商、negotiation (n.) 談判、negotiator (n.) 談判者",
+      "synonyms": [
+        "flexible",
+        "open to discussion",
+        "adjustable"
+      ],
+      "antonyms": [
+        "non-negotiable",
+        "fixed",
+        "firm"
+      ],
+      "trap": "徵人與求售廣告常寫 Salary negotiable / Price is negotiable，Part 7 問 What is indicated about the price? 答案是「可以討論調整」，不是「價格已經談妥」。non-negotiable 則是「沒有商量餘地」。Part 5 注意 -able 形容詞修飾的是「被協商的東西」（價格、條件），人不能說 I am negotiable。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "shop around",
+      "zh": "貨比三家、多方比價",
+      "usage": "在決定購買或簽約前，向不同店家或供應商比較價格與條件。常見 shop around for + 東西。Part 3/4 對話與 Part 7 電子郵件中常用來表示「先別急著下單，多問幾家」。",
+      "examples": [
+        {
+          "en": "Before renewing the cleaning contract, we should shop around for better rates.",
+          "zh": "在續簽清潔合約之前，我們應該多比較幾家，找更好的價格。"
+        },
+        {
+          "en": "It took us two weeks of shopping around to find a reliable packaging supplier.",
+          "zh": "我們花了兩週貨比三家，才找到可靠的包材供應商。"
+        }
+      ],
+      "similar": [
+        "compare prices",
+        "look around",
+        "get several quotes"
+      ],
+      "trap": "Part 3 推論題：說話者講 I'd shop around first，問 What does the man suggest? 答案是 compare offers from other companies，不是 go shopping at the mall。shop around 是不及物片語動詞，後面要接 for + 名詞，不直接接受詞。"
+    },
+    {
+      "phrase": "drive a hard bargain",
+      "zh": "殺價很兇、談判寸步不讓",
+      "usage": "形容某人在談判中堅持對自己有利的條件，很難讓步。通常用來描述對方（She drives a hard bargain），語氣帶有些許佩服或無奈。",
+      "examples": [
+        {
+          "en": "Our new procurement manager drives a hard bargain, so suppliers know they have to offer their best price.",
+          "zh": "新來的採購經理殺價很兇，所以供應商都知道必須拿出最好的價格。"
+        },
+        {
+          "en": "The vendor drove a hard bargain, but we still managed to get free installation included.",
+          "zh": "那家廠商談判寸步不讓，但我們還是爭取到免費安裝。"
+        }
+      ],
+      "similar": [
+        "negotiate firmly",
+        "haggle",
+        "stand one's ground"
+      ],
+      "trap": "Part 3/4 說話者意圖題：It sounds like you drove a hard bargain 是稱讚對方「很會談」，不是指「交易很困難所以失敗了」。也不要和 bargain（便宜貨）混淆：That's a bargain 是「真划算」。"
+    },
+    {
+      "phrase": "in exchange for",
+      "zh": "作為交換、以……換取",
+      "usage": "表示給出某物以取得另一物，後接名詞或動名詞。採購談判常見：降價 in exchange for 長期合約或大量訂購。",
+      "examples": [
+        {
+          "en": "The supplier offered a 6% discount in exchange for a two-year commitment.",
+          "zh": "供應商提出給予百分之六的折扣，以換取兩年期的合作承諾。"
+        },
+        {
+          "en": "Participants will receive a gift card in exchange for completing the survey.",
+          "zh": "參與者完成問卷即可獲得一張禮物卡作為回報。"
+        }
+      ],
+      "similar": [
+        "in return for",
+        "in trade for",
+        "as compensation for"
+      ],
+      "trap": "Part 5 介系詞題：in exchange for 的 for 後面接名詞或 V-ing，不能接原形動詞（in exchange for complete 錯，要 completing）。也別和 exchange rate（匯率）或 in lieu of（代替，已學過）混淆：in lieu of 是「取代」，in exchange for 是「交換」。"
+    },
+    {
+      "phrase": "be in short supply",
+      "zh": "供應短缺、供不應求",
+      "usage": "描述某種物資、人力或時間不足，主詞是「缺少的東西」。新聞、公告與 Part 7 文章常用來解釋漲價或延遲交貨的原因。",
+      "examples": [
+        {
+          "en": "Because microchips are in short supply, delivery of the laptops may take up to eight weeks.",
+          "zh": "由於晶片供應短缺，筆電的交貨可能需要長達八週。"
+        },
+        {
+          "en": "Qualified electricians are in short supply in the region this year.",
+          "zh": "今年該地區合格電工人手不足。"
+        }
+      ],
+      "similar": [
+        "be scarce",
+        "be hard to come by",
+        "run low"
+      ],
+      "trap": "主詞陷阱：是「東西 is in short supply」，不是「人 is in short supply of」；要講人缺東西用 run short of（已學過）：We are running short of paper / Paper is in short supply。Part 7 因果題若文章說某材料 in short supply，常對應選項 a shortage of materials 或 prices have increased。"
+    },
+    {
+      "phrase": "place an order with",
+      "zh": "向（某廠商）下訂單",
+      "usage": "正式商業說法，place an order for + 商品，with + 供應商。Part 7 電子郵件與 Part 3/4 對話中出現率極高。",
+      "examples": [
+        {
+          "en": "We placed an order with Kessler Office Supply for 200 ergonomic chairs.",
+          "zh": "我們向凱斯勒辦公用品下了兩百張人體工學椅的訂單。"
+        },
+        {
+          "en": "Orders placed with us before noon are shipped the same day.",
+          "zh": "中午以前向我們下的訂單會當天出貨。"
+        }
+      ],
+      "similar": [
+        "order from",
+        "put in an order",
+        "make a purchase from"
+      ],
+      "trap": "介系詞分工：place an order for（商品）with（廠商），兩個介系詞不能互換。Part 5 也常考動詞搭配：place / put in an order，不說 make an order 或 do an order。注意 on order 是「已訂購尚未到貨」，out of order 是「故障」（已學過），意思完全不同。"
+    },
+    {
+      "phrase": "lock in",
+      "zh": "鎖定（價格、利率、條件）",
+      "usage": "在價格或條件變動之前先簽約固定下來。常見 lock in a price / a rate / a discount。Part 4 廣告常用 Lock in this rate today! 催促消費者行動。",
+      "examples": [
+        {
+          "en": "By signing a one-year contract now, we can lock in the current price of steel.",
+          "zh": "現在簽一年期合約，我們就能鎖定目前的鋼材價格。"
+        },
+        {
+          "en": "Customers who renew before June 30 will lock in this year's subscription rate.",
+          "zh": "在六月三十日前續約的客戶，可以鎖定今年的訂閱費率。"
+        }
+      ],
+      "similar": [
+        "secure",
+        "fix",
+        "guarantee"
+      ],
+      "trap": "Part 4 廣告題：Lock in today's low rate 問 Why should listeners act soon? 答案是 prices may increase later / to secure a lower price，不是「把東西鎖起來」。受詞是代名詞時要放中間：lock it in，不說 lock in it。"
+    }
+  ],
+  "speaking": [
+    {
+      "kind": "read",
+      "title": "採購平台上線公告",
+      "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+      "context": "Good morning, Halvorsen Industrial Supply customers. Beginning March first, all purchase orders can be submitted through our new procurement portal, ProcureLink. The portal allows you to track deliveries, compare quotations, and download itemized invoices in seconds. Account managers in Rotterdam, Guadalajara, and Kaohsiung are available to help you get started. To celebrate the launch, orders placed before March fifteenth will qualify for free shipping. Thank you for choosing Halvorsen.",
+      "questions": [
+        {
+          "n": "1",
+          "text": "",
+          "prep": 45,
+          "resp": 45,
+          "model": "（朗讀上方短文）\nGood MORning, ↘ / HALvorsen Industrial SUPply customers. ↘ / BeGINning March FIRST, / all PURchase orders / can be subMITted / through our new proCUREment portal, / PROCURElink. ↘ / The portal allows you to TRACK deliveries, ↗ / comPARE quotations, ↗ / and DOWNload itemized INvoices ↘ / in SEConds. ↘",
+          "modelZh": "斜線處停頓，大寫處加重音。兩組三項列舉（追蹤出貨、比較報價、下載發票；鹿特丹、瓜達拉哈拉、高雄）都是前兩項上揚 ↗、最後一項下降 ↘，and 前稍停。ProcureLink 是產品名，前面停一下再清楚唸出。To celebrate the launch 後的逗號要停頓，free shipping 加重語氣作為重點。"
+        }
+      ],
+      "tips": "難字發音：Halvorsen /ˈhælvərsən/、procurement /prəˈkjʊrmənt/、quotations /kwoʊˈteɪʃənz/、itemized /ˈaɪtəmaɪzd/、Rotterdam /ˈrɑːtərdæm/、Guadalajara /ˌɡwɑːdələˈhɑːrə/（j 唸 h）、Kaohsiung /ˌkaʊˈʃʊŋ/。日期 March first、March fifteenth 的 -th 要咬舌收尾。遇到不熟的地名保持速度自信唸過，別停下重唸；評分看整體發音、語調與重音。"
+    },
+    {
+      "kind": "picture",
+      "title": "倉庫驗收供應商貨品",
+      "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+      "context": "【照片情境】一座寬敞倉庫的收貨區。前景有一位穿螢光黃色反光背心、戴白色安全帽的男性員工，正拿著平板電腦掃描紙箱上的條碼；他身旁一位穿深色西裝外套、戴眼鏡的女性採購人員打開了一個紙箱，正拿起一件零件仔細檢查，另一手拿著文件夾。地上有一個藍色棧板，上面堆著用透明膠膜包好的紙箱。背景是高聳的金屬貨架，排滿了貨物，一台堆高機停在捲門旁，捲門外可以看到一輛貨車正在卸貨。",
+      "questions": [
+        {
+          "n": "3",
+          "text": "Describe the picture in as much detail as possible.",
+          "prep": 45,
+          "resp": 30,
+          "model": "This picture was taken at the receiving area of a large warehouse. In the foreground, a man wearing a safety vest and a white hard hat is scanning a barcode on a box with a tablet. Beside him, a woman in a dark jacket and glasses is inspecting a part she has taken out of an open box, and she's holding a folder in her other hand. Several boxes wrapped in plastic are stacked on a pallet. In the background, there are tall shelves full of goods, and a forklift is parked near a loading door.",
+          "modelZh": "結構：地點（倉庫收貨區）→ 前景人物一（穿著＋掃條碼）→ Beside him 帶出人物二（穿著＋檢查零件、拿文件夾）→ 中景物品（棧板上的紙箱）→ 背景（貨架、堆高機）。用 wrapped in、stacked on、parked near、full of 描述物品狀態，字彙更精準。"
+        }
+      ],
+      "tips": "第一句點出場景，接著由近到遠。每個人用「穿著＋現在進行式動作」描述，物品用過去分詞（stacked、wrapped、parked）增加變化。倉庫題常用字：pallet、forklift、hard hat、safety vest、loading dock、shelves，平時就要能脫口而出。30 秒很短，背景一句收尾即可。"
+    },
+    {
+      "kind": "respond",
+      "title": "電話調查：購買日常用品的習慣",
+      "directions": "想像一家零售研究公司正在進行電話調查，你同意回答關於「購買日常與辦公用品」的問題。",
+      "context": "",
+      "questions": [
+        {
+          "n": "5",
+          "text": "How often do you buy household or office supplies, and where do you usually buy them?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I buy them about twice a month. Most of the time I order online, because it's convenient and the items are delivered to my door.",
+          "modelZh": ""
+        },
+        {
+          "n": "6",
+          "text": "Do you prefer to buy supplies in large quantities or only when you need them? Why?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I prefer buying in large quantities, because the unit price is usually lower, and I don't have to worry about things like paper or coffee being in short supply.",
+          "modelZh": ""
+        },
+        {
+          "n": "7",
+          "text": "What would make you switch to a different store or supplier?",
+          "prep": 3,
+          "resp": 30,
+          "model": "A few things would make me switch. First, price. I always shop around, so if another store offered the same quality for less, I'd change right away. Second, delivery. If my orders kept arriving late, I'd lose patience. For example, last year I placed an order with an online shop for printer ink, and it took two weeks to arrive. After that, I moved to a store that offers next-day delivery. Finally, good customer service would also matter to me.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q5、Q6 用「直接回答＋一個理由」，兩句就夠。Q7 用 First... Second... For example... Finally... 條列，並自然帶入今天的 shop around、in short supply、place an order with，讓答案聽起來更道地。"
+    },
+    {
+      "kind": "info",
+      "title": "採購主管供應商參訪行程",
+      "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+      "context": "Supplier Site Visit Itinerary — Marisol Okafor, Procurement Director\nThursday, June 4 – Friday, June 5\n\nThursday, June 4\n8:15 AM  Depart Taipei (Flight AQ 218) — arrive Osaka Kansai 11:50 AM\n2:00 – 3:30 PM  Factory tour — Hayashi Precision Parts, Sakai\n4:00 – 5:00 PM  Price negotiation — Ryo Hayashi, Sales Director\n7:00 PM  Dinner — Kitahama Grill ($65 per person, company card)\n\nFriday, June 5\n9:30 – 11:00 AM  Quality audit — Tanaka Packaging Co., Kobe\n11:30 AM – 12:30 PM  Contract review — Emi Tanaka, Account Manager\n4:45 PM  Return flight AQ 231 — arrive Taipei 6:55 PM\n\n* Hotel: Riverside Osaka, 1 night, pre-paid by Finance",
+      "questions": [
+        {
+          "n": "8",
+          "text": "Hi, this is Marisol. What time does my flight leave on Thursday, and when do I land in Osaka?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Your flight, AQ 218, leaves Taipei at 8:15 a.m. on Thursday, June 4th, and it arrives at Osaka Kansai Airport at 11:50 a.m.",
+          "modelZh": ""
+        },
+        {
+          "n": "9",
+          "text": "I believe the price negotiation with Ryo Hayashi is on Friday morning. Is that correct?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Actually, that's not quite right. The price negotiation with Ryo Hayashi is on Thursday, from 4 to 5 p.m., right after the factory tour. On Friday morning, you'll be doing a quality audit at Tanaka Packaging in Kobe.",
+          "modelZh": ""
+        },
+        {
+          "n": "10",
+          "text": "Could you tell me everything that's planned for Friday?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Sure. On Friday, June 5th, you'll start with a quality audit at Tanaka Packaging in Kobe from 9:30 to 11. After that, from 11:30 to 12:30, you'll have a contract review with Emi Tanaka, the account manager. Then, your return flight, AQ 231, leaves at 4:45 p.m. and arrives in Taipei at 6:55. Also, just so you know, your hotel for Thursday night has already been paid for by Finance.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q8 答齊航班號碼、出發時間、日期與抵達時間。Q9 是更正題：先說 Actually, that's not quite right，講出正確的日期與時間，再補一句對方說的時段其實安排了什麼。Q10 用 start with... After that... Then... 依時間順序說明，每項講時間、地點、對象；最後補上星號附註（飯店已付款），答案會更完整。"
+    },
+    {
+      "kind": "opinion",
+      "title": "意見題：單一供應商還是多家供應商",
+      "directions": "準備 45 秒後，針對問題陳述你的意見並提出理由與例子，作答時間 60 秒。",
+      "context": "",
+      "questions": [
+        {
+          "n": "11",
+          "text": "Some companies buy most of their materials from one main supplier, while others prefer to use several different suppliers. Which approach do you think is better? Give specific reasons and examples to support your opinion.",
+          "prep": 45,
+          "resp": 60,
+          "model": "In my opinion, using several suppliers is the smarter approach. First, it reduces risk. If one supplier has a problem, such as a factory fire or a shipping delay, the company can still get materials from the others. Second, having more than one supplier gives the buyer more leverage. When suppliers know you can shop around, they are more willing to offer negotiable prices and better terms. For example, my cousin works in procurement at a furniture maker. A few years ago, wood was in short supply, and their only supplier suddenly raised its prices by twenty percent. They had no choice but to pay. After that, they carefully vetted two new suppliers, and now they get competitive quotes every year. So, although one supplier is simpler to manage, I believe working with several is safer and cheaper in the long run.",
+          "modelZh": "結構：立場（多家供應商較好）→ 理由一（分散風險）→ 理由二（增加談判籌碼）→ 表哥公司的例子（木材短缺、唯一供應商漲價 → 審核新供應商 → 每年比價）→ 結論（雖然管理較複雜，但長期更安全划算）。用上今日的 leverage、shop around、negotiable、procurement、in short supply、vet。"
+        }
+      ],
+      "tips": "60 秒以 130–150 字為目標。第一句明確表態，再用 First / Second 給兩個理由，接著講一個「問題 → 行動 → 結果」的具體例子最有說服力。結尾用 So, although..., I believe... 承認另一方的優點後重申立場，顯得思考成熟，是拿 190 分以上的關鍵。"
+    }
+  ]
+}
