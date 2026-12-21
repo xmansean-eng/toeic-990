@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-22",
+  "theme": "環境永續與能源管理",
+  "words": [
+    {
+      "word": "mitigate",
+      "pos": "v.",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "zh": "減輕、緩和（風險、衝擊）",
+      "def": "to make something harmful or unpleasant less severe or serious",
+      "examples": [
+        {
+          "en": "The company installed noise barriers to mitigate the impact of construction on nearby residents.",
+          "zh": "公司架設了隔音牆，以減輕施工對附近居民的影響。"
+        },
+        {
+          "en": "A diversified energy supply helps mitigate the risk of power shortages.",
+          "zh": "多元的能源供應有助於降低缺電的風險。"
+        }
+      ],
+      "collocations": [
+        "mitigate risk 降低風險",
+        "mitigate the impact/effects of",
+        "mitigating measures 緩解措施"
+      ],
+      "family": "mitigation (n.) 減輕、緩解、mitigating (adj.) 使減輕的",
+      "synonyms": [
+        "alleviate",
+        "lessen",
+        "reduce"
+      ],
+      "antonyms": [
+        "aggravate",
+        "exacerbate"
+      ],
+      "trap": "mitigate 是及物動詞，直接接受詞：mitigate the risk，不說 mitigate against the risk。外形相近的 militate against 意思是「妨礙、不利於」，完全不同。"
+    },
+    {
+      "word": "hazardous",
+      "pos": "adj.",
+      "ipa": "/ˈhæzərdəs/",
+      "zh": "有危險的、有害的",
+      "def": "dangerous, especially to people's health or safety",
+      "examples": [
+        {
+          "en": "Hazardous waste must be stored in clearly labeled containers until it is collected.",
+          "zh": "有害廢棄物在被收運之前，必須存放於標示清楚的容器中。"
+        }
+      ],
+      "collocations": [
+        "hazardous waste/materials 有害廢棄物／危險物品",
+        "hazardous to one's health 有害健康",
+        "hazardous working conditions 危險的工作環境"
+      ],
+      "family": "hazard (n.) 危險、危害；(v.) 冒險提出、hazardously (adv.)",
+      "synonyms": [
+        "dangerous",
+        "harmful",
+        "unsafe"
+      ],
+      "antonyms": [
+        "safe",
+        "harmless"
+      ],
+      "trap": "「對…有害」介系詞用 to：hazardous to workers。Part 5 會同時放 hazard / hazardous / hazardously，名詞 materials 前要選形容詞 hazardous；但 safety hazard（安全隱患）裡 hazard 才是名詞。"
+    },
+    {
+      "word": "deplete",
+      "pos": "v.",
+      "ipa": "/dɪˈpliːt/",
+      "zh": "耗盡、使大量減少",
+      "def": "to reduce the amount of something, such as resources or supplies, by using it up",
+      "examples": [
+        {
+          "en": "Unusually high demand during the heat wave depleted the utility's fuel reserves.",
+          "zh": "熱浪期間異常高的需求，耗掉了電力公司的燃料儲備。"
+        },
+        {
+          "en": "Our stock of recycled paper is nearly depleted, so please order more this week.",
+          "zh": "我們的再生紙庫存快用完了，請在本週內再訂購。"
+        }
+      ],
+      "collocations": [
+        "deplete resources/reserves 耗盡資源／儲備",
+        "severely depleted 嚴重耗損的",
+        "ozone depletion 臭氧層破壞"
+      ],
+      "family": "depletion (n.) 耗竭、depleted (adj.) 耗盡的",
+      "synonyms": [
+        "exhaust",
+        "use up",
+        "drain"
+      ],
+      "antonyms": [
+        "replenish",
+        "restore"
+      ],
+      "trap": "deplete 及物，主詞是資源時要用被動：Supplies were depleted，不說 Supplies depleted。Part 7 常以 run low、use up 作同義替換；反義 replenish（補充）也常在庫存類文章中一起出現。"
+    },
+    {
+      "word": "offset",
+      "pos": "v.",
+      "ipa": "/ˌɔːfˈset/",
+      "zh": "抵銷、彌補",
+      "def": "to balance or compensate for something so that its effect is reduced or cancelled",
+      "examples": [
+        {
+          "en": "The higher purchase price of the LED lights will be offset by lower electricity bills.",
+          "zh": "LED 燈較高的購買價格，會被較低的電費抵銷。"
+        }
+      ],
+      "collocations": [
+        "offset the cost of 抵銷…的成本",
+        "be offset by 被…抵銷",
+        "carbon offset 碳抵換"
+      ],
+      "family": "offset (n.) 抵銷物、抵換額度；三態同形 offset–offset–offset",
+      "synonyms": [
+        "compensate for",
+        "counterbalance",
+        "make up for"
+      ],
+      "antonyms": [
+        "compound",
+        "add to"
+      ],
+      "trap": "過去式與過去分詞都是 offset，沒有 offsetted；現在分詞要雙寫 t：offsetting。它是及物動詞，不加 for：offset the cost，但同義的 compensate 要說 compensate for the cost。"
+    },
+    {
+      "word": "subsidize",
+      "pos": "v.",
+      "ipa": "/ˈsʌbsɪdaɪz/",
+      "zh": "補助、補貼",
+      "def": "to pay part of the cost of something so that it is cheaper for the people who use it",
+      "examples": [
+        {
+          "en": "The firm subsidizes public transportation passes for employees who give up their parking spaces.",
+          "zh": "公司補助願意放棄停車位的員工購買大眾運輸定期票。"
+        }
+      ],
+      "collocations": [
+        "heavily subsidized 高額補助的",
+        "government-subsidized program 政府補助計畫",
+        "subsidize the cost of 補貼…的費用"
+      ],
+      "family": "subsidy (n.) 補助金（複數 subsidies）、subsidized (adj.) 受補助的",
+      "synonyms": [
+        "fund",
+        "sponsor",
+        "underwrite"
+      ],
+      "antonyms": [
+        "tax"
+      ],
+      "trap": "別把 subsidy（補助金）和 subsidiary（子公司）搞混，Part 5 單字題常把兩者放在一起。a subsidized cafeteria 是「公司有補貼、比較便宜」的餐廳，不一定免費（free）。"
+    },
+    {
+      "word": "disposal",
+      "pos": "n.",
+      "ipa": "/dɪˈspoʊzəl/",
+      "zh": "（廢棄物的）處理、丟棄",
+      "def": "the act of getting rid of something that is no longer needed",
+      "examples": [
+        {
+          "en": "The city charges a fee for the disposal of old refrigerators and other large appliances.",
+          "zh": "市政府對舊冰箱及其他大型家電的清運處理收取費用。"
+        },
+        {
+          "en": "During the audit, our technicians will be at your disposal.",
+          "zh": "在稽核期間，我們的技術人員隨時聽候您的安排。"
+        }
+      ],
+      "collocations": [
+        "waste disposal 廢棄物處理",
+        "proper disposal of 妥善處理…",
+        "at one's disposal 供某人使用、任憑支配"
+      ],
+      "family": "dispose (v.，處理時接 of)、disposable (adj.) 拋棄式的、可支配的",
+      "synonyms": [
+        "removal",
+        "discarding"
+      ],
+      "antonyms": [
+        "retention",
+        "acquisition"
+      ],
+      "trap": "動詞一定是 dispose of + 受詞，漏掉 of 是經典錯誤。at your disposal 與「丟棄」無關，意思是「供你使用」。disposable income 則是「可支配所得」，不是拋棄式收入。"
+    },
+    {
+      "word": "stewardship",
+      "pos": "n.",
+      "ipa": "/ˈstuːərdʃɪp/",
+      "zh": "（對資源、組織的）妥善管理、管理責任",
+      "def": "the responsible management and care of something, such as an organization, money, or natural resources",
+      "examples": [
+        {
+          "en": "The award recognizes manufacturers that demonstrate outstanding environmental stewardship.",
+          "zh": "這個獎項表揚在環境保護管理上表現傑出的製造商。"
+        },
+        {
+          "en": "Under Ms. Alvarado's stewardship, the foundation doubled its annual budget.",
+          "zh": "在 Alvarado 女士的帶領管理下，基金會的年度預算成長了一倍。"
+        }
+      ],
+      "collocations": [
+        "environmental stewardship 環境管理責任",
+        "financial stewardship 財務管理",
+        "under the stewardship of 在…的管理之下"
+      ],
+      "family": "steward (n.) 管理人、服務人員；(v.) 管理",
+      "synonyms": [
+        "management",
+        "custodianship",
+        "oversight"
+      ],
+      "antonyms": [
+        "mismanagement",
+        "neglect"
+      ],
+      "trap": "看到 steward 不要只想到空服員。Part 7 企業文章中 under his stewardship 等於 while he was in charge，推論題會用這句話來考「某人曾負責領導該組織」。stewardship 通常不可數。"
+    },
+    {
+      "word": "contaminate",
+      "pos": "v.",
+      "ipa": "/kənˈtæmɪneɪt/",
+      "zh": "污染、弄髒",
+      "def": "to make something impure, unclean, or unsafe by adding a harmful or unwanted substance",
+      "examples": [
+        {
+          "en": "Food residue can contaminate an entire load of recyclable paper.",
+          "zh": "食物殘渣可能污染整批可回收的紙類。"
+        },
+        {
+          "en": "The shipment was rejected because several samples had been contaminated with oil.",
+          "zh": "這批貨遭退，因為有幾個樣品被油污染了。"
+        }
+      ],
+      "collocations": [
+        "be contaminated with/by 被…污染",
+        "contaminated soil/water 受污染的土壤／水",
+        "cross-contamination 交叉污染"
+      ],
+      "family": "contamination (n.) 污染、contaminant (n.) 污染物、contaminated (adj.) 受污染的",
+      "synonyms": [
+        "pollute",
+        "taint"
+      ],
+      "antonyms": [
+        "purify",
+        "decontaminate"
+      ],
+      "trap": "名詞有兩個：contamination 是「污染的情況」（不可數），contaminant 是「污染物」（可數）。remove ------- from the water 要選 contaminants，risk of ------- 則要選 contamination。"
+    },
+    {
+      "word": "curtail",
+      "pos": "v.",
+      "ipa": "/kərˈteɪl/",
+      "zh": "縮減、限制",
+      "def": "to reduce or limit something, or to stop it before it is finished",
+      "examples": [
+        {
+          "en": "The plant agreed to curtail its water usage during the dry season.",
+          "zh": "工廠同意在旱季期間縮減用水量。"
+        },
+        {
+          "en": "Rising fuel prices have forced the airline to curtail service on several routes.",
+          "zh": "油價上漲迫使該航空公司縮減數條航線的服務。"
+        }
+      ],
+      "collocations": [
+        "curtail spending/costs 縮減支出",
+        "curtail production 減產",
+        "severely curtailed 大幅縮減的"
+      ],
+      "family": "curtailment (n.) 縮減、限制",
+      "synonyms": [
+        "reduce",
+        "cut back",
+        "restrict"
+      ],
+      "antonyms": [
+        "expand",
+        "extend",
+        "increase"
+      ],
+      "trap": "curtail 是及物動詞，已含「減少」之意，不加 down 或 back。閱讀題中 service will be curtailed 是「縮減」，不等於 permanently discontinued（永久停止），選項常用這點設陷阱。"
+    },
+    {
+      "word": "tangible",
+      "pos": "adj.",
+      "ipa": "/ˈtændʒəbəl/",
+      "zh": "具體的、實質的；有形的",
+      "def": "clear and real enough to be noticed or measured; able to be touched",
+      "examples": [
+        {
+          "en": "The energy-saving program has already produced tangible results, including a 12 percent drop in utility costs.",
+          "zh": "節能計畫已有具體成果，包括水電費下降 12%。"
+        }
+      ],
+      "collocations": [
+        "tangible benefits/results 實質效益／成果",
+        "tangible assets 有形資產",
+        "tangible evidence 具體證據"
+      ],
+      "family": "tangibly (adv.) 具體地、intangible (adj.) 無形的",
+      "synonyms": [
+        "concrete",
+        "measurable",
+        "real"
+      ],
+      "antonyms": [
+        "intangible",
+        "abstract"
+      ],
+      "trap": "財務文章中 tangible assets 指廠房、設備等有形資產，專利、商標、商譽則是 intangible assets。注意「產生實質成果」搭配動詞 produce / yield / deliver tangible results，不用 do 或 make。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "cut back on",
+      "zh": "減少、縮減（使用量或支出）",
+      "usage": "後接名詞或動名詞，指減少用量、花費或某種習慣，語氣比 reduce 口語，口說與 email 都適用。",
+      "examples": [
+        {
+          "en": "The office has cut back on paper use by sending all invoices electronically.",
+          "zh": "辦公室改以電子方式寄送所有發票，減少了用紙量。"
+        }
+      ],
+      "similar": [
+        "reduce",
+        "scale back",
+        "curtail"
+      ],
+      "trap": "介系詞 on 不能漏：cut back on expenses。動詞三態都是 cut；名詞寫成一個字 cutback，如 budget cutbacks（預算刪減）。"
+    },
+    {
+      "phrase": "in an effort to",
+      "zh": "為了努力…、企圖…",
+      "usage": "後接原形動詞，說明採取行動的目的，比單純的 to 更強調「付出努力」，新聞稿與公告常用。",
+      "examples": [
+        {
+          "en": "In an effort to conserve energy, the building will turn off its lobby lights at 10 P.M.",
+          "zh": "為了節約能源，大樓將於晚上 10 點關閉大廳燈光。"
+        }
+      ],
+      "similar": [
+        "in order to",
+        "with the aim of",
+        "in an attempt to"
+      ],
+      "trap": "這裡的 to 是不定詞，後面接原形動詞，不接 V-ing。同義的 with the aim of 則要接 V-ing，Part 5 常靠空格後的動詞形式判斷答案。"
+    },
+    {
+      "phrase": "do away with",
+      "zh": "廢除、取消、淘汰",
+      "usage": "指取消制度、規定或不再使用某物，後接名詞或動名詞，屬不可拆開的三字片語動詞。",
+      "examples": [
+        {
+          "en": "The cafeteria plans to do away with disposable cups by the end of the year.",
+          "zh": "員工餐廳計畫在年底前全面停用拋棄式杯子。"
+        }
+      ],
+      "similar": [
+        "eliminate",
+        "abolish",
+        "get rid of"
+      ],
+      "trap": "Part 7 同義題常對應 eliminate 或 discontinue。別和 do without（沒有…也行）混淆：We can do without a printer 是「沒有印表機也沒關係」，並非廢除。"
+    },
+    {
+      "phrase": "be committed to",
+      "zh": "致力於、承諾要…",
+      "usage": "用來表達企業或個人對目標的投入，企業簡介與徵才文案高頻用語，後接名詞或動名詞。",
+      "examples": [
+        {
+          "en": "Northfield Textiles is committed to reducing its carbon emissions by 30 percent.",
+          "zh": "Northfield Textiles 致力於將碳排放量減少 30%。"
+        }
+      ],
+      "similar": [
+        "be dedicated to",
+        "be devoted to"
+      ],
+      "trap": "to 是介系詞，後面要接 V-ing：committed to reducing，不是 committed to reduce。同類的 be dedicated to、look forward to 也是一樣，都是 Part 5 必考。"
+    },
+    {
+      "phrase": "in favor of",
+      "zh": "贊成；改採…（而捨棄另一項）",
+      "usage": "表示支持某提案，或「捨 A 而選 B」：reject A in favor of B，後接名詞或動名詞。",
+      "examples": [
+        {
+          "en": "Most board members voted in favor of installing solar panels.",
+          "zh": "多數董事投票贊成裝設太陽能板。"
+        },
+        {
+          "en": "The hotel abandoned plastic key cards in favor of a mobile app.",
+          "zh": "飯店捨棄塑膠房卡，改用手機應用程式。"
+        }
+      ],
+      "similar": [
+        "in support of",
+        "for"
+      ],
+      "trap": "看到 rejected / abandoned A in favor of B，最後被採用的是 B，不是 A，Part 7 細節題常把兩者對調當誘答。另外 do someone a favor（幫忙）是不同用法。"
+    },
+    {
+      "phrase": "live up to",
+      "zh": "達到、不辜負（期望、標準）",
+      "usage": "後接 expectations、standards、reputation、promise 等名詞，評論產品、服務或承諾是否兌現時常用。",
+      "examples": [
+        {
+          "en": "The new air conditioners have lived up to their reputation for energy efficiency.",
+          "zh": "新冷氣機不負其節能的好名聲。"
+        }
+      ],
+      "similar": [
+        "meet",
+        "measure up to",
+        "fulfill"
+      ],
+      "trap": "正式寫法中 meet expectations 不加 to，live up to expectations 則三個字缺一不可。評論題中 failed to live up to its claims 代表負面評價，等於 disappointing。"
+    }
+  ],
+  "speaking": [
+    {
+      "kind": "read",
+      "title": "社區回收計畫廣播",
+      "directions": "準備 45 秒後，大聲朗讀下面這段文字，作答時間 45 秒。",
+      "context": "Attention, residents of Meridian Heights. Beginning Monday, the Evergreen Recycling Initiative will offer a free weekly collection service in your neighborhood. Residents may now recycle batteries, fluorescent bulbs, and small appliances. Please leave these items in the turquoise containers outside the Fitzgerald Community Center before seven A.M. Hazardous materials, such as paint and pesticides, will not be accepted. For a complete schedule, please contact the Department of Environmental Services.",
+      "questions": [
+        {
+          "n": "1",
+          "text": "",
+          "prep": 45,
+          "resp": 45,
+          "model": "（朗讀上方短文）\nAtTENtion, ↗ / residents of MeRIdian HEIGHTS. ↘ / Beginning MONday, ↗ / the EVergreen ReCYcling IniTIative / will offer a FREE weekly colLECtion service / in your NEIGHborhood. ↘ / Residents may now recycle BATteries, ↗ / fluoREScent bulbs, ↗ / and small apPLIances. ↘",
+          "modelZh": "斜線處停頓，大寫處加重音。三項列舉（batteries、fluorescent bulbs、small appliances）前兩項上揚 ↗、最後一項下降 ↘。FREE 是賣點要加重。後段的 will NOT be accepted 要強調 NOT，插入語 such as paint and pesticides 前後都要停頓。"
+        }
+      ],
+      "tips": "難字發音：Meridian /məˈrɪdiən/、initiative /ɪˈnɪʃətɪv/、fluorescent /flʊˈresənt/、appliances /əˈplaɪənsɪz/、turquoise /ˈtɜːrkwɔɪz/、pesticides /ˈpestɪsaɪdz/、environmental /ɪnˌvaɪrənˈmentl/。複數字尾 -s 要唸出來。45 秒很充裕，不必趕，利用準備時間先把難字唸出聲兩遍。"
+    },
+    {
+      "kind": "picture",
+      "title": "屋頂太陽能板安裝",
+      "directions": "準備 45 秒後，盡可能詳細描述照片，作答時間 30 秒。",
+      "context": "【照片情境】晴朗白天的一棟建築物平坦屋頂上。前景有兩名戴白色安全帽、穿橘色反光背心的工人，正一起抬著一塊太陽能板。中間另一位工人跪在地上，用電動工具固定已經排成一列的面板，身旁放著打開的工具箱。右側一位穿藍襯衫的女士拿著寫字板，正在記錄。背景可以看到幾棟高樓、一片綠樹和幾朵白雲。",
+      "questions": [
+        {
+          "n": "3",
+          "text": "Describe the picture in as much detail as possible.",
+          "prep": 45,
+          "resp": 30,
+          "model": "This picture was taken on the flat roof of a building on a sunny day. In the foreground, two workers wearing white hard hats and orange safety vests are carrying a large solar panel together. Behind them, another worker is kneeling down and using a power tool, with an open toolbox beside him. On the right, a woman in a blue shirt is writing on a clipboard, so she might be the supervisor. In the background, I can see tall buildings and green trees.",
+          "modelZh": "結構：地點與天氣 → 前景兩人的動作與穿著 → 中間跪著的工人 → 右側女士＋推測身分（might be）→ 背景。約 80 字，30 秒內可說完。"
+        }
+      ],
+      "tips": "先一句話交代地點，再由前景往背景說。實用字彙：hard hat（安全帽）、safety vest（反光背心）、kneel down（跪下，k 不發音）、clipboard（寫字板）。動作一律用現在進行式，並加一句合理推測，例如 she might be the supervisor，展現句型變化。"
+    },
+    {
+      "kind": "respond",
+      "title": "電話訪談：居家節能與回收習慣",
+      "directions": "想像一家環境顧問公司正在你居住的地區做調查，你同意接受關於「節能與回收習慣」的電話訪問。",
+      "context": "",
+      "questions": [
+        {
+          "n": "5",
+          "text": "How often do you recycle, and what kinds of things do you usually recycle?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I recycle almost every day. I usually recycle plastic bottles, paper, and cans, and I take them downstairs when the recycling truck comes by in the evening.",
+          "modelZh": ""
+        },
+        {
+          "n": "6",
+          "text": "What do you do to save electricity at home?",
+          "prep": 3,
+          "resp": 15,
+          "model": "I always turn off the lights when I leave a room, and I've switched to LED bulbs. In the summer, I also use a fan to cut back on air conditioning.",
+          "modelZh": ""
+        },
+        {
+          "n": "7",
+          "text": "Would you pay more for a household appliance that uses less energy? Why or why not?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Yes, I would, as long as the price difference is reasonable. The main reason is that the higher price is offset by lower electricity bills over time. For example, I bought an energy-efficient refrigerator two years ago, and my monthly bill dropped noticeably. Also, I feel good about doing something for the environment. So for me, it's a smart choice in the long run.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "Q5 有兩個小問題（頻率＋種類），兩個都要答到。Q6 至少說兩個具體做法。Q7 先答 Yes / No，再用「理由＋個人例子＋第二理由＋收尾」撐滿 30 秒。as long as（只要）、in the long run（長遠來看）是自然又加分的用語。"
+    },
+    {
+      "kind": "info",
+      "title": "企業永續論壇議程",
+      "directions": "根據下方資訊回答問題。先有 45 秒閱讀資訊，每題準備 3 秒。",
+      "context": "Greenfield Business Sustainability Forum\nLakeside Convention Center, Hall B · Thursday, April 22\nRegistration: $120 per person ($95 if registered by April 1)\n\n9:00 – 9:30 AM    Opening remarks — Naomi Castellano, Forum Director\n9:30 – 10:45 AM   Lecture: Cutting Energy Costs in Older Buildings — Peter Lindqvist\n11:00 AM – 12:00 PM   Workshop: Reducing Packaging Waste — Anjali Rao\n12:00 – 1:15 PM   Lunch (vegetarian buffet, included)\n1:15 – 2:30 PM    Panel discussion: Financing Solar Projects\n2:45 – 4:00 PM    Workshop: Writing a Sustainability Report — Marcus Bell\n\n* Workshop participants should bring their own laptops.",
+      "questions": [
+        {
+          "n": "8",
+          "text": "Hello, I'd like some information about the forum. What date is it, and where will it be held?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Sure. The forum will be held on Thursday, April 22nd, in Hall B of the Lakeside Convention Center. It starts at 9 a.m. with opening remarks from the forum director.",
+          "modelZh": ""
+        },
+        {
+          "n": "9",
+          "text": "I understand that registration costs 120 dollars no matter when I sign up. Is that right?",
+          "prep": 3,
+          "resp": 15,
+          "model": "Actually, that's not quite right. The regular fee is 120 dollars, but if you register by April 1st, you'll pay only 95 dollars. So I'd recommend signing up early.",
+          "modelZh": ""
+        },
+        {
+          "n": "10",
+          "text": "I'm mainly interested in the workshops. Can you give me all the details about them?",
+          "prep": 3,
+          "resp": 30,
+          "model": "Of course. There are two workshops that day. The first one is \"Reducing Packaging Waste,\" led by Anjali Rao, from 11 a.m. to noon. The second one is \"Writing a Sustainability Report,\" led by Marcus Bell, and it runs from 2:45 to 4 p.m. Also, please note that workshop participants should bring their own laptops.",
+          "modelZh": ""
+        }
+      ],
+      "tips": "45 秒閱讀時先圈出「價格的條件」和星號附註，這兩處最常出題。Q9 對方說價格固定，要先更正再講早鳥價 95 元與截止日。Q10 找出所有標示 Workshop 的項目（別把 Lecture 或 Panel 算進去），逐項說主題、講者、時間，最後補上自備筆電的提醒。"
+    },
+    {
+      "kind": "opinion",
+      "title": "意見題：環保產品還是最低價產品",
+      "directions": "準備 45 秒，表達你的看法，作答時間 60 秒。請提出理由與具體例子。",
+      "context": "",
+      "questions": [
+        {
+          "n": "11",
+          "text": "Some people believe companies should buy environmentally friendly supplies even if they cost more. Others think companies should always choose the least expensive option. Which do you agree with, and why? Give specific reasons and examples.",
+          "prep": 45,
+          "resp": 60,
+          "model": "I believe companies should buy environmentally friendly supplies, even if they cost a little more.\nFirst, the extra cost is often offset by long-term savings. For example, my previous company replaced all its old lights with LED ones. They were expensive at first, but our electricity bills went down by about twenty percent, and we hardly ever had to change a bulb.\nSecond, going green improves a company's image. These days, many customers prefer businesses that are committed to protecting the environment. When our office did away with plastic cups and bottles, several clients noticed and said they were impressed.\nOf course, small companies with tight budgets may need to make these changes gradually.\nBut overall, I'm in favor of choosing eco-friendly products because they bring tangible benefits to both the company and the community.",
+          "modelZh": "結構：立場 → 理由一（長期省錢）＋前公司換 LED 燈的例子 → 理由二（企業形象）＋客戶反應 → 讓步（Of course…）→ 結論。用到今日的 offset、committed to、do away with、in favor of、tangible。"
+        }
+      ],
+      "tips": "選「較貴但較好」的立場時，務必用數字或結果證明值得，例如 went down by about twenty percent。committed to 後面記得接 V-ing。準備時間只寫關鍵字：LED / 省電費、形象 / 客戶稱讚。最後 5 秒一定要說出結論句，不要停在例子中間。"
+    }
+  ]
+}
